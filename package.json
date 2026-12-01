@@ -1,7 +1,0 @@
-{
-  "name": "@smart-react-components/repo",
-  "private": true,
-  "devDependencies": {
-    "typescript": "4.8.3"
-  }
-}
