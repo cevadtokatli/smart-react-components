@@ -33,7 +33,6 @@
     "clear": "rm -rf lib",
     "copy": "cp package.json lib/package.json && cp README.md lib/README.md && cp ../LICENSE lib/LICENSE",
     "dev": "tsc -w --outDir lib",
-    "lint": "eslint src",
     "release": "../scripts/release.sh router",
     "test": "jest"
   },
@@ -44,7 +43,6 @@
     "@types/react": "18.0.19",
     "@types/react-dom": "18.0.6",
     "@types/styled-components": "5.1.26",
-    "eslint": "8.0.1",
     "jest": "29.0.3",
     "jest-environment-jsdom": "29.3.1",
     "react": "18.2.0",

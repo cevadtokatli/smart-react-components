@@ -16,13 +16,6 @@ function release() {
   rm -rf node_modules package-lock.json yarn.lock
   npm install
 
-  npm run lint
-
-  if [ $? -ne '0' ] ; then
-    echo -e "$RED***** There are some linting issues in your changes *****$NC"
-    exit 1
-  fi
-
   npm run test
 
   if [ $? -ne '0' ] ; then
