@@ -13,7 +13,7 @@ function release() {
   echo -e "$YELLOW***** Releasing $module *****$NC"
   cd $module
 
-  rm -rf node_modules package-lock.json yarn.lock
+  rm -rf node_modules package-lock.json
   npm install
 
   npm run test
@@ -59,7 +59,7 @@ function main() {
   fi
 
   cd ./playground
-  rm -rf node_modules package-lock.json yarn.lock
+  rm -rf node_modules package-lock.json
   npm install
 }
 

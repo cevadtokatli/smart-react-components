@@ -25,11 +25,7 @@ Visit [the documentation page](https://cevadtokatli.github.io/smart-react-compon
 SRC is available as a package on NPM for use with a module bundler.
 
 ```sh
-# NPM
 $ npm install --save @smart-react-components/core
-
-# Yarn
-$ yarn add @smart-react-components/core
 ```
 
 ## Features
