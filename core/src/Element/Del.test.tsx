@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Del from './Del'
+import DelElement from './Del'
 
 describe('<Del />', () => {
   it('should render del element', () => {
-    const screen = render(<Del />)
+    const screen = render(<DelElement />)
     expect(screen.container.querySelector('del')).toBeTruthy()
   })
 })

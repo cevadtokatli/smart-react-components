@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Col from './Col'
+import ColElement from './Col'
 
 describe('<Col />', () => {
   it('should render col element', () => {
-    const screen = render(<table><colgroup><Col /></colgroup></table>)
+    const screen = render(<table><colgroup><ColElement /></colgroup></table>)
     expect(screen.container.querySelector('col')).toBeTruthy()
   })
 })

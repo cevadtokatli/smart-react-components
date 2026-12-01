@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Dfn from './Dfn'
+import DfnElement from './Dfn'
 
 describe('<Dfn />', () => {
   it('should render dfn element', () => {
-    const screen = render(<Dfn />)
+    const screen = render(<DfnElement />)
     expect(screen.container.querySelector('dfn')).toBeTruthy()
   })
 })

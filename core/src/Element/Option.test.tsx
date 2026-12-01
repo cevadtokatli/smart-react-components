@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Option from './Option'
+import OptionElement from './Option'
 
 describe('<Option />', () => {
   it('should render option element', () => {
-    const screen = render(<Option />)
+    const screen = render(<OptionElement />)
     expect(screen.container.querySelector('option')).toBeTruthy()
   })
 })

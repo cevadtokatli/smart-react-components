@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Area from './Area'
+import AreaElement from './Area'
 
 describe('<Area />', () => {
   it('should render area element', () => {
-    const screen = render(<Area />)
+    const screen = render(<AreaElement />)
     expect(screen.container.querySelector('area')).toBeTruthy()
   })
 })

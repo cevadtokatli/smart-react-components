@@ -5,7 +5,10 @@
     "forceConsistentCasingInFileNames": true,
     "jsx": "react",
     "module": "CommonJS",
+    "noImplicitAny": false,
     "skipLibCheck": true,
-    "target": "es2015"
+    "strictNullChecks": false,
+    "target": "es2015",
+    "types": ["jest"]
   }
 }
