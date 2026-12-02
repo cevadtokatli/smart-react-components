@@ -1,4 +1,5 @@
 import { Value } from '@smart-react-components/core/types'
+import { JSX } from 'react'
 
 export interface CSSTransitionProps extends TransitionCallbacks {
   className: string
