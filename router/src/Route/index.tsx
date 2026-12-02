@@ -1,13 +1,13 @@
 import useChangeEffect from '@smart-react-components/core/hooks/useChangeEffect'
 import React from 'react'
 import RouterContext from '../RouterContext'
-import { Match, Path, URL } from '../types'
+import { Match, URL } from '../types'
 import { generateMatch } from '../util'
 
 export interface Props {
-  children: JSX.Element | ((params: { match: Match | null, url: URL }) => JSX.Element)
+  children: React.JSX.Element | ((params: { match: Match | null, url: URL }) => React.JSX.Element)
   isExact?: boolean
-  path: Path
+  path: string
 }
 
 const Route: React.FC<Props> = ({ children, isExact, path }) => {

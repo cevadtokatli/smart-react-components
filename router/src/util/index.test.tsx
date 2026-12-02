@@ -2,13 +2,13 @@ import { generateMatch, generateURL } from './'
 
 describe('util', () => {
   it('should generate match object', () => {
-    expect(generateMatch('/home/5', '/home/:id(\\d+)', false)).toEqual({
+    expect(generateMatch('/home/5', '/home/:id', false)).toEqual({
       isExact: true,
       key: '{"id":"5"}',
       params: {
         id: '5',
       },
-      path: '/home/:id(\\d+)',
+      path: '/home/:id',
       url: '/home/5',
     })
 

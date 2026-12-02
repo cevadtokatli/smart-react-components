@@ -2,7 +2,7 @@ import useChangeEffect from '@smart-react-components/core/hooks/useChangeEffect'
 import { ContentElement, JSXElementProps } from '@smart-react-components/core/types'
 import { MouseEvent, useContext, useState } from 'react'
 import RouterContext from '../RouterContext'
-import { Path, URL } from '../types'
+import { URL } from '../types'
 import { generateMatch } from '../util'
 
 export interface LinkProps {
@@ -10,7 +10,7 @@ export interface LinkProps {
   elementProps?: JSXElementProps
   isDisabled?: boolean
   isExact?: boolean
-  path?: Path
+  path?: string
   to: string
 }
 
@@ -19,7 +19,7 @@ interface Props {
   isDisabled: boolean
   isExact?: boolean
   onClick?: (e: MouseEvent<HTMLElement>) => void
-  path?: Path
+  path?: string
   to: string
 }
 

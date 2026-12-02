@@ -6,7 +6,7 @@ import { Match, URL } from '../types'
 import { generateMatch } from '../util'
 
 export interface Props {
-  children?: (params: { children: JSX.Element, match: Match, url: URL }) => JSX.Element
+  children?: (params: { children: React.JSX.Element, match: Match, url: URL }) => React.JSX.Element
 }
 
 const Routes: React.FC<Props> = ({ children }) => {
@@ -33,7 +33,7 @@ const Routes: React.FC<Props> = ({ children }) => {
         </>
       )
     } else {
-      let item: JSX.Element | null = router.fallback ?? null
+      let item: React.JSX.Element | null = router.fallback ?? null
 
       for (const i in routes) {
         const match = generateMatch(router.state.activeURL.pathname, routes[i].path, false)

@@ -7,7 +7,7 @@ import { RouteModule } from '../types'
 
 export interface Props {
   children: JSXChildren
-  fallback?: JSX.Element
+  fallback?: React.JSX.Element
   modules: object
   routes: RouteModule[]
   url: string

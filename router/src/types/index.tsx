@@ -1,3 +1,5 @@
+import { Params } from 'react-router'
+
 export type CancelCallback = () => void
 
 export type LazyModule = () => Promise<any>
@@ -5,19 +7,15 @@ export type LazyModule = () => Promise<any>
 export interface Match {
   isExact: boolean
   key: string
-  params: {
-    [key: string]: string
-  }
+  params: Params<string>
   path: string
   url: string
 }
 
-export type Path = string | RegExp
-
 export interface RouteModule {
   children?: RouteModule[]
   module: LazyModule
-  path: Path
+  path: string
   searchKeys?: string[]
   defaultSearchValues?: {
     [key: string]: string

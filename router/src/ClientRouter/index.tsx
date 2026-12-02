@@ -10,15 +10,15 @@ import { generateURL, getFullpath, loadModules } from '../util'
 export interface Props {
   children: JSXChildren
   isHashRouter?: boolean
-  fallback?: JSX.Element
+  fallback?: React.JSX.Element
   params?: any
-  progressBar?: JSX.Element
+  progressBar?: React.JSX.Element
   routes: RouteModule[]
 }
 
 export const modules: object = {}
 
-const ClientRouter: React.FC<Props> = ({ children, fallback, isHashRouter, params, routes, progressBar }) => {
+const ClientRouter: React.FC<Props> = ({ children, fallback, isHashRouter = false, params, routes, progressBar }) => {
   const [state, dispatch] = React.useReducer(reducer, generateInitialState(getFullpath(isHashRouter), isHashRouter))
 
   const handleURLChange = () => {
@@ -95,10 +95,6 @@ const ClientRouter: React.FC<Props> = ({ children, fallback, isHashRouter, param
       </RoutesContext.Provider>
     </RouterContext.Provider>
   )
-}
-
-ClientRouter.defaultProps = {
-  isHashRouter: false,
 }
 
 export default ClientRouter
