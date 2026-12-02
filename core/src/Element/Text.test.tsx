@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Text from './Text'
+import TextElement from './Text'
 
 describe('<Text />', () => {
   it('should render text element', () => {
-    const screen = render(<svg><Text /></svg>)
+    const screen = render(<svg><TextElement /></svg>)
     expect(screen.container.querySelector('text')).toBeTruthy()
   })
 })

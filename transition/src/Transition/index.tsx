@@ -1,5 +1,4 @@
 import React from 'react'
-import { findDOMNode } from 'react-dom'
 import { TransitionProps, TransitionStandardProps } from '../types'
 
 export interface Props extends TransitionProps, TransitionStandardProps {}
@@ -18,6 +17,8 @@ export default class Transition extends React.Component<Props, State> {
 
   private isProcessing = false
 
+  private el: HTMLElement | null = null
+
   constructor (props) {
     super(props)
 
@@ -30,7 +31,7 @@ export default class Transition extends React.Component<Props, State> {
     const { props, state } = this
 
     if (props.isPreserved && !state.status) {
-      const el = findDOMNode(this) as HTMLElement
+      const el = this.el
       const style = el.getAttribute('style') ?? ''
       el.setAttribute('style', `display: none !important; ${style}`)
     }
@@ -76,7 +77,7 @@ export default class Transition extends React.Component<Props, State> {
    * Shows the element.
    */
   show = async () => {
-    const el = findDOMNode(this) as HTMLElement
+    const el = this.el
 
     await this.props.beforeShow(this.props.children)
 
@@ -100,7 +101,7 @@ export default class Transition extends React.Component<Props, State> {
    * Hides the element.
   */
   hide = async () => {
-    const el = findDOMNode(this) as HTMLElement
+    const el = this.el
 
     await this.props.beforeHide(this.props.children)
 
@@ -113,9 +114,24 @@ export default class Transition extends React.Component<Props, State> {
       })
   }
 
+  /**
+   * Stores the child element and forwards it to the child's own ref.
+   */
+  setRef = (el: HTMLElement | null) => {
+    this.el = el
+
+    const ref = (this.props.children.props as any).ref
+
+    if (typeof ref === 'function') {
+      ref(el)
+    } else if (ref) {
+      ref.current = el
+    }
+  }
+
   render () {
     const { props, state } = this
 
-    return (props.isPreserved || state.status) ? props.children : null
+    return (props.isPreserved || state.status) ? React.cloneElement(props.children, { ref: this.setRef } as any) : null
   }
 }

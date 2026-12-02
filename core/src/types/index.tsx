@@ -1,6 +1,6 @@
-import { Dispatch, SetStateAction } from 'react'
+import { Dispatch, JSX, SetStateAction } from 'react'
 
-export { default as Color } from 'color'
+export { ColorInstance as Color } from 'color'
 
 export type ContentElement = string | JSXChildren
 

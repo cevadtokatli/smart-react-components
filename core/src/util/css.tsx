@@ -71,7 +71,7 @@ export const convertStyledPropToCSS = (key: string, props: any, theme: Theme): s
           || (str.startsWith('{') && str.endsWith('}'))
         ) {
           const themeAttr = str.replace(/^\$(.*?)$/, '$1').replace(/\{(.*?)\}/, '$1')
-          const themeAttrVal = themeAttr.split('.').reduce((a, b) => a?.[b], theme.$)
+          const themeAttrVal = themeAttr.split('.').reduce<any>((a, b) => a?.[b], theme.$)
           if (typeof themeAttrVal !== 'undefined') {
             value = value.replace(str, themeAttrVal)
           }
@@ -80,7 +80,7 @@ export const convertStyledPropToCSS = (key: string, props: any, theme: Theme): s
           || (str.startsWith('[') && str.endsWith(']'))
         ) {
           const paletteAttr = str.replace(/^!(.*?)$/, '$1').replace(/\[(.*?)\]/, '$1')
-          let paletteAttrVal = paletteAttr.split('.').reduce((a, b) => (a as object)?.[b], theme.$.palette)
+          let paletteAttrVal = paletteAttr.split('.').reduce<any>((a, b) => a?.[b], theme.$.palette)
           if (typeof paletteAttrVal === 'object') {
             paletteAttrVal = paletteAttrVal.main
           }

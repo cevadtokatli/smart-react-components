@@ -38,7 +38,7 @@ export const addEventListenerOnce = (el: EventElement, events: string[], callbac
  * Returns a function, that, as long as it continues to be invoked, will not be triggered.
  */
 export const debounce = (func: Function, wait: number = 100) => {
-  let timeout: NodeJS.Timeout
+  let timeout: ReturnType<typeof setTimeout>
 
   return (...args: any[]) => {
     const callback = () => {

@@ -12,7 +12,7 @@ export interface Props {
 
 const RouteItem: React.FC<Props> = ({ props = {}, route }) => {
   const { modules } = React.useContext(RouterContext)
-  const [component, setComponent] = React.useState<JSX.Element | null>(() => {
+  const [component, setComponent] = React.useState<React.JSX.Element | null>(() => {
     if (modules[route.module as any]) {
       return React.createElement(modules[route.module as any].default, props as object)
     }

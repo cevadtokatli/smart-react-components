@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Ul from './Ul'
+import UlElement from './Ul'
 
 describe('<Ul />', () => {
   it('should render ul element', () => {
-    const screen = render(<Ul />)
+    const screen = render(<UlElement />)
     expect(screen.container.querySelector('ul')).toBeTruthy()
   })
 })

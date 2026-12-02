@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import P from './P'
+import PElement from './P'
 
 describe('<P />', () => {
   it('should render p element', () => {
-    const screen = render(<P />)
+    const screen = render(<PElement />)
     expect(screen.container.querySelector('p')).toBeTruthy()
   })
 })

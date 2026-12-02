@@ -1,10 +1,10 @@
-import Color from 'color'
+import Color, { ColorInstance } from 'color'
 import Theme from '../types/theme'
 
 /**
  * Creates a color object by value.
  */
-export const getColor = (value: string): Color<string> => {
+export const getColor = (value: string): ColorInstance => {
   try {
     return Color(value)
   } catch (err) {

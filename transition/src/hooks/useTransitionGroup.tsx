@@ -1,6 +1,6 @@
 import useChangeEffect from '@smart-react-components/core/hooks/useChangeEffect'
 import { Value } from '@smart-react-components/core/types'
-import { useState } from 'react'
+import { JSX, useState } from 'react'
 import { TransitionAfterCallback } from '../types'
 
 interface Props {

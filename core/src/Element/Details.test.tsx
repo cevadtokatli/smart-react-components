@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Details from './Details'
+import DetailsElement from './Details'
 
 describe('<Details />', () => {
   it('should render details element', () => {
-    const screen = render(<Details />)
+    const screen = render(<DetailsElement />)
     expect(screen.container.querySelector('details')).toBeTruthy()
   })
 })

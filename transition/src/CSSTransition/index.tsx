@@ -13,7 +13,6 @@ const CSSTransition: React.FC<Props> = ({ afterHide, afterShow, beforeHide, befo
 
     requestAnimationFrame.call(window, () => {
       el.classList.add(`${className}-show`)
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       const ignored = el.offsetWidth
       el.classList.add(`${className}-show-active`)
 
@@ -31,7 +30,6 @@ const CSSTransition: React.FC<Props> = ({ afterHide, afterShow, beforeHide, befo
 
     requestAnimationFrame.call(window, () => {
       el.classList.add(`${className}-hide`)
-      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       const ignored = el.offsetWidth
       el.classList.add(`${className}-hide-active`)
 

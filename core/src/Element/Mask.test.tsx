@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Mask from './Mask'
+import MaskElement from './Mask'
 
 describe('<Mask />', () => {
   it('should render mask element', () => {
-    const screen = render(<svg><Mask /></svg>)
+    const screen = render(<svg><MaskElement /></svg>)
     expect(screen.container.querySelector('mask')).toBeTruthy()
   })
 })

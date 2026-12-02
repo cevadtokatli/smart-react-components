@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Main from './Main'
+import MainElement from './Main'
 
 describe('<Main />', () => {
   it('should render main element', () => {
-    const screen = render(<Main />)
+    const screen = render(<MainElement />)
     expect(screen.container.querySelector('main')).toBeTruthy()
   })
 })

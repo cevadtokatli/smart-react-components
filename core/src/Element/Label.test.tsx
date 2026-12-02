@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Label from './Label'
+import LabelElement from './Label'
 
 describe('<Label />', () => {
   it('should render label element', () => {
-    const screen = render(<Label />)
+    const screen = render(<LabelElement />)
     expect(screen.container.querySelector('label')).toBeTruthy()
   })
 })

@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Bdi from './Bdi'
+import BdiElement from './Bdi'
 
 describe('<Bdi />', () => {
   it('should render bdi element', () => {
-    const screen = render(<Bdi />)
+    const screen = render(<BdiElement />)
     expect(screen.container.querySelector('bdi')).toBeTruthy()
   })
 })

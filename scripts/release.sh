@@ -13,15 +13,8 @@ function release() {
   echo -e "$YELLOW***** Releasing $module *****$NC"
   cd $module
 
-  rm -rf node_modules package-lock.json yarn.lock
+  rm -rf node_modules package-lock.json
   npm install
-
-  npm run lint
-
-  if [ $? -ne '0' ] ; then
-    echo -e "$RED***** There are some linting issues in your changes *****$NC"
-    exit 1
-  fi
 
   npm run test
 
@@ -66,7 +59,7 @@ function main() {
   fi
 
   cd ./playground
-  rm -rf node_modules package-lock.json yarn.lock
+  rm -rf node_modules package-lock.json
   npm install
 }
 

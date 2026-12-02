@@ -1,3 +1,4 @@
+import isPropValid from '@emotion/is-prop-valid'
 import { StyledComponent } from 'styled-components'
 import { Theme } from '../theme'
 import { ResponsiveProps } from '../types'
@@ -12,9 +13,10 @@ export interface StyledProps extends ResponsiveProps<StandardProps> {
   theme?: Theme
 }
 
-export const shouldForwardProp = (prop: string) => (
+export const shouldForwardProp = (prop: string, target: unknown) => (
   typeof cssProperties[prop] === 'undefined'
   && typeof cssProperties[prop.substring(0, prop.length - 2)] === 'undefined'
+  && (typeof target !== 'string' || isPropValid(prop))
 )
 
 export default (props: object & { theme: Theme }) => Object.keys(props).map(key => convertStyledPropToCSS(key, props, props.theme))

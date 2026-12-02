@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import {pascalCase} from './{pascalCase}'
+import {pascalCase}Element from './{pascalCase}'
 
 describe('<{pascalCase} />', () => {
   it('should render {camelCase} element', () => {
-    const screen = render({container}<{pascalCase} />{/container})
+    const screen = render({container}<{pascalCase}Element />{/container})
     expect(screen.container.querySelector('{camelCase}')).toBeTruthy()
   })
 })

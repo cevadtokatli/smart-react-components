@@ -1,6 +1,6 @@
 import { matchPath } from 'react-router'
 import { modules } from '../ClientRouter'
-import { CancelCallback, LazyModule, Match, Path, RouteModule, URL } from '../types'
+import { CancelCallback, LazyModule, Match, RouteModule, URL } from '../types'
 
 /**
  * Checks and find the active routes.
@@ -62,15 +62,18 @@ export const getPathname = () => window.location.pathname
 /**
  * Parses path and generates match object.
  */
-export const generateMatch = (pathname: string, path: Path, isExact: boolean): Match | null => {
-  const match = matchPath(pathname, { path, exact: isExact })
+export const generateMatch = (pathname: string, path: string, isExact: boolean): Match | null => {
+  const match = matchPath({
+    path,
+    end: isExact,
+  }, pathname)
 
   if (match) {
     return {
-      isExact: match.isExact,
+      isExact: match.pathname === pathname,
       key: JSON.stringify(match.params),
       params: match.params,
-      path: match.path,
+      path: match.pattern.path,
       url: pathname,
     }
   }

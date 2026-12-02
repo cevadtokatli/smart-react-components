@@ -1,10 +1,10 @@
 import { render } from '@testing-library/react'
 import React from 'react'
-import Figcaption from './Figcaption'
+import FigcaptionElement from './Figcaption'
 
 describe('<Figcaption />', () => {
   it('should render figcaption element', () => {
-    const screen = render(<Figcaption />)
+    const screen = render(<FigcaptionElement />)
     expect(screen.container.querySelector('figcaption')).toBeTruthy()
   })
 })

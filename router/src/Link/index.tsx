@@ -10,11 +10,11 @@ export interface Props extends LinkProps, ClickEvents, IntrinsicStyledCoreProps 
   as?: StyledComponent<typeof A, {}>
 }
 
-const Link: React.FC<Props> = props => {
+const Link: React.FC<Props> = ({ elementProps = {}, isExact = true, ...props }) => {
   const { children, handleOnClick, isActivating, isActive, to } = useLink({
     children: props.children,
     isDisabled: props.isDisabled,
-    isExact: props.isExact,
+    isExact,
     onClick: props.onClick,
     path: props.path,
     to: props.to,
@@ -25,19 +25,14 @@ const Link: React.FC<Props> = props => {
       as={props.as}
       {...(props.isDisabled && { pointerEvents: 'none' })}
       {...extractElementProps(props, [clickEvents, intrinsicStyledCoreProps])}
-      {...props.elementProps}
-      className={`${props.elementProps.className ?? ''} ${isActive ? 'active' : ''} ${isActivating ? 'activating' : ''}`}
+      {...elementProps}
+      className={`${elementProps.className ?? ''} ${isActive ? 'active' : ''} ${isActivating ? 'activating' : ''}`}
       href={to}
       onClick={handleOnClick}
     >
       {children}
     </A>
   )
-}
-
-Link.defaultProps = {
-  elementProps: {},
-  isExact: true,
 }
 
 export default Link
