@@ -38,7 +38,7 @@ export interface Props {
 }
 
 const Prompt: React.FC<Props> = ({ action, afterHide, afterShow, beforeHide, beforeShow, cancelButtonLabel, cancelButtonPalette, confirmButtonLabel, confirmButtonPalette, defaultValue = '', hasHideAnimation, hasShowAnimation, hasOverlayBackground, hasOverlayBlurEffect, message, placeholder, setStatus, status, transitionClassName, transitionDuration, title }) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const [isClicked, setClicked] = React.useState(false)
   const [text, setText] = React.useState(() => defaultValue)
 

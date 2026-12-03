@@ -8,10 +8,14 @@ export interface Props extends IntrinsicStyledMarginProps, SizeProps {
   color?: string
 }
 
-const Loading: React.FC<Props> = props => (
+const Loading: React.FC<Props> = ({
+  color = '$color.blue',
+  size = 'medium',
+  ...props
+}) => (
   <LoadingElement
-    loadingColor={props.color}
-    loadingSize={props.size}
+    loadingColor={color}
+    loadingSize={size}
     loadingSizeSm={props.sizeSm}
     loadingSizeMd={props.sizeMd}
     loadingSizeLg={props.sizeLg}
@@ -19,10 +23,5 @@ const Loading: React.FC<Props> = props => (
     {...extractElementProps(props, [intrinsicStyledMarginProps])}
   />
 )
-
-Loading.defaultProps = {
-  color: '$color.blue',
-  size: 'medium',
-}
 
 export default Loading

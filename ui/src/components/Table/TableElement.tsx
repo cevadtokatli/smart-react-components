@@ -1,5 +1,6 @@
 import Table from '@smart-react-components/core/Element/Table'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, ShapeProp, SizeProp, TableStripedOrientation } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -18,7 +19,11 @@ export interface Props extends
   stripedOrientation: TableStripedOrientation
 }
 
-export default styled(Table).attrs<Props>({
+interface PrivateProps extends Props {
+  getTableSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Table).attrs<PrivateProps>({
   getTableSize: (v, t) => `
     font-size: ${t.$.size.table[v].fontSize};
 
@@ -200,7 +205,7 @@ export default styled(Table).attrs<Props>({
                 > tbody > tr:nth-child(${stripedOrientation}) > * {
                   background: ${theme.$.palette[palette].table?.even?.soft?.hover?.background ?? theme.$.palette[palette].softDynamicer};
                   border-color: ${theme.$.palette[palette].table?.even?.soft?.hover?.border ?? theme.$.palette[palette].softDynamicest};
-                  color: ${theme.$.palette[palette].table?.even?.hover?.soft?.font ?? theme.$.palette[palette].softFont};
+                  color: ${theme.$.palette[palette].table?.even?.soft?.hover?.font ?? theme.$.palette[palette].softFont};
                 }
               `
               : ''

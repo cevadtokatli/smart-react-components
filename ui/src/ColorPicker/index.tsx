@@ -40,23 +40,33 @@ export interface Props extends
   value: string
 }
 
-const ColorPicker: React.FC<Props> = props => {
+const ColorPicker: React.FC<Props> = ({
+  format = ColorPickerFormat.HEX,
+  canAddColorToPalette = true,
+  hasButtons = true,
+  hasConsole = true,
+  hasOpacityPicker = true,
+  hasPalette = true,
+  size = 'medium',
+  palette = 'primary',
+  ...props
+}) => {
   const consoleSection = React.useRef<{
-    onDrag: (value: Color) => void
+    onDrag: (e: Event) => void
   }>(null)
 
   const [value, setValue] = React.useState<Nullable<Color>>(() => props.value ? getColor(props.value) : null)
   const [initialValue, setInitialValue] = React.useState<Nullable<Color>>(() => props.value ? getColor(props.value) : null)
 
   const updateValue = (value: Nullable<string | Color>) => props.setValue(value !== null
-    ? colorToString(typeof value === 'string' ? getColor(value) : value, props.format)
+    ? colorToString(typeof value === 'string' ? getColor(value) : value, format)
     : null,
   )
 
-  const handleDrag = (value: Color) => {
-    props.onDrag?.(value)
+  const handleDrag = (e: Event) => {
+    props.onDrag?.(e)
 
-    consoleSection.current?.onDrag(value)
+    consoleSection.current?.onDrag(e)
   }
 
   const handleCancel = (e: Event) => {
@@ -85,61 +95,61 @@ const ColorPicker: React.FC<Props> = props => {
   return (
     <ColorPickerProps.Provider
       value={{
-        colorPickerSize: props.size,
+        colorPickerSize: size,
         colorPickerSizeSm: props.sizeSm,
         colorPickerSizeMd: props.sizeMd,
         colorPickerSizeLg: props.sizeLg,
         colorPickerSizeXl: props.sizeXl,
         isDisabled: props.isDisabled,
-        palette: props.palette,
+        palette,
         updateValue,
         value,
       }}
     >
       <ColorPickerElement
         {...extractElementProps(props, [intrinsicStyledCoreProps])}
-        colorPickerSize={props.size}
+        colorPickerSize={size}
         colorPickerSizeSm={props.sizeSm}
         colorPickerSizeMd={props.sizeMd}
         colorPickerSizeLg={props.sizeLg}
         colorPickerSizeXl={props.sizeXl}
         isOutline={props.isOutline}
-        palette={props.palette}
+        palette={palette}
       >
         <PickerSection
-          hasOpacityPicker={props.hasOpacityPicker}
+          hasOpacityPicker={hasOpacityPicker}
           onDrag={handleDrag}
         />
-        { (props.hasConsole || props.hasButtons) && (
+        { (hasConsole || hasButtons) && (
           <Hr
             border="none"
             background="transparent"
             width="100%"
           />
         ) }
-        { props.hasConsole && (
+        { hasConsole && (
           <ConsoleSection
-            format={props.format}
+            format={format}
             initialValue={initialValue}
             onRef={v => { consoleSection.current = v }}
-            palette={props.palette}
+            palette={palette}
           />
         ) }
-        { props.hasButtons && (
+        { hasButtons && (
           <ButtonsSection
             cancelLabel={props.cancelLabel}
             isSoft={props.isSoft}
             onCancel={handleCancel}
             onSave={handleSave}
-            palette={props.palette}
+            palette={palette}
             saveLabel={props.saveLabel}
           />
         ) }
-        { props.hasPalette && (
+        { hasPalette && (
           <PaletteSection
-            canAddColorToPalette={props.canAddColorToPalette}
-            format={props.format}
-            palette={props.palette}
+            canAddColorToPalette={canAddColorToPalette}
+            format={format}
+            palette={palette}
             paletteColors={props.paletteColors}
             setPaletteColors={props.setPaletteColors}
           />
@@ -147,17 +157,6 @@ const ColorPicker: React.FC<Props> = props => {
       </ColorPickerElement>
     </ColorPickerProps.Provider>
   )
-}
-
-ColorPicker.defaultProps = {
-  format: ColorPickerFormat.HEX,
-  canAddColorToPalette: true,
-  hasButtons: true,
-  hasConsole: true,
-  hasOpacityPicker: true,
-  hasPalette: true,
-  size: 'medium',
-  palette: 'primary',
 }
 
 export default ColorPicker

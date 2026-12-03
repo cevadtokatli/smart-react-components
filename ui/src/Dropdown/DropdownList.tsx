@@ -6,7 +6,7 @@ import DropdownListElement from '../components/Dropdown/DropdownListElement'
 import { getWaveEffectPalette } from '../util/wave-effect'
 
 export interface Props extends Partial<ResponsiveProp<'size', SizeProp>> {
-  children: JSX.Element | JSX.Element[]
+  children: React.JSX.Element | React.JSX.Element[]
   elementProps?: JSXElementProps
   hasHover?: boolean
   hasWaveEffect?: boolean
@@ -20,36 +20,40 @@ interface PrivateProps {
   setStatus: SetState<boolean>
 }
 
-const DropdownList = React.forwardRef<HTMLDivElement, Props>((props: Props & PrivateProps, forwardRef) => {
+const DropdownList = React.forwardRef<HTMLDivElement, Props>((
+  {
+    elementProps = {},
+    hasHover = true,
+    hasWaveEffect = true,
+    isOutline = true,
+    palette = 'primary',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
+  const privateProps = props as any as PrivateProps
+
   const theme = useTheme() as Theme
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, props.palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, palette, isOutline, props.isSoft, theme.$.vars.isDarkMode])
 
   return (
     <DropdownListElement
-      dropdownListSize={props.size}
+      dropdownListSize={size}
       dropdownListSizeSm={props.sizeSm}
       dropdownListSizeMd={props.sizeMd}
       dropdownListSizeLg={props.sizeLg}
       dropdownListSizeXl={props.sizeXl}
-      isOutline={props.isOutline}
+      isOutline={isOutline}
       isSoft={props.isSoft}
-      palette={props.palette}
+      palette={palette}
       ref={forwardRef}
-      {...props.elementProps}
+      {...elementProps}
     >
-      { (Array.isArray(props.children) ? props.children : [props.children]).map((item, idx) => item && React.cloneElement(item, { key: item.key ?? idx, hasHover: props.hasHover, hasWaveEffect: props.hasWaveEffect, isOutline: props.isOutline, isSoft: props.isSoft, palette: props.palette, setStatus: props.setStatus, waveEffectPalette })) }
+      { (Array.isArray(props.children) ? props.children : [props.children]).map((item, idx) => item && React.cloneElement(item, { key: item.key ?? idx, hasHover: hasHover, hasWaveEffect: hasWaveEffect, isOutline: isOutline, isSoft: props.isSoft, palette: palette, setStatus: privateProps.setStatus, waveEffectPalette })) }
     </DropdownListElement>
   )
 })
-
-DropdownList.defaultProps = {
-  elementProps: {},
-  hasHover: true,
-  hasWaveEffect: true,
-  isOutline: true,
-  palette: 'primary',
-  size: 'medium',
-}
 
 export default DropdownList

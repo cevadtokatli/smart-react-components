@@ -21,13 +21,13 @@ const PickerSection: React.FC<Props> = ({ hasOpacityPicker, onDrag }) => {
   const minorPicker = React.useRef<PickerRef>(null)
   const opacityPicker = React.useRef<PickerRef>(null)
 
-  const handleStart = (onMove: (e: Event) => void, onEnd: () => void) => {
+  const handleStart = (onMove: (e: MouseEvent) => void, onEnd: () => void) => {
     addEventListener(document, ['mousemove', 'touchmove'], onMove)
     addEventListener(document, ['mouseup', 'touchend'], onEnd)
     document.body.style.userSelect = 'none'
   }
 
-  const handleEnd = (onMove: (e: Event) => void, onEnd: () => void) => {
+  const handleEnd = (onMove: (e: MouseEvent) => void, onEnd: () => void) => {
     removeEventListener(document, ['mousemove', 'touchmove'], onMove)
     removeEventListener(document, ['mouseup', 'touchend'], onEnd)
     document.body.style.userSelect = 'initial'

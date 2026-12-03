@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { OrderPosition } from '../../types'
@@ -18,7 +19,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Div).attrs<Props>(({ hasBackground, iconPosition }) => ({
+interface PrivateProps extends Props {
+  getAlertIconSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ hasBackground, iconPosition }) => ({
   getAlertIconSize: (v, t) => `
     padding: 0 ${toCSSValue(t.$.size.alert[v].padding.x)(v => v / 2)};
 

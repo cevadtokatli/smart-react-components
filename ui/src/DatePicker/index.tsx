@@ -30,8 +30,14 @@ export interface Props extends IntrinsicStyledCoreProps, SizeProps {
   value: Date
 }
 
-const DatePicker: React.FC<Props> = props => {
-  const [selectedPicker, setSelectedPicker] = React.useState<DatePickerSelectedPicker>(props.pickerType !== DatePickerType.TIME ? DatePickerSelectedPicker.DATE : DatePickerSelectedPicker.TIME)
+const DatePicker: React.FC<Props> = ({
+  palette = 'primary',
+  pickerType = DatePickerType.DATE_TIME,
+  size = 'medium',
+  timeType = DatePickerTimeType.T12,
+  ...props
+}) => {
+  const [selectedPicker, setSelectedPicker] = React.useState<DatePickerSelectedPicker>(pickerType !== DatePickerType.TIME ? DatePickerSelectedPicker.DATE : DatePickerSelectedPicker.TIME)
   const [selectedDate, setSelectedDate] = React.useState<Date>(props.value ?? new Date())
   const [selectedDatePicker, setSelectedDatePicker] = React.useState<DatePickerSelectedDatePicker>(DatePickerSelectedDatePicker.WEEK)
 
@@ -45,8 +51,8 @@ const DatePicker: React.FC<Props> = props => {
         {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
         hasCloseIcon={props.hasCloseIcon}
         isSoft={props.isSoft}
-        palette={props.palette}
-        pickerType={props.pickerType}
+        palette={palette}
+        pickerType={pickerType}
         onClose={props.onClose}
         selectedPicker={selectedPicker}
         setSelectedPicker={setSelectedPicker}
@@ -72,7 +78,7 @@ const DatePicker: React.FC<Props> = props => {
               key={DatePickerSelectedPicker.DATE}
               {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
               isSoft={props.isSoft}
-              palette={props.palette}
+              palette={palette}
               selectedDate={selectedDate}
               selectedPicker={selectedDatePicker}
               setSelectedDate={setSelectedDate}
@@ -84,9 +90,9 @@ const DatePicker: React.FC<Props> = props => {
               key={DatePickerSelectedPicker.TIME}
               {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
               isSoft={props.isSoft}
-              palette={props.palette}
+              palette={palette}
               setValue={props.setValue}
-              timeType={props.timeType}
+              timeType={timeType}
               value={props.value}
             />
           </CSSTransitionSwitch>
@@ -94,7 +100,7 @@ const DatePicker: React.FC<Props> = props => {
         { props.hasButtons && (
           <DatePickerButtons
             isSoft={props.isSoft}
-            palette={props.palette}
+            palette={palette}
             onCancel={props.onCancel}
             onSave={props.onSave}
           />
@@ -102,13 +108,6 @@ const DatePicker: React.FC<Props> = props => {
       </Section>
     </DatePickerElement>
   )
-}
-
-DatePicker.defaultProps = {
-  palette: 'primary',
-  pickerType: DatePickerType.DATE_TIME,
-  size: 'medium',
-  timeType: DatePickerTimeType.T12,
 }
 
 export default DatePicker

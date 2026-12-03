@@ -1,10 +1,12 @@
 import Div from '@smart-react-components/core/Element/Div'
+import SvgElement from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, Partial, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
 import React from 'react'
 import styled from 'styled-components'
 
-const Container = styled.div.attrs({
+const Container = styled(Div).attrs({
   className: 'src-checkbox-container',
 })<{ palette: PaletteProp }>(({ theme, palette }) => `
   border: solid 2px ${theme.$.palette[palette].checkbox?.border ?? theme.$.color.dynamic.accent};
@@ -26,7 +28,7 @@ const Rectangle = styled.div.attrs({
   width: calc(100% + 4px);
 `
 
-const Svg = styled.svg.attrs({
+const Svg = styled(SvgElement).attrs({
   children: <path d="M3.5,17.2l7.6,7.6L28.5,7.3" />,
   className: 'src-checkbox-svg',
   viewBox: '0 0 32 32',
@@ -44,7 +46,7 @@ const Svg = styled.svg.attrs({
   }
 `)
 
-const IndeterminateMark = styled.div.attrs({
+const IndeterminateMark = styled(Div).attrs({
   className: 'src-checkbox-indeterminate-mark',
 })<{ palette: PaletteProp }>(({ theme, palette }) => `
   background: ${theme.$.palette[palette].checkbox?.active?.mark ?? theme.$.color.white};
@@ -52,7 +54,7 @@ const IndeterminateMark = styled.div.attrs({
   margin-top: -1px;
   opacity: 0;
   position: absolute;
-  trasnform: scaleX(0) rotate(45deg);
+  transform: scaleX(0) rotate(45deg);
   transition-duration: 200ms;
   transition-property: opacity, transform;
   transition-timing-function: ease-in-out;
@@ -71,7 +73,11 @@ export interface Props extends
   shape?: ShapeProp
 }
 
-export default styled(Div).attrs<Props>(({ children, isIndeterminate, palette }) => ({
+interface PrivateProps extends Props {
+  getCheckboxSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ children, isIndeterminate, palette }) => ({
   children: (
     <>
       { children && children }

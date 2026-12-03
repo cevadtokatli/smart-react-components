@@ -10,7 +10,23 @@ export interface Props extends Omit<InputProps, 'type'> {
   resize?: Property<Resize>
 }
 
-const Textarea = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const Textarea = React.forwardRef<HTMLInputElement, Props>(({
+    areaMaxHeight = 350,
+    areaMinHeight = 150,
+    containerProps = {},
+    hasBorder = true,
+    inputProps = {},
+    isBlock = true,
+    isOutline = true,
+    palette = 'primary',
+    resize = 'none',
+    shape = 'rectangle',
+    size = 'medium',
+    template = <InputElement as="textarea" />,
+    ...props
+  },
+  forwardRef
+) => {
   const ref = React.useRef<HTMLInputElement>(null)
 
   const calculateHeight = () => {
@@ -24,17 +40,17 @@ const Textarea = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) =
 
     let height = el.scrollHeight + 5
 
-    if (height < props.areaMinHeight) {
-      height = props.areaMinHeight
-    } else if (props.areaMaxHeight > -1 && height > props.areaMaxHeight) {
-      height = props.areaMaxHeight
+    if (height < areaMinHeight) {
+      height = areaMinHeight
+    } else if (areaMaxHeight > -1 && height > areaMaxHeight) {
+      height = areaMaxHeight
     }
 
     el.style.height = `${height}px`
   }
 
   React.useEffect(() => {
-    if (props.areaMaxHeight > -1 || props.areaMinHeight > -1) {
+    if (areaMaxHeight > -1 || areaMinHeight > -1) {
       const calculateHeightDebounce = debounce(calculateHeight)
 
       addEventListener(window, ['resize'], calculateHeightDebounce)
@@ -43,29 +59,29 @@ const Textarea = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) =
         removeEventListener(window, ['resize'], calculateHeightDebounce)
       }
     }
-  }, [props.areaMaxHeight, props.areaMinHeight])
+  }, [areaMaxHeight, areaMinHeight])
 
   React.useEffect(() => {
-    if (props.areaMaxHeight > -1 || props.areaMinHeight > -1) {
+    if (areaMaxHeight > -1 || areaMinHeight > -1) {
       calculateHeight()
     }
-  }, [props.value, props.areaMaxHeight, props.areaMinHeight])
+  }, [props.value, areaMaxHeight, areaMinHeight])
 
   return (
     <Input
       {...props}
+      containerProps={containerProps}
+      hasBorder={hasBorder}
+      inputProps={inputProps}
+      isBlock={isBlock}
+      isOutline={isOutline}
+      palette={palette}
       ref={forwardRef ?? ref}
-      template={React.cloneElement(props.template, { resize: props.resize })}
+      shape={shape}
+      size={size}
+      template={React.cloneElement(template, { resize })}
     />
   )
 })
-
-Textarea.defaultProps = {
-  ...Input.defaultProps,
-  areaMaxHeight: 350,
-  areaMinHeight: 150,
-  resize: 'none',
-  template: <InputElement as="textarea" />,
-}
 
 export default Textarea

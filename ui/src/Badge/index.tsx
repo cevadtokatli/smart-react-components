@@ -25,7 +25,13 @@ export interface Props extends
   shape?: ShapeProp
 }
 
-const Badge: React.FC<Props> = props => {
+const Badge: React.FC<Props> = ({
+  elementProps = {},
+  palette = 'primary',
+  shape = 'rectangle',
+  size = 'medium',
+  ...props
+}) => {
   const getContent = () => {
     const children = !Array.isArray(props.children) ? [props.children] : props.children
     const content = []
@@ -33,14 +39,14 @@ const Badge: React.FC<Props> = props => {
     let iconRight = null
 
     for (let i = 0; i < children.length; i++) {
-      const item = children[i] as JSX.Element
+      const item = children[i] as React.JSX.Element
       if (item.type?.displayName === 'SRCBadgeIcon') {
         const iconEl = React.cloneElement(item, {
           isOutline: props.isOutline,
           isSoft: props.isSoft,
-          palette: props.palette,
+          palette,
           position: i === 0 ? OrderPosition.LEFT : OrderPosition.RIGHT,
-          shape: props.shape,
+          shape,
         })
 
         if (i === 0) {
@@ -76,7 +82,7 @@ const Badge: React.FC<Props> = props => {
 
   return (
     <BadgeElement
-      badgeSize={props.size}
+      badgeSize={size}
       badgeSizeSm={props.sizeSm}
       badgeSizeMd={props.sizeMd}
       badgeSizeLg={props.sizeLg}
@@ -88,21 +94,14 @@ const Badge: React.FC<Props> = props => {
       isFixedSize={props.isFixedSize}
       isOutline={props.isOutline}
       isSoft={props.isSoft}
-      palette={props.palette}
-      shape={props.shape}
+      palette={palette}
+      shape={shape}
       {...extractElementProps(props, [clickEvents, intrinsicStyledCoreProps, intrinsicStyledPositionProps])}
-      {...props.elementProps}
+      {...elementProps}
     >
       {children}
     </BadgeElement>
   )
-}
-
-Badge.defaultProps = {
-  elementProps: {},
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
 }
 
 export default Badge

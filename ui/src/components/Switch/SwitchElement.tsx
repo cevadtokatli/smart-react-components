@@ -1,14 +1,15 @@
 import Div from '@smart-react-components/core/Element/Div'
-import { PaletteProp } from '@smart-react-components/core/types'
+import { Theme } from '@smart-react-components/core/theme'
+import { PaletteProp, SizeProp } from '@smart-react-components/core/types'
 import React from 'react'
 import styled from 'styled-components'
 import { Props } from '../Checkbox/CheckboxElement'
 import { extractNumberUnit, toCSSValue } from '../../util/css'
 
-const Slider = styled.div.attrs({
+const Slider = styled(Div).attrs({
   className: 'switch-slider',
 })<{ palette: PaletteProp }>(({ theme, palette }) => `
-  background: ${theme.$.palette[palette].slider?.mark ?? theme.$.color.white};
+  background: ${theme.$.palette[palette].switch?.mark ?? theme.$.color.white};
   border-radius: 100%;
   box-shadow: 0 1px 3px rgba(0,0,0,.4);
   left: 0;
@@ -18,7 +19,11 @@ const Slider = styled.div.attrs({
   transition-property: left, right;
 `)
 
-export default styled(Div).attrs<Props>(({ children, isChecked, palette }) => ({
+interface PrivateProps extends Props {
+  getCheckboxSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ children, isChecked, palette }) => ({
   children: (
     <>
       {children}
@@ -41,7 +46,7 @@ export default styled(Div).attrs<Props>(({ children, isChecked, palette }) => ({
       }
     }
   `,
-}))<Props>(({ theme, isChecked, isOutline, isSoft, palette }: Props) => `
+}))<Props>(({ theme, isChecked, isOutline, isSoft, palette }) => `
   border: solid 1px ${theme.$.color.dynamic.accent};
   border-radius: 20px;
   box-sizing: border-box;

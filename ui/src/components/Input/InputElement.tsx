@@ -1,5 +1,6 @@
 import Input from '@smart-react-components/core/Element/Input'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, Partial, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import { getColor } from '@smart-react-components/core/util/color'
 import styled from 'styled-components'
@@ -21,7 +22,11 @@ export interface Props extends
   palette?: PaletteProp
 }
 
-export default styled(Input).attrs<Props>(({ className = '', hasLeftAddon, hasRightAddon, isInput = true }) => ({
+export interface PrivateProps extends Props {
+  getInputSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Input).attrs<PrivateProps>(({ className = '', hasLeftAddon, hasRightAddon, isInput = true }) => ({
   ...(!isInput && { as: 'div' }),
   className: `src-input ${className}`,
   getInputSize: (v, t) => `
@@ -43,7 +48,7 @@ export default styled(Input).attrs<Props>(({ className = '', hasLeftAddon, hasRi
     }
   `,
   isInput,
-}))<Props>(({ theme, cursorKey, isDisabled, isFocused, isInput, isOutline, isSoft, palette }: Props) => `
+}))<Props>(({ theme, cursorKey, isDisabled, isFocused, isInput, isOutline, isSoft, palette }) => `
   border: 0;
   border-radius: 0;
   flex: 1 1 auto;

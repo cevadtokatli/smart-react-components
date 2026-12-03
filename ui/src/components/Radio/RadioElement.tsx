@@ -1,12 +1,13 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, Partial, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import React from 'react'
 import styled from 'styled-components'
 import { toCSSValue } from '../../util/css'
 import { calculateRadioInnerCircleSize } from '../../util/radio'
 
-const Container = styled.div.attrs({
+const Container = styled(Div).attrs({
   className: 'src-radio-container',
 })<{ palette: PaletteProp }>(({ theme, palette }) => `
   align-items: center;
@@ -31,7 +32,7 @@ const OuterCircle = styled.div.attrs({
   transition-property: height, width;
 `
 
-const InnerCircle = styled.div.attrs({
+const InnerCircle = styled(Div).attrs({
   className: 'src-radio-inner-circle',
 })<{ palette: PaletteProp }>(({ theme, palette }) => `
   background: ${theme.$.palette[palette].radio?.active?.mark ?? theme.$.color.white};
@@ -48,7 +49,11 @@ interface Props extends
   palette?: PaletteProp
 }
 
-export default styled(Div).attrs<Props>(({ children, palette }) => ({
+interface PrivateProps extends Props {
+  getRadioSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ children, palette }) => ({
   children: (
     <>
       { children && children }
@@ -68,7 +73,7 @@ export default styled(Div).attrs<Props>(({ children, palette }) => ({
       width: ${toCSSValue(t.$.size.radio[v])(v => calculateRadioInnerCircleSize(v))};
     }
   `,
-}))<Props>(({ theme, isChecked, isOutline, isSoft, palette }: Props) => `
+}))<Props>(({ theme, isChecked, isOutline, isSoft, palette }) => `
   position: relative;
 
   ${!isOutline

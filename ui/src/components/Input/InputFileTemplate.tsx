@@ -8,7 +8,7 @@ import InputElement from './InputElement'
 import InputPlaceholder from './InputPlaceholder'
 
 interface Props extends Partial<ResponsiveProp<'inputSize', SizeProp>> {
-  children?: JSX.Element
+  children?: React.JSX.Element
   hasBorder?: boolean
   hasLeftAddon?: boolean
   hasRightAddon?: boolean

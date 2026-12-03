@@ -1,14 +1,20 @@
 import Div from '@smart-react-components/core/Element/Div'
 import React from 'react'
+import { Theme } from '@smart-react-components/core/theme'
+import { SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import PickerElement, { Props as PickerElementProps } from './PickerElement'
 
 interface Props extends PickerElementProps {
   bgElRef: React.MutableRefObject<HTMLDivElement>
-  children: JSX.Element
+  children: React.JSX.Element
 }
 
-export default styled(PickerElement).attrs<Props>(({ bgElRef, children, value }) => ({
+interface PrivateProps extends Props {
+  getColorPickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(PickerElement).attrs<PrivateProps>(({ bgElRef, children }) => ({
   children: (
     <div className="src-color-picker-major-picker-bg" ref={bgElRef}>
       <Div

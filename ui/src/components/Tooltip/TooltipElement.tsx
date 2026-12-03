@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import PopoverArrow from '../Popover/PopoverArrow'
@@ -14,12 +15,16 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Div).attrs({
+interface PrivateProps extends Props {
+  getTooltipSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getTooltipSize: (v, t) => `
     font-size: ${t.$.size.tooltip[v].fontSize};
     padding: ${t.$.size.tooltip[v].padding.y} ${t.$.size.tooltip[v].padding.x};
   `,
-})(({ theme, duration, hasTransition, isSoft, palette }: Props) => `
+})<Props>(({ theme, duration, hasTransition, isSoft, palette }) => `
   border-radius: ${theme.$.radius.tooltip};
   box-shadow: 0 0 10px 1px ${theme.$.palette[palette].tooltip?.shadow ?? theme.$.palette[palette].shadow};
   box-sizing: border-box;

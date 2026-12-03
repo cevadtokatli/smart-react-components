@@ -1,5 +1,5 @@
 import { JSXChildren } from '@smart-react-components/core/types'
-import { cloneElement, useCallback, useMemo, useRef } from 'react'
+import { cloneElement, JSX, useCallback, useMemo, useRef } from 'react'
 
 interface Props {
   children: JSXChildren

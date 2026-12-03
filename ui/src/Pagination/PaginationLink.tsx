@@ -9,11 +9,16 @@ export interface Props extends LinkProps {
   isActive?: boolean
 }
 
-const PaginationLink: React.FC<Props> = (props: Props & PaginationItemPrivateProps) => {
+const PaginationLink: React.FC<Props> = ({
+  isExact = true,
+  ...props
+}) => {
+  const privateProps = props as any as PaginationItemPrivateProps
+
   const { children, handleOnClick, isActive, to } = useLink({
     children: props.children,
     isDisabled: props.isDisabled,
-    isExact: props.isExact,
+    isExact,
     onClick: null,
     path: props.path,
     to: props.to,
@@ -28,25 +33,21 @@ const PaginationLink: React.FC<Props> = (props: Props & PaginationItemPrivatePro
       {children}
     </A>
   )
-  const El = props.hasWaveEffect ? <WaveEffect palette={props.waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
+  const El = privateProps.hasWaveEffect ? <WaveEffect palette={privateProps.waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
 
   return (
     <PaginationItemElement
       isActive={props.isActive ?? isActive}
       isDisabled={props.isDisabled}
-      isFixedSize={props.isFixedSize}
-      isOutline={props.isOutline}
-      isSoft={props.isSoft}
-      palette={props.palette}
-      shape={props.shape}
+      isFixedSize={privateProps.isFixedSize}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
+      shape={privateProps.shape}
     >
       {El}
     </PaginationItemElement>
   )
-}
-
-PaginationLink.defaultProps = {
-  isExact: true,
 }
 
 export default PaginationLink

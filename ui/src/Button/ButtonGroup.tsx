@@ -5,18 +5,17 @@ import ButtonList from './ButtonList'
 
 export interface Props extends ButtonListGenericProps {}
 
-const ButtonGroup: React.FC<Props> = props => (
+const ButtonGroup: React.FC<Props> = ({
+  shape = 'rectangle',
+  ...props
+}) => (
   <ButtonList
     {...props}
     hasSpace={false}
-    template={<ButtonGroupElement shape={props.shape} />}
+    template={<ButtonGroupElement shape={shape} />}
   >
     {props.children}
   </ButtonList>
 )
-
-ButtonGroup.defaultProps = {
-  shape: 'rectangle',
-}
 
 export default ButtonGroup

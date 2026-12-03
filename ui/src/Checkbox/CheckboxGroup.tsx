@@ -11,7 +11,7 @@ export interface Props extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
   active?: FormValue[]
-  children: JSX.Element[]
+  children: React.JSX.Element[]
   isBlock?: boolean
   isOutline?: boolean
   isRequired?: boolean
@@ -21,7 +21,7 @@ export interface Props extends
   position?: OrderPosition
   setActive?: SetState<FormValue[]>
   shape?: ShapeProp
-  template?: JSX.Element
+  template?: React.JSX.Element
 }
 
 const CheckboxGroup: React.FC<Props> = props => (

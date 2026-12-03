@@ -1,6 +1,7 @@
 import Circle from '@smart-react-components/core/Element/Circle'
 import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import React from 'react'
 import styled from 'styled-components'
@@ -11,7 +12,11 @@ interface Props extends
   loadingColor: string
 }
 
-export default styled(Svg).attrs<Props>(({ loadingColor }) => ({
+interface PrivateProps extends Props {
+  getLoadingSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Svg).attrs<PrivateProps>(({ loadingColor }) => ({
   children: <Circle cx="22" cy="22" r="20" stroke={loadingColor} strokeWidth={4} />,
   getLoadingSize: (v, t) => `
     height: ${t.$.size.loading[v]};

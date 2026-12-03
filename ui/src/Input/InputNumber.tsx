@@ -40,11 +40,23 @@ export interface Props extends
   setValue?: SetState<number>
   shape?: ShapeProp
   step?: number
-  template?: JSX.Element
+  template?: React.JSX.Element
   value?: number
 }
 
-const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const InputNumber = React.forwardRef<HTMLInputElement, Props>((
+  {
+    hasBorder = true,
+    isBlock = true,
+    isOutline = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    template = <InputNumberTemplate />,
+    ...props
+  },
+  forwardRef
+) => {
   /**
    * Converts the input string value to number.
    * If value cannot be number, returns the current value.
@@ -86,14 +98,14 @@ const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef
     rightAddon: props.rightAddon,
     props: {
       cursorKey: 'input',
-      hasBorder: props.hasBorder,
+      hasBorder,
       isDisabled: props.isDisabled,
       isFocused,
-      isOutline: props.isOutline,
+      isOutline,
       isSoft: props.isSoft,
-      palette: props.palette,
-      shape: props.shape,
-      size: props.size,
+      palette,
+      shape,
+      size,
       sizeSm: props.sizeSm,
       sizeMd: props.sizeMd,
       sizeLg: props.sizeLg,
@@ -105,14 +117,14 @@ const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef
     <FormBlockLabel
       {...extractElementProps(props, [intrinsicStyledFlexProps, intrinsicStyledMarginProps])}
       cursorKey="input"
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
-      isBlock={props.isBlock}
+      isBlock={isBlock}
       isDisabled={props.isDisabled}
-      palette={props.palette}
+      palette={palette}
     >
       { props.label && <span>{props.label}</span> }
       <Div
@@ -121,18 +133,18 @@ const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef
       >
         { leftAddon?.props?.isSeparated && leftAddon }
         <InputWrapper
-          hasBorder={props.hasBorder}
+          hasBorder={hasBorder}
           hasSeparatedLeftAddon={leftAddon?.props?.isSeparated}
           hasSeparatedRightAddon={rightAddon?.props?.isSeparated}
           isDisabled={props.isDisabled}
           isFocused={isFocused}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
-          shape={props.shape}
+          palette={palette}
+          shape={shape}
         >
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
-          { React.cloneElement(props.template, {
+          { React.cloneElement(template, {
             ...extractElementProps(props, [changeEvents, focusEvents, keyboardEvents, intrinsicStyledSizeProps]),
             ...(typeof props.defaultValue !== 'undefined' && { defaultValue: (props.defaultValue ?? '') }),
             ...(props.isDisabled && { disabled: true }),
@@ -142,24 +154,24 @@ const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef
             ...(typeof props.min !== 'undefined' && { min: props.min }),
             ...(typeof props.step !== 'undefined' && { step: props.step }),
             ...(typeof props.value !== 'undefined' && { value: (props.value ?? '') }),
-            hasBorder: props.hasBorder,
+            hasBorder,
             hasLeftAddon: !!leftAddon,
             hasRightAddon: !!rightAddon,
-            inputSize: props.size,
+            inputSize: size,
             inputSizeSm: props.sizeSm,
             inputSizeMd: props.sizeMd,
             inputSizeLg: props.sizeLg,
             inputSizeXl: props.sizeXl,
             isDisabled: props.isDisabled,
             isFocused,
-            isOutline: props.isOutline,
+            isOutline,
             isSoft: props.isSoft,
             onBlur: handleOnBlur,
             onChange: handleOnChange,
             onFocus: handleOnFocus,
-            palette: props.palette,
+            palette,
             ref: forwardRef,
-            shape: props.shape,
+            shape,
           }) }
           { (rightAddon && !rightAddon?.props?.isSeparated) && rightAddon }
         </InputWrapper>
@@ -168,15 +180,5 @@ const InputNumber = React.forwardRef<HTMLInputElement, Props>((props, forwardRef
     </FormBlockLabel>
   )
 })
-
-InputNumber.defaultProps = {
-  hasBorder: true,
-  isBlock: true,
-  isOutline: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-  template: <InputNumberTemplate />,
-}
 
 export default InputNumber

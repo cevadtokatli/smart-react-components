@@ -10,14 +10,25 @@ import useSelectBoxItemList from '../hooks/useSelectBoxItemList'
 import { FormValue } from '../types'
 import { ButtonGenericProps } from '../types/button'
 
-interface Props extends ButtonGenericProps<JSX.Element> {
+interface Props extends ButtonGenericProps<React.JSX.Element> {
   active: FormValue | FormValue[]
   hasHover?: boolean
   placeholder?: string
   setActive: SetState<FormValue | FormValue[]>
 }
 
-const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
+const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((
+  {
+    hasHover = true,
+    hasWaveEffect = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    waveEffectPalette = 'light',
+    ...props
+  },
+  forwardRef
+) => {
   const ref = React.useRef<HTMLDivElement>(null)
 
   const { itemList } = useSelectBoxItemList({ children: props.children })
@@ -66,7 +77,7 @@ const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((props, forwardRef)
     active: props.active,
     children: Array.isArray(props.children) ? props.children : [props.children],
     dropdownStatus,
-    hasHover: props.hasHover,
+    hasHover,
     isDisabled: props.isDisabled,
     setActive: props.setActive,
     setDropdownStatus,
@@ -94,43 +105,34 @@ const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((props, forwardRef)
         <DropdownArrowIcon />
       </Button>
       <DropdownListElement
-        dropdownListSize={props.size}
+        dropdownListSize={size}
         dropdownListSizeSm={props.sizeSm}
         dropdownListSizeMd={props.sizeMd}
         dropdownListSizeLg={props.sizeLg}
         dropdownListSizeXl={props.sizeXl}
         isOutline={props.isOutline}
         isSoft={props.isSoft}
-        palette={props.palette}
+        palette={palette}
       >
         { (Array.isArray(props.children) ? props.children : [props.children]).map((item, idx) => React.cloneElement(item, {
           key: item.key ?? idx,
           active: props.active,
           cursorKey: 'selectBox',
           hasHover: false,
-          hasWaveEffect: props.hasWaveEffect,
+          hasWaveEffect,
           hovered,
           isEmbedded: false,
           isOutline: props.isOutline,
           isSoft: props.isSoft,
-          palette: props.palette,
+          palette,
           setActive: handleOptionClick,
-          setHovered: props.hasHover ? setHovered : null,
-          waveEffectPalette: props.waveEffectPalette,
+          setHovered: hasHover ? setHovered : null,
+          waveEffectPalette,
           ...(props.isDisabled && { isDisabled: true }),
         })) }
       </DropdownListElement>
     </Dropdown>
   )
 })
-
-ButtonSelect.defaultProps = {
-  hasHover: true,
-  hasWaveEffect: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-  waveEffectPalette: 'light',
-}
 
 export default ButtonSelect

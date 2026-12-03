@@ -23,11 +23,20 @@ export interface Props extends
   palette?: PaletteProp
   position?: OrderPosition
   setActive?: SetState<FormValue>
-  template?: JSX.Element
+  template?: React.JSX.Element
   value: FormValue
 }
 
-const Radio = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const Radio = React.forwardRef<HTMLInputElement, Props>((
+  {
+    palette = 'primary',
+    position = OrderPosition.RIGHT,
+    size = 'medium',
+    template = <RadioElement />,
+    ...props
+  },
+  forwardRef
+) => {
   const handleOnChange = () => {
     if (!props.isDisabled) {
       props.setActive(props.value)
@@ -48,29 +57,29 @@ const Radio = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
 
   return (
     <FormInlineLabel
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
       isBlock={props.isBlock}
       isDisabled={props.isDisabled}
-      labelPosition={props.position}
-      palette={props.palette}
+      labelPosition={position}
+      palette={palette}
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
     >
-      { React.cloneElement(props.template, {
+      { React.cloneElement(template, {
         children: (
           <>
             {input}
-            {props.template.props.children}
+            {template.props.children}
           </>
         ),
         isChecked: props.value === props.active,
         isOutline: props.isOutline,
         isSoft: props.isSoft,
-        palette: props.palette,
-        radioSize: props.size,
+        palette,
+        radioSize: size,
         radioSizeSm: props.sizeSm,
         radioSizeMd: props.sizeMd,
         radioSizeLg: props.sizeLg,
@@ -80,12 +89,5 @@ const Radio = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
     </FormInlineLabel>
   )
 })
-
-Radio.defaultProps = {
-  palette: 'primary',
-  position: OrderPosition.RIGHT,
-  size: 'medium',
-  template: <RadioElement />,
-}
 
 export default Radio

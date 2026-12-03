@@ -27,36 +27,43 @@ interface PrivateProps {
   shape: ShapeProp
 }
 
-const InputAddon = React.forwardRef<HTMLDivElement, Props>((props: Props & PrivateProps, forwardRef) => (
-  <InputAddonElement
-    addonPosition={props.position}
-    cursorKey={props.cursorKey}
-    hasBorder={props.hasBorder}
-    inputSize={props.size}
-    inputSizeSm={props.sizeSm}
-    inputSizeMd={props.sizeMd}
-    inputSizeLg={props.sizeLg}
-    inputSizeXl={props.sizeXl}
-    isClickable={isItemClickable(props)}
-    isDisabled={props.isDisabled}
-    isFocused={props.isFocused}
-    isOutline={props.isOutline}
-    isReadOnly={props.isReadOnly}
-    isSeparated={props.isSeparated}
-    isSoft={props.isSoft}
-    palette={props.palette}
-    ref={forwardRef}
-    shape={props.shape}
-    {...extractElementProps(props, [clickEvents])}
-    {...props.elementProps}
-  >
-    {props.children}
-  </InputAddonElement>
-))
+const InputAddon = React.forwardRef<HTMLDivElement, Props>((
+  {
+    elementProps = {},
+    ...props
+  },
+  forwardRef
+) => {
+    const privateProps = props as any as PrivateProps
 
-InputAddon.defaultProps = {
-  elementProps: {},
-}
+    return (
+      <InputAddonElement
+        addonPosition={privateProps.position}
+        cursorKey={privateProps.cursorKey}
+        hasBorder={privateProps.hasBorder}
+        inputSize={props.size}
+        inputSizeSm={props.sizeSm}
+        inputSizeMd={props.sizeMd}
+        inputSizeLg={props.sizeLg}
+        inputSizeXl={props.sizeXl}
+        isClickable={isItemClickable(props)}
+        isDisabled={privateProps.isDisabled}
+        isFocused={privateProps.isFocused}
+        isOutline={props.isOutline}
+        isReadOnly={privateProps.isReadOnly}
+        isSeparated={props.isSeparated}
+        isSoft={props.isSoft}
+        palette={props.palette}
+        ref={forwardRef}
+        shape={privateProps.shape}
+        {...extractElementProps(props, [clickEvents])}
+        {...elementProps}
+      >
+        {props.children}
+      </InputAddonElement>
+    )
+  }
+)
 
 InputAddon.displayName = 'SRCAddon'
 

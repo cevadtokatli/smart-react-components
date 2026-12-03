@@ -4,24 +4,28 @@ import React from 'react'
 import { PrivateProps } from './DropdownItem'
 
 export interface Props {
-  children: JSX.Element | JSX.Element[]
+  children: React.JSX.Element | React.JSX.Element[]
   label: ContentElement
 }
 
-const DropdownCategory: React.FC<Props> = ({ children, hasHover, hasWaveEffect, isOutline, isSoft, label, palette, setStatus, waveEffectPalette }: Props & PrivateProps) => (
-  <>
-    <Div fontWeight={isSoft ? '$fontWeight.bold' : '$fontWeight.semibold'}>{label}</Div>
-    { (Array.isArray(children) ? children : [children]).map((item, idx) => React.cloneElement(item, {
-      key: item.key ?? idx,
-      hasHover,
-      hasWaveEffect,
-      isOutline,
-      isSoft,
-      palette,
-      setStatus,
-      waveEffectPalette,
-    })) }
-  </>
-)
+const DropdownCategory: React.FC<Props> = props => {
+  const privateProps = props as any as PrivateProps
+
+  return (
+    <>
+      <Div fontWeight={privateProps.isSoft ? '$fontWeight.bold' : '$fontWeight.semibold'}>{props.label}</Div>
+      { (Array.isArray(props.children) ? props.children : [props.children]).map((item, idx) => React.cloneElement(item, {
+        key: item.key ?? idx,
+        hasHover: privateProps.hasHover,
+        hasWaveEffect: privateProps.hasWaveEffect,
+        isOutline: privateProps.isOutline,
+        isSoft: privateProps.isSoft,
+        palette: privateProps.palette,
+        setStatus: privateProps.setStatus,
+        waveEffectPalette: privateProps.waveEffectPalette,
+      })) }
+    </>
+  )
+}
 
 export default DropdownCategory

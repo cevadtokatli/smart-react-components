@@ -8,7 +8,19 @@ export interface Props extends ButtonGenericProps<ContentElement> {
   to: string
 }
 
-const ButtonLink = React.forwardRef<HTMLAnchorElement, Props>((props, forwardRef) => {
+const ButtonLink = React.forwardRef<HTMLAnchorElement, Props>((
+  {
+    elementProps = {},
+    hasHover = true,
+    hasWaveEffect = true,
+    isLink = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
   const { children, handleOnClick, to } = useLink({
     children: props.children,
     isDisabled: props.isDisabled,
@@ -20,25 +32,22 @@ const ButtonLink = React.forwardRef<HTMLAnchorElement, Props>((props, forwardRef
       {...props}
       as="a"
       elementProps={{
-        ...props.elementProps,
+        ...elementProps,
         href: to,
         textDecoration: 'none',
       }}
+      hasHover={hasHover}
+      hasWaveEffect={hasWaveEffect}
+      isLink={isLink}
+      ref={forwardRef}
+      palette={palette}
+      shape={shape}
+      size={size}
       onClick={handleOnClick}
     >
       {children}
     </Button>
   )
 })
-
-ButtonLink.defaultProps = {
-  elementProps: {},
-  hasHover: true,
-  hasWaveEffect: true,
-  isLink: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-}
 
 export default ButtonLink

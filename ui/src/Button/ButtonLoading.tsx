@@ -5,7 +5,7 @@ import ButtonLoadingElement from '../components/Button/ButtonLoadingElement'
 import Loading from '../Loading'
 
 interface Props {
-  children?: JSX.Element
+  children?: React.JSX.Element
   hasAnimation?: boolean
 }
 
@@ -16,17 +16,19 @@ interface PrivateProps {
   status: boolean
 }
 
-const ButtonLoading: React.FC<Props> = ({ children, hasAnimation = true, isOutline, isSoft, palette, status }: Props & PrivateProps) => {
-  const getColor = () => `!${palette}.${
-    !isSoft
-      ? !isOutline ? 'font' : 'main'
-      : !isOutline ? 'softFont' : 'soft'
+const ButtonLoading: React.FC<Props> = props => {
+  const privateProps = props as any as PrivateProps
+
+  const getColor = () => `!${privateProps.palette}.${
+    !privateProps.isSoft
+      ? !privateProps.isOutline ? 'font' : 'main'
+      : !privateProps.isOutline ? 'softFont' : 'soft'
   }`
 
   return (
-    <CSSTransition className="src-button-loading" duration={300} hasHideAnimation={hasAnimation} hasShowAnimation={hasAnimation} status={status}>
-      <ButtonLoadingElement hasAnimation={hasAnimation}>
-        { children ?? <Loading color={getColor()} /> }
+    <CSSTransition className="src-button-loading" duration={300} hasHideAnimation={props.hasAnimation} hasShowAnimation={props.hasAnimation} status={privateProps.status}>
+      <ButtonLoadingElement hasAnimation={props.hasAnimation}>
+        { props.children ?? <Loading color={getColor()} /> }
       </ButtonLoadingElement>
     </CSSTransition>
   )

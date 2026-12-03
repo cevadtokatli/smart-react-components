@@ -19,7 +19,7 @@ export interface Props extends Partial<ResponsiveProp<'size', SizeProp>> {
   afterShow?: TransitionAfterCallback
   beforeHide?: TransitionBeforeCallback
   beforeShow?: TransitionBeforeCallback
-  children: [JSX.Element, JSX.Element]
+  children: [React.JSX.Element, React.JSX.Element]
   hasHideAnimation?: boolean
   hasShowAnimation?: boolean
   hoverDelay?: number
@@ -36,7 +36,7 @@ export interface Props extends Partial<ResponsiveProp<'size', SizeProp>> {
 }
 
 const Tooltip = React.forwardRef<HTMLElement, Props>(({ afterHide, afterShow, beforeHide, beforeShow, children, hasHideAnimation = true, hasShowAnimation = true, hoverDelay, isDismissible, isSoft, palette = '!dynamic', position = Position.TOP, setStatus, size = 'medium', sizeSm, sizeMd, sizeLg, sizeXl, space = 0, status, transitionClassName, transitionDuration, triggerInteraction = TriggerInteraction.CLICK | TriggerInteraction.HOVER }, forwardRef) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const triggerEl = React.useRef<HTMLElement>(null)
   const boxEl = React.useRef<HTMLDivElement>(null)
   const arrowEl = React.useRef<SVGSVGElement>(null)

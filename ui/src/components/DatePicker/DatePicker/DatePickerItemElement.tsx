@@ -1,5 +1,6 @@
 import Li from '@smart-react-components/core/Element/Li'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -10,7 +11,11 @@ interface Props extends StyledProps, ResponsiveProp<'datePickerSize', SizeProp> 
   isSoft: boolean
 }
 
-export default styled(Li).attrs<Props>({
+interface PrivateProps extends Props {
+  getDatePickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Li).attrs<PrivateProps>({
   getDatePickerSize: (v, t) => `
     height: ${t.$.size.datePicker[v].itemSize};
     margin: ${t.$.size.datePicker[v].itemSpace} ${t.$.size.datePicker[v].itemSpace};

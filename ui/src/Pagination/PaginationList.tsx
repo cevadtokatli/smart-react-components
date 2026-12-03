@@ -8,7 +8,7 @@ import PaginationListElement from '../components/Pagination/PaginationListElemen
 import { getWaveEffectPalette } from '../util/wave-effect'
 
 export interface Props extends IntrinsicStyledCoreProps {
-  children: JSX.Element[]
+  children: React.JSX.Element[]
   elementProps?: JSXElementProps
   hasWaveEffect?: boolean
   isFixedSize?: boolean
@@ -19,10 +19,15 @@ export interface Props extends IntrinsicStyledCoreProps {
   waveEffectPalette?: PaletteProp
 }
 
-const PaginationList: React.FC<Props> = props => {
+const PaginationList: React.FC<Props> = ({
+  hasWaveEffect = true,
+  palette = 'primary',
+  shape = 'rectangle',
+  ...props
+}) => {
   const theme = useTheme() as Theme
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, props.palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
 
   return (
     <PaginationListElement
@@ -31,22 +36,16 @@ const PaginationList: React.FC<Props> = props => {
     >
       { props.children.map((item, idx) => React.cloneElement(item, {
         key: item.key ?? idx,
-        hasWaveEffect: props.hasWaveEffect,
+        hasWaveEffect,
         isFixedSize: props.isFixedSize,
         isOutline: props.isOutline,
         isSoft: props.isSoft,
-        palette: props.palette,
-        shape: props.shape,
+        palette,
+        shape,
         waveEffectPalette,
       })) }
     </PaginationListElement>
   )
-}
-
-PaginationList.defaultProps = {
-  hasWaveEffect: true,
-  palette: 'primary',
-  shape: 'rectangle',
 }
 
 export default PaginationList

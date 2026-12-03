@@ -27,10 +27,12 @@ export interface PrivateProps {
   waveEffectPalette: PaletteProp
 }
 
-const BreadcrumbItem: React.FC<Props> = (props: Props & PrivateProps) => {
+const BreadcrumbItem: React.FC<Props> = props => {
+  const privateProps = props as any as PrivateProps
+
   const theme = useTheme() as Theme
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.palette, props.isOutline, props.isSoft, props.waveEffectPalette, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [privateProps.palette, privateProps.isOutline, privateProps.isSoft, privateProps.waveEffectPalette, theme.$.vars.isDarkMode])
 
   const AnchorEl = (
     <A
@@ -41,17 +43,17 @@ const BreadcrumbItem: React.FC<Props> = (props: Props & PrivateProps) => {
     </A>
   )
 
-  const El = props.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
+  const El = privateProps.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
 
   return (
     <BreadcrumbItemElement
       isActive={props.isActive}
       isDisabled={props.isDisabled}
-      isOutline={props.isOutline}
-      isSoft={props.isSoft}
-      palette={props.palette}
-      separator={props.separator}
-      shape={props.shape}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
+      separator={privateProps.separator}
+      shape={privateProps.shape}
     >
       {El}
     </BreadcrumbItemElement>

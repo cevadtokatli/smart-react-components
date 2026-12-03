@@ -1,5 +1,6 @@
 import { IntrinsicStyledCoreProps } from '@smart-react-components/core/element-props/intrinsic-styled-core-props'
 import { ContentElement, JSXElementProps, PaletteProp, Partial, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
+import { JSX } from 'react'
 
 export interface ButtonGenericProps<T extends ContentElement> extends
   IntrinsicStyledCoreProps,

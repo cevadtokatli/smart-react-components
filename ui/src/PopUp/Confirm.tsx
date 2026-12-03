@@ -35,7 +35,7 @@ export interface Props {
 }
 
 const Confirm: React.FC<Props> = ({ action, afterHide, afterShow, beforeHide, beforeShow, cancelButtonLabel, cancelButtonPalette, confirmButtonLabel, confirmButtonPalette, hasHideAnimation, hasShowAnimation, hasOverlayBackground, hasOverlayBlurEffect, message, setStatus, status, transitionClassName, transitionDuration, title }) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const [isClicked, setClicked] = React.useState(false)
 
   useChangeEffect(() => {

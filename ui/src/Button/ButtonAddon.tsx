@@ -29,38 +29,39 @@ interface PrivateProps {
   shape: ShapeProp
 }
 
-const ButtonAddon: React.FC<Props> = (props: Props & PrivateProps) => {
+const ButtonAddon: React.FC<Props> = ({
+    elementProps = {},
+    ...props
+}) => {
+  const privateProps = props as any as PrivateProps
+
   const theme = useTheme() as Theme
 
   const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.palette, props.isOutline, props.isSoft, props.waveEffectPalette, theme.$.vars.isDarkMode])
 
   const El = (
     <ButtonAddonElement
-      addonPosition={props.position}
+      addonPosition={privateProps.position}
       buttonSize={props.size}
       buttonSizeSm={props.sizeSm}
       buttonSizeMd={props.sizeMd}
       buttonSizeLg={props.sizeLg}
       buttonSizeXl={props.sizeXl}
-      hasHover={props.hasHover}
+      hasHover={privateProps.hasHover}
       isDisabled={props.isDisabled}
       isOutline={props.isOutline}
       isSeparated={props.isSeparated}
       isSoft={props.isSoft}
       palette={props.palette}
-      shape={props.shape}
+      shape={privateProps.shape}
       {...(!props.isDisabled && extractElementProps(props, [clickEvents]))}
-      {...props.elementProps}
+      {...elementProps}
     >
       {props.children}
     </ButtonAddonElement>
   )
 
-  return props.isSeparated && props.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{El}</WaveEffect> : El
-}
-
-ButtonAddon.defaultProps = {
-  elementProps: {},
+  return props.isSeparated && privateProps.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{El}</WaveEffect> : El
 }
 
 ButtonAddon.displayName = 'SRCAddon'

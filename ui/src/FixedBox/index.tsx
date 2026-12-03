@@ -20,7 +20,7 @@ export interface Props {
   beforeHide?: TransitionBeforeCallback
   beforeShow?: TransitionBeforeCallback
   breakpoint?: Breakpoint
-  children: [JSX.Element, JSX.Element]
+  children: [React.JSX.Element, React.JSX.Element]
   elementProps?: JSXElementProps
   hasHideAnimation?: boolean
   hasShowAnimation?: boolean
@@ -59,7 +59,7 @@ const FixedBox: React.FC<Props> = ({
   transitionDuration,
   triggerInteraction = TriggerInteraction.CLICK,
 }) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const triggerEl = React.useRef<HTMLElement>(null)
   const boxEl = React.useRef<HTMLDivElement>(null)
 

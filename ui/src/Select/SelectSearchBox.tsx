@@ -46,12 +46,22 @@ export interface Props extends
   rightAddon?: ContentElement
   setValue: SetState<string>
   shape?: ShapeProp
-  template?: JSX.Element
+  template?: React.JSX.Element
   value: string
   waveEffectPalette?: PaletteProp
 }
 
-const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((
+  {
+    containerProps = {},
+    dropdownProps = {},
+    hasHover = true,
+    hasWaveEffect = true,
+    isOutline = true,
+    palette = 'primary',
+    size = 'medium',
+    ...props
+  }, forwardRef) => {
   const theme = useTheme() as Theme
 
   const [dropdownStatus, setDropdownStatus] = React.useState(false)
@@ -66,13 +76,13 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwar
     active: props.value,
     children: optionList,
     dropdownStatus,
-    hasHover: props.hasHover,
+    hasHover,
     isDisabled: props.isDisabled,
     setActive: props.setValue,
     setDropdownStatus,
   })
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, props.palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, palette, isOutline, props.isSoft, theme.$.vars.isDarkMode])
 
   useChangeEffect(() => {
     setHovered(undefined)
@@ -85,31 +95,31 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwar
 
   return (
     <Dropdown
-      elementProps={props.dropdownProps}
+      elementProps={dropdownProps}
       status={dropdownStatus}
       setStatus={setDropdownStatus}
     >
       <Input
         {...extractElementProps(props, [changeEvents, focusEvents, intrinsicStyledFlexProps, intrinsicStyledMarginProps, intrinsicStyledSizeProps, keyboardEvents])}
-        containerProps={props.containerProps}
+        containerProps={containerProps}
         hasBorder={props.hasBorder}
         hasSpellCheck={props.hasSpellCheck}
         inputProps={props.inputProps}
         isBlock={props.isBlock}
         isDisabled={props.isDisabled}
-        isOutline={props.isOutline}
+        isOutline={isOutline}
         isReadOnly={props.isReadOnly}
         isRequired={props.isRequired}
         isSoft={props.isSoft}
         label={props.label}
         leftAddon={props.leftAddon}
-        palette={props.palette}
+        palette={palette}
         placeholder={props.placeholder}
         ref={forwardRef}
         rightAddon={props.rightAddon}
         setValue={props.setValue}
         shape={props.shape}
-        size={props.size}
+        size={size}
         sizeSm={props.sizeSm}
         sizeMd={props.sizeMd}
         sizeLg={props.sizeLg}
@@ -118,33 +128,33 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwar
         value={props.value}
       />
       <DropdownListElement
-        dropdownListSize={props.size}
+        dropdownListSize={size}
         dropdownListSizeSm={props.sizeSm}
         dropdownListSizeMd={props.sizeMd}
         dropdownListSizeLg={props.sizeLg}
         dropdownListSizeXl={props.sizeXl}
-        isOutline={props.isOutline}
+        isOutline={isOutline}
         isSoft={props.isSoft}
-        palette={props.palette}
+        palette={palette}
       >
         <DropdownItemElement
           hasHover={false}
           isActive={false}
           isHovered={false}
           isDisabled={false}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
+          palette={palette}
         >
           <Input
             containerProps={{
               displayMd: 'none',
             }}
-            isOutline={props.isOutline}
+            isOutline={isOutline}
             isSoft={props.isSoft}
-            palette={props.palette}
+            palette={palette}
             setValue={props.setValue}
-            size={props.size}
+            size={size}
             sizeSm={props.sizeSm}
             sizeMd={props.sizeMd}
             sizeLg={props.sizeLg}
@@ -157,14 +167,14 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwar
           active: props.value,
           cursorKey: 'selectBox',
           hasHover: false,
-          hasWaveEffect: props.hasWaveEffect,
+          hasWaveEffect,
           hovered,
           isEmbedded: false,
-          isOutline: props.isOutline,
+          isOutline: isOutline,
           isSoft: props.isSoft,
-          palette: props.palette,
+          palette,
           setActive: handleOptionClick,
-          setHovered: props.hasHover ? setHovered : null,
+          setHovered: hasHover ? setHovered : null,
           waveEffectPalette,
           ...(props.isDisabled && { isDisabled: true }),
         })) }
@@ -172,15 +182,5 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((props, forwar
     </Dropdown>
   )
 })
-
-SelectSearchBox.defaultProps = {
-  containerProps: {},
-  dropdownProps: {},
-  hasHover: true,
-  hasWaveEffect: true,
-  isOutline: true,
-  palette: 'primary',
-  size: 'medium',
-}
 
 export default SelectSearchBox

@@ -28,9 +28,9 @@ interface Return {
 const useFixedBoxMethods = ({ beforeShow, boxEl, getTriggerEl, handlePosition, hoverDelay, isDismissible, key, setStatus, status, triggerInteraction }: Props): Return => {
   const theme = useTheme() as Theme
 
-  const enterTimeout = useRef<NodeJS.Timeout>(null)
+  const enterTimeout = useRef<ReturnType<typeof setTimeout>>(null)
   const enterTimeoutMouseMove = useRef<(e: Event) => void>(null)
-  const leaveTimeout = useRef<NodeJS.Timeout>(null)
+  const leaveTimeout = useRef<ReturnType<typeof setTimeout>>(null)
   const mouseEvent = useRef<MouseEvent | TouchEvent>(null)
   const touchStartDate = useRef<number>(null)
   const [localStatus, setLocalStatus] = useState(() => false)

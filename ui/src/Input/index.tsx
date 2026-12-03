@@ -41,12 +41,25 @@ export interface Props extends
   rightAddon?: ContentElement
   setValue?: SetState<string>
   shape?: ShapeProp
-  template?: JSX.Element
+  template?: React.JSX.Element
   type?: InputType
   value?: string
 }
 
-const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const Input = React.forwardRef<HTMLInputElement, Props>((
+  {
+    containerProps = {},
+    hasBorder = true,
+    inputProps = {},
+    isBlock = true,
+    isOutline = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    template = <InputElement />,
+    type = InputType.TEXT,
+    ...props
+  }, forwardRef) => {
   const { handleOnBlur, handleOnChange, handleOnFocus, isFocused } = useInputMethods({
     isDisabled: props.isDisabled,
     isReadOnly: props.isReadOnly,
@@ -62,14 +75,14 @@ const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
     rightAddon: props.rightAddon,
     props: {
       cursorKey: 'input',
-      hasBorder: props.hasBorder,
+      hasBorder,
       isDisabled: props.isDisabled,
       isFocused,
-      isOutline: props.isOutline,
+      isOutline,
       isSoft: props.isSoft,
-      palette: props.palette,
-      shape: props.shape,
-      size: props.size,
+      palette,
+      shape,
+      size,
       sizeSm: props.sizeSm,
       sizeMd: props.sizeMd,
       sizeLg: props.sizeLg,
@@ -80,16 +93,16 @@ const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
   return (
     <FormBlockLabel
       {...extractElementProps(props, [intrinsicStyledFlexProps, intrinsicStyledMarginProps])}
-      {...props.containerProps}
+      {...containerProps}
       cursorKey="input"
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
-      isBlock={props.isBlock}
+      isBlock={isBlock}
       isDisabled={props.isDisabled}
-      palette={props.palette}
+      palette={palette}
     >
       { props.label && <span>{props.label}</span> }
       <Div
@@ -98,18 +111,18 @@ const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
       >
         { leftAddon?.props?.isSeparated && leftAddon }
         <InputWrapper
-          hasBorder={props.hasBorder}
+          hasBorder={hasBorder}
           hasSeparatedLeftAddon={leftAddon?.props?.isSeparated}
           hasSeparatedRightAddon={rightAddon?.props?.isSeparated}
           isDisabled={props.isDisabled}
           isFocused={isFocused}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
-          shape={props.shape}
+          palette={palette}
+          shape={shape}
         >
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
-          { React.cloneElement(props.template, {
+          { React.cloneElement(template, {
             ...extractElementProps(props, [changeEvents, focusEvents, keyboardEvents, intrinsicStyledSizeProps]),
             ...(typeof props.defaultValue !== 'undefined' && { defaultValue: props.defaultValue }),
             ...(typeof props.hasSpellCheck !== 'undefined' && { spellCheck: props.hasSpellCheck }),
@@ -118,26 +131,26 @@ const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
             ...(props.isRequired && { required: true }),
             ...(typeof props.placeholder !== 'undefined' && { placeholder: props.placeholder }),
             ...(typeof props.value !== 'undefined' && { value: props.value }),
-            ...props.inputProps,
-            hasBorder: props.hasBorder,
+            ...inputProps,
+            hasBorder,
             hasLeftAddon: !!leftAddon,
             hasRightAddon: !!rightAddon,
-            inputSize: props.size,
+            inputSize: size,
             inputSizeSm: props.sizeSm,
             inputSizeMd: props.sizeMd,
             inputSizeLg: props.sizeLg,
             inputSizeXl: props.sizeXl,
             isDisabled: props.isDisabled,
             isFocused,
-            isOutline: props.isOutline,
+            isOutline,
             isSoft: props.isSoft,
             onBlur: handleOnBlur,
             onChange: handleOnChange,
             onFocus: handleOnFocus,
-            palette: props.palette,
+            palette,
             ref: forwardRef,
-            shape: props.shape,
-            type: props.type,
+            shape,
+            type,
           }) }
           { (rightAddon && !rightAddon?.props?.isSeparated) && rightAddon }
         </InputWrapper>
@@ -146,18 +159,5 @@ const Input = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
     </FormBlockLabel>
   )
 })
-
-Input.defaultProps = {
-  containerProps: {},
-  hasBorder: true,
-  inputProps: {},
-  isBlock: true,
-  isOutline: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-  template: <InputElement />,
-  type: InputType.TEXT,
-}
 
 export default Input

@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -10,7 +11,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Div).attrs<Props>({
+interface PrivateProps extends Props {
+  getColorPickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getColorPickerSize: (v, t) => `
     padding: ${t.$.size.colorPicker[v].space};
     width: ${t.$.size.colorPicker[v].width};

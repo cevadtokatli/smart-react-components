@@ -42,25 +42,7 @@ function main() {
 
   cd ..
 
-  if local output="$(git status --porcelain)" && [ -n "$output" ]; then
-    echo -e "$RED***** Git has uncommited changes, please commit all your changes before release *****$NC"
-    exit 1
-  fi
-
   release $module
-
-  if [ $module = "core" ] ; then
-    release "transition"
-    release "router"
-  fi
-
-  if [ $module != "ui" ] ; then
-    release "ui"
-  fi
-
-  cd ./playground
-  rm -rf node_modules package-lock.json
-  npm install
 }
 
 main $1

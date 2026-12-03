@@ -28,11 +28,23 @@ export interface Props extends
   rightAddon?: ContentElement
   setValue: SetState<File | File[]>
   shape?: ShapeProp
-  template?: JSX.Element
+  template?: React.JSX.Element
   value: File | File[] | null
 }
 
-const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const InputFile = React.forwardRef<HTMLInputElement, Props>((
+  {
+    hasBorder = true,
+    isBlock = true,
+    isOutline = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    template = <InputFileTemplate />,
+    ...props
+  },
+  forwardRef
+) => {
   const ref = React.useRef<HTMLInputElement>(null)
 
   const { handleOnBlur, handleOnFocus, isFocused } = useInputMethods({
@@ -46,14 +58,14 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) 
     rightAddon: props.rightAddon,
     props: {
       cursorKey: 'inputFile',
-      hasBorder: props.hasBorder,
+      hasBorder,
       isDisabled: props.isDisabled,
       isFocused,
-      isOutline: props.isOutline,
+      isOutline,
       isSoft: props.isSoft,
-      palette: props.palette,
-      shape: props.shape,
-      size: props.size,
+      palette,
+      shape,
+      size,
       sizeSm: props.sizeSm,
       sizeMd: props.sizeMd,
       sizeLg: props.sizeLg,
@@ -86,14 +98,14 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) 
     <FormBlockLabel
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
       cursorKey="inputFile"
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
-      isBlock={props.isBlock}
+      isBlock={isBlock}
       isDisabled={props.isDisabled}
-      palette={props.palette}
+      palette={palette}
     >
       { props.label && <span>{props.label}</span> }
       <Div
@@ -102,18 +114,18 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) 
       >
         { leftAddon?.props?.isSeparated && leftAddon }
         <InputWrapper
-          hasBorder={props.hasBorder}
+          hasBorder={hasBorder}
           hasSeparatedLeftAddon={leftAddon?.props?.isSeparated}
           hasSeparatedRightAddon={rightAddon?.props?.isSeparated}
           isDisabled={props.isDisabled}
           isFocused={isFocused}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
-          shape={props.shape}
+          palette={palette}
+          shape={shape}
         >
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
-          { React.cloneElement(props.template, {
+          { React.cloneElement(template, {
             children: (
               <>
                 <HiddenInput
@@ -127,25 +139,25 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) 
                   ref={forwardRef ?? ref}
                   type="file"
                 />
-                {props.template.props.children}
+                {template.props.children}
               </>
             ),
-            hasBorder: props.hasBorder,
+            hasBorder,
             hasLeftAddon: !!leftAddon,
             hasRightAddon: !!rightAddon,
-            inputSize: props.size,
+            inputSize: size,
             inputSizeSm: props.sizeSm,
             inputSizeMd: props.sizeMd,
             inputSizeLg: props.sizeLg,
             inputSizeXl: props.sizeXl,
             isDisabled: props.isDisabled,
             isFocused,
-            isOutline: props.isOutline,
+            isOutline,
             isSoft: props.isSoft,
-            palette: props.palette,
+            palette,
             placeholder: props.placeholder,
             setValue,
-            shape: props.shape,
+            shape,
             value: props.value,
           }) }
           { (rightAddon && !rightAddon?.props?.isSeparated) && rightAddon }
@@ -155,15 +167,5 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) 
     </FormBlockLabel>
   )
 })
-
-InputFile.defaultProps = {
-  hasBorder: true,
-  isBlock: true,
-  isOutline: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-  template: <InputFileTemplate />,
-}
 
 export default InputFile

@@ -7,7 +7,7 @@ import BadgeListElement from '../components/Badge/BadgeListElement'
 export interface Props extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  children: JSX.Element[]
+  children: React.JSX.Element[]
   elementProps?: JSXElementProps
   hasSpace?: boolean
   isFixedSize?: boolean

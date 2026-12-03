@@ -13,7 +13,7 @@ export const colorToString = (color: Nullable<Color>, format: ColorPickerFormat)
     return color.hsl().toString()
   }
 
-  if (format === ColorPickerFormat.RGB || color.valpha < 1) {
+  if (format === ColorPickerFormat.RGB || color.alpha() < 1) {
     return color.rgb().toString()
   }
 
@@ -63,7 +63,7 @@ export const convertColor = (color: Nullable<Color>, format: ColorPickerFormat):
     return color.hsl().toString()
   }
 
-  return (format === ColorPickerFormat.RGB || color.valpha < 1) ? color.rgb().toString() : color.hex().toString()
+  return (format === ColorPickerFormat.RGB || color.alpha() < 1) ? color.rgb().toString() : color.hex().toString()
 }
 
 /**
@@ -79,5 +79,5 @@ export const isEqual = (color1: Nullable<Color>, color2: Nullable<Color>): boole
  */
 export const isLight = (color: Color, hasOpacity: boolean): boolean => {
   const isLight = color.isLight()
-  return hasOpacity ? (isLight || color.valpha < .4) : isLight
+  return hasOpacity ? (isLight || color.alpha() < .4) : isLight
 }

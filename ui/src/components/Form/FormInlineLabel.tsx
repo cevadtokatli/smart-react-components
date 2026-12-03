@@ -1,5 +1,6 @@
 import Label from '@smart-react-components/core/Element/Label'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { OrderPosition } from '../../types'
@@ -16,7 +17,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Label).attrs<Props>(({ isBlock, labelPosition }: Props) => ({
+interface PrivateProps extends Props {
+  getFormSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Label).attrs<PrivateProps>(({ isBlock, labelPosition }) => ({
   getFormSize: (v, t) => `
     ${!isBlock
       ? `
@@ -32,7 +37,7 @@ export default styled(Label).attrs<Props>(({ isBlock, labelPosition }: Props) =>
       margin-${OrderPosition[getReverseOrderPosition(labelPosition)].toLowerCase()}: ${toCSSValue(t.$.size.form.inlineLabel[v].margin.x)(calculateFormLabelMarginX)};
     }
   `,
-}))<Props>(({ theme, palette, isBlock, isDisabled, labelPosition }: Props) => `
+}))<Props>(({ theme, palette, isBlock, isDisabled, labelPosition }) => `
   align-items: center;
   cursor: ${theme.$.cursor.formInlineLabel};
   display: ${isBlock ? 'flex' : 'inline-flex'};

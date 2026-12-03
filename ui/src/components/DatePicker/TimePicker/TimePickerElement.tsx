@@ -1,5 +1,6 @@
 import Section from '@smart-react-components/core/Element/Section'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -8,7 +9,11 @@ interface Props extends StyledProps, ResponsiveProp<'datePickerSize', SizeProp> 
   palette: PaletteProp
 }
 
-export default styled(Section).attrs<Props>({
+interface PrivateProps extends Props {
+  getDatePickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Section).attrs<PrivateProps>({
   getDatePickerSize: (v, t) => `
     height: ${t.$.size.datePicker[v].bodyHeight};
 
