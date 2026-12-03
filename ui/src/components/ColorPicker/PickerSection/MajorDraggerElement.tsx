@@ -1,4 +1,3 @@
-
 import { Theme } from '@smart-react-components/core/theme'
 import { SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
