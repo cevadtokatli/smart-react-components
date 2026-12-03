@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { toCSSValue } from '../../util/css'
@@ -9,7 +10,11 @@ interface Props extends
   ResponsiveProp<'inputSize', SizeProp> {
 }
 
-export default styled(Div).attrs<Props>({
+interface PrivateProps extends Props {
+  getInputSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getInputSize: (v, t) => `
     .src-input-addon {
       padding: 0; 

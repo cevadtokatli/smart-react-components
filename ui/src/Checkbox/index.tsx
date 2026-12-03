@@ -27,11 +27,19 @@ export interface Props extends
   setActive?: SetState<FormValue[]>
   setChecked?: SetState<boolean>
   shape?: ShapeProp
-  template?: JSX.Element
+  template?: React.JSX.Element
   value?: FormValue
 }
 
-const Checkbox = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const Checkbox = React.forwardRef<HTMLInputElement, Props>((
+  {
+    palette = 'primary',
+    position = OrderPosition.RIGHT,
+    shape = 'rectangle',
+    size = 'medium',
+    template = <CheckboxElement />,
+    ...props
+  }, forwardRef) => {
   const isChecked = React.useMemo(() => {
     if (props.setChecked) {
       return props.isChecked
@@ -72,19 +80,19 @@ const Checkbox = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) =
 
   return (
     <FormInlineLabel
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
       isBlock={props.isBlock}
       isDisabled={props.isDisabled}
-      labelPosition={props.position}
-      palette={props.palette}
+      labelPosition={position}
+      palette={palette}
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
     >
-      { React.cloneElement(props.template, {
-        checkboxSize: props.size,
+      { React.cloneElement(template, {
+        checkboxSize: size,
         checkboxSizeSm: props.sizeSm,
         checkboxSizeMd: props.sizeMd,
         checkboxSizeLg: props.sizeLg,
@@ -92,7 +100,7 @@ const Checkbox = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) =
         children: (
           <>
             {input}
-            {props.template.props.children}
+            {template.props.children}
           </>
         ),
         isChecked,
@@ -100,20 +108,12 @@ const Checkbox = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) =
         isIndeterminate: props.isIndeterminate,
         isOutline: props.isOutline,
         isSoft: props.isSoft,
-        palette: props.palette,
-        shape: props.shape,
+        palette,
+        shape,
       }) }
       { props.label && <span>{props.label}</span> }
     </FormInlineLabel>
   )
 })
-
-Checkbox.defaultProps = {
-  palette: 'primary',
-  position: OrderPosition.RIGHT,
-  shape: 'rectangle',
-  size: 'medium',
-  template: <CheckboxElement />,
-}
 
 export default Checkbox

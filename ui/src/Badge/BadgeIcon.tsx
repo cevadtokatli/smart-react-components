@@ -7,7 +7,7 @@ import BadgeIconElement from '../components/Badge/BadgeIconElement'
 import { isItemClickable } from '../util/props'
 
 export interface Props extends ClickEvents {
-  children: JSX.Element
+  children: React.JSX.Element
   elementProps?: JSXElementProps
 }
 
@@ -19,21 +19,26 @@ interface PrivateProps {
   shape: ShapeProp
 }
 
-const BadgeIcon: React.FC<Props> = (props: Props & PrivateProps) => (
-  <BadgeIconElement
-    {...extractElementProps(props, [clickEvents])}
-    {...props.elementProps}
-    iconPosition={props.position}
-    isClickable={isItemClickable(props)}
-    isOutline={props.isOutline}
-    isSoft={props.isSoft}
-    palette={props.palette}
-    shape={props.shape}
-  >{props.children}</BadgeIconElement>
-)
+const BadgeIcon: React.FC<Props> = ({
+  elementProps = {},
+  ...props
+}) => {
+  const privateProps = props as any as PrivateProps
 
-BadgeIcon.defaultProps = {
-  elementProps: {},
+  return (
+    <BadgeIconElement
+      {...extractElementProps(props, [clickEvents])}
+      {...elementProps}
+      iconPosition={privateProps.position}
+      isClickable={isItemClickable(props)}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
+      shape={privateProps.shape}
+    >
+      {props.children}
+    </BadgeIconElement>
+  )
 }
 
 BadgeIcon.displayName = 'SRCBadgeIcon'

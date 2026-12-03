@@ -9,7 +9,7 @@ import TableElement from '../components/Table/TableElement'
 export interface Props extends
   IntrinsicStyledCoreProps,
   Partial<ResponsiveProp<'size', SizeProp>> {
-  children: JSX.Element | JSX.Element[]
+  children: React.JSX.Element | React.JSX.Element[]
   elementProps?: JSXElementProps
   hasBorderX?: boolean
   hasBorderY?: boolean
@@ -24,43 +24,45 @@ export interface Props extends
   stripedOrientation?: TableStripedOrientation
 }
 
-const Table = React.forwardRef<HTMLTableElement, Props>((props, forwardRef) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+const Table = React.forwardRef<HTMLTableElement, Props>((
+  {
+    elementProps = {},
+    hasBorderY = true,
+    hasInternalScroll = true,
+    isBlock = true,
+    palette = 'dynamic',
+    shape = 'rectangle',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
+  const theme = React.useContext(ThemeContext) as Theme
 
   return (
     <TableElement
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
       hasBorderX={props.hasBorderX}
-      hasBorderY={props.hasBorderY}
+      hasBorderY={hasBorderY}
       hasHeadBackground={props.hasHeadBackground}
       hasHover={props.hasHover}
-      isBlock={props.isBlock}
+      isBlock={isBlock}
       isSoft={props.isSoft}
       isStriped={props.isStriped}
-      palette={props.palette}
+      palette={palette}
       ref={forwardRef}
-      shape={props.shape}
+      shape={shape}
       stripedOrientation={props.stripedOrientation ?? theme.$.vars.tableStripedOrientation}
-      tableSize={props.size}
+      tableSize={size}
       tableSizeSm={props.sizeSm}
       tableSizeMd={props.sizeMd}
       tableSizeLg={props.sizeLg}
       tableSizeXl={props.sizeXl}
-      {...props.elementProps}
+      {...elementProps}
     >
       {props.children}
     </TableElement>
   )
 })
-
-Table.defaultProps = {
-  elementProps: {},
-  hasBorderY: true,
-  hasInternalScroll: true,
-  isBlock: true,
-  palette: 'dynamic',
-  shape: 'rectangle',
-  size: 'medium',
-}
 
 export default Table

@@ -25,7 +25,7 @@ interface Props {
 
 interface Return {
   children: ContentElement | ContentElement[]
-  handleOnClick: (e: MouseEvent<HTMLAnchorElement>) => void
+  handleOnClick: (e: MouseEvent<HTMLElement>) => void
   isActivating: boolean
   isActive: boolean
   to: string
@@ -43,7 +43,7 @@ const useLink = ({ children, isDisabled, isExact, onClick, path, to }: Props): R
 
   useChangeEffect(() => setActivating(isMatched(router.state.activatingURL)), [router.state.activatingURL?.fullpath])
 
-  const handleOnClick = (e: MouseEvent<HTMLAnchorElement>) => {
+  const handleOnClick = (e: MouseEvent<HTMLElement>) => {
     if (isDisabled) {
       return
     }

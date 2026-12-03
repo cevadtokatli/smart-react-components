@@ -8,13 +8,13 @@ import WaveEffectElement from '../components/WaveEffect/WaveEffectElement'
 import { EffectItem } from '../types/wave-effect'
 
 export interface Props {
-  children: JSX.Element
+  children: React.JSX.Element
   duration?: number
   palette?: PaletteProp
 }
 
 const WaveEffect = React.forwardRef<HTMLDivElement, Props>(({ children, duration, palette = 'light' }, forwardRef) => {
-  const theme: Theme = React.useContext(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const [effectItems, setEffectItems] = React.useState<EffectItem[]>(() => [])
   const isProcessing = React.useRef(false)
   const ref = (forwardRef ?? (children as any).ref) as React.MutableRefObject<HTMLElement> ?? React.useRef<HTMLElement>(null)
@@ -93,7 +93,7 @@ const WaveEffect = React.forwardRef<HTMLDivElement, Props>(({ children, duration
     setEffectItems(effectItems.filter(e => e.endTime >= time))
   }
 
-  const handleAfterShow = (child: JSX.Element) => {
+  const handleAfterShow = (child: React.JSX.Element) => {
     if (
       !isProcessing.current
       || (

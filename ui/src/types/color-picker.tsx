@@ -14,9 +14,9 @@ export interface ConsoleRef {
 export interface PickerProps {
   color: MutableRefObject<Color>
   onDrag: () => void
-  onEnd: (onMove: (e: Event) => void, onEnd: () => void) => void
+  onEnd: (onMove: (e: MouseEvent) => void, onEnd: () => void) => void
   onRef?: (v: PickerRef) => void
-  onStart: (onMove: (e: Event) => void, onEnd: () => void) => void
+  onStart: (onMove: (e: MouseEvent) => void, onEnd: () => void) => void
 }
 
 export interface PickerRef {

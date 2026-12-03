@@ -8,7 +8,7 @@ import BreadcrumbListElement from '../components/Breadcrumb/BreadcrumbListElemen
 import { getWaveEffectPalette } from '../util/wave-effect'
 
 export interface Props extends IntrinsicStyledCoreProps {
-  children: JSX.Element[]
+  children: React.JSX.Element[]
   elementProps?: JSXElementProps
   hasWaveEffect?: boolean
   isOutline?: boolean
@@ -19,38 +19,37 @@ export interface Props extends IntrinsicStyledCoreProps {
   waveEffectPalette?: PaletteProp
 }
 
-const BreadcrumbList: React.FC<Props> = props => {
+const BreadcrumbList: React.FC<Props> = ({
+  hasWaveEffect = true,
+  palette = 'primary',
+  shape = 'rectangle',
+  ...props
+}) => {
   const theme = useTheme() as Theme
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, props.palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
 
   return (
     <BreadcrumbListElement
       isOutline={props.isOutline}
       isSoft={props.isSoft}
-      palette={props.palette}
-      shape={props.shape}
+      palette={palette}
+      shape={shape}
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
       {...props.elementProps}
     >
       { props.children.map((item, idx) => React.cloneElement(item, {
         key: item.key ?? idx,
-        hasWaveEffect: props.hasWaveEffect,
+        hasWaveEffect,
         isOutline: props.isOutline,
         isSoft: props.isSoft,
-        palette: props.palette,
+        palette,
         separator: props.separator,
-        shape: props.shape,
+        shape,
         waveEffectPalette,
       })) }
     </BreadcrumbListElement>
   )
-}
-
-BreadcrumbList.defaultProps = {
-  hasWaveEffect: true,
-  palette: 'primary',
-  shape: 'rectangle',
 }
 
 export default BreadcrumbList

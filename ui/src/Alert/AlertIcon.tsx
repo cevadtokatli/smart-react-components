@@ -7,7 +7,7 @@ import { OrderPosition } from '../types'
 import { isItemClickable } from '../util/props'
 
 export interface Props extends ClickEvents {
-  children: JSX.Element
+  children: React.JSX.Element
   elementProps?: JSXElementProps
   hasBackground?: boolean
   hasHover?: boolean
@@ -21,29 +21,32 @@ interface PrivateProps extends ResponsiveProp<'size', SizeProp> {
   position: OrderPosition
 }
 
-const AlertIcon: React.FC<Props> = (props: Props & PrivateProps) => (
-  <AlertIconElement
-    alertPalette={props.alertPalette ?? props.palette}
-    alertIconSize={props.size}
-    alertIconSizeSm={props.sizeSm}
-    alertIconSizeMd={props.sizeMd}
-    alertIconSizeLg={props.sizeLg}
-    alertIconSizeXl={props.sizeXl}
-    hasBackground={props.hasBackground}
-    hasHover={props.hasHover}
-    iconPosition={props.position}
-    isClickable={isItemClickable(props)}
-    isOutline={props.isOutline}
-    isSoft={props.isSoft}
-    palette={props.palette ?? props.alertPalette}
-    {...extractElementProps(props, [clickEvents])}
-    {...props.elementProps}
-  >{props.children}</AlertIconElement>
-)
+const AlertIcon: React.FC<Props> = ({
+  elementProps = {},
+  hasBackground = true,
+  ...props
+}) => {
+  const privateProps = props as any as PrivateProps
 
-AlertIcon.defaultProps = {
-  elementProps: {},
-  hasBackground: true,
+  return (
+    <AlertIconElement
+      alertPalette={privateProps.alertPalette ?? props.palette}
+      alertIconSize={privateProps.size}
+      alertIconSizeSm={privateProps.sizeSm}
+      alertIconSizeMd={privateProps.sizeMd}
+      alertIconSizeLg={privateProps.sizeLg}
+      alertIconSizeXl={privateProps.sizeXl}
+      hasBackground={hasBackground}
+      hasHover={props.hasHover}
+      iconPosition={privateProps.position}
+      isClickable={isItemClickable(props)}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={props.palette ?? privateProps.alertPalette}
+      {...extractElementProps(props, [clickEvents])}
+      {...elementProps}
+    >{props.children}</AlertIconElement>
+  )
 }
 
 AlertIcon.displayName = 'SRCAlertIcon'

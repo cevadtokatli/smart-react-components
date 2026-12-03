@@ -1,6 +1,7 @@
 import Button from '@smart-react-components/core/Element/Button'
 import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { toCSSValue } from '../../util/css'
@@ -26,7 +27,11 @@ interface Props extends
   shape: ShapeProp
 }
 
-export default styled(Button).attrs<Props>(({ hasLeftAddon, hasRightAddon, isFixedSize }: Props) => ({
+interface PrivateProps extends Props {
+  getButtonSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Button).attrs<PrivateProps>(({ hasLeftAddon, hasRightAddon, isFixedSize }) => ({
   getButtonSize: (v, t) => `
     .src-button-content {
       font-size: ${t.$.size.button[v].fontSize};

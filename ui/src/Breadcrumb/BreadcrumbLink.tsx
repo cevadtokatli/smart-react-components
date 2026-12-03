@@ -10,15 +10,20 @@ import { getWaveEffectPalette } from '../util/wave-effect'
 
 export interface Props extends LinkProps {}
 
-const BreadcrumbLink: React.FC<Props> = (props: Props & BreadcrumbItemPrivateProps) => {
+const BreadcrumbLink: React.FC<Props> = ({
+    isExact = true,
+  ...props
+}) => {
+  const privateProps = props as any as BreadcrumbItemPrivateProps
+
   const theme = useTheme() as Theme
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.palette, props.isOutline, props.isSoft, props.waveEffectPalette, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [privateProps.palette, privateProps.isOutline, privateProps.isSoft, privateProps.waveEffectPalette, theme.$.vars.isDarkMode])
 
   const { children, handleOnClick, isActive, to } = useLink({
     children: props.children,
     isDisabled: props.isDisabled,
-    isExact: props.isExact,
+    isExact,
     onClick: null,
     path: props.path,
     to: props.to,
@@ -33,25 +38,21 @@ const BreadcrumbLink: React.FC<Props> = (props: Props & BreadcrumbItemPrivatePro
       {children}
     </A>
   )
-  const El = props.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
+  const El = privateProps.hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
 
   return (
     <BreadcrumbItemElement
       isActive={isActive}
       isDisabled={props.isDisabled}
-      isOutline={props.isOutline}
-      isSoft={props.isSoft}
-      palette={props.palette}
-      separator={props.separator}
-      shape={props.shape}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
+      separator={privateProps.separator}
+      shape={privateProps.shape}
     >
       {El}
     </BreadcrumbItemElement>
   )
-}
-
-BreadcrumbLink.defaultProps = {
-  isExact: true,
 }
 
 export default BreadcrumbLink

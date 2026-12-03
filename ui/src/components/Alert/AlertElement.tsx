@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { toCSSValue } from '../../util/css'
@@ -16,7 +17,11 @@ interface Props extends
   shape: ShapeProp
 }
 
-export default styled(Div).attrs<Props>(({ hasIconLeft, hasIconRight }) => ({
+interface PrivateProps extends Props {
+  getAlertSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ hasIconLeft, hasIconRight }) => ({
   getAlertSize: (v, t) => `
     font-size: ${t.$.size.alert[v].fontSize};
 

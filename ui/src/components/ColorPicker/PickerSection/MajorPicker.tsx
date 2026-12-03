@@ -30,8 +30,8 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
       left = draggerHalfSize * -1
       top = draggerHalfSize * -1
     } else {
-      const rgb = color.current.rgb().color
-      const hsl = color.current.hsl().color
+      const rgb = color.current.rgb().array()
+      const hsl = color.current.hsl().array()
       const [r, g, b] = rgb
       const [h] = hsl
       const maxColor = Math.max(r, g, b)
@@ -72,7 +72,7 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
     }
 
     const currentColor = color.current ?? getColor('#FFF')
-    const [h] = currentColor.hsl().color
+    const [h] = currentColor.hsl().array()
     const rgb = (getColor(`hsl(${h}, 100%, 50%)`).rgb() as any).color
     const pickerSize = pickerEl.current.offsetWidth
 
@@ -92,7 +92,7 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
       rgb[i] = netValue
     }
 
-    color.current = getColor(`rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${currentColor.valpha})`)
+    color.current = getColor(`rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${currentColor.alpha})`)
 
     draggerEl.current.setAttribute('data-src-is-dark', String(isLight(color.current, false)))
 
@@ -100,7 +100,7 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
   }
 
   const handleExternalDrag = () => {
-    const [h] = color.current.hsl().color
+    const [h] = color.current.hsl().array()
     bgEl.current.style.background = `hsl(${h}, 100%, 50%)`
 
     handleDrag()

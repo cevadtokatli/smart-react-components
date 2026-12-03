@@ -13,7 +13,7 @@ import OverlayElement from '../components/Overlay/OverlayElement'
 
 export interface Props extends ClickEvents {
   breakpoint?: Breakpoint
-  children: JSX.Element
+  children: React.JSX.Element
   elementProps?: JSXElementProps
   hasBackground?: boolean
   hasBlurEffect?: boolean
@@ -21,11 +21,19 @@ export interface Props extends ClickEvents {
   template?: React.ReactElement
 }
 
-const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+const Overlay = React.forwardRef<HTMLDivElement, Props>((
+  {
+    hasBackground = true,
+    isInBody = true,
+    template = <OverlayElement />,
+    ...props
+  },
+  forwardRef
+) => {
+  const theme = React.useContext(ThemeContext) as Theme
   const ref = forwardRef as React.MutableRefObject<HTMLDivElement> ?? React.useRef<HTMLDivElement>(null)
 
-  const getInBody = () => (props.isInBody || props.hasBlurEffect) && canBeRenderedInPortal()
+  const getInBody = () => (isInBody || props.hasBlurEffect) && canBeRenderedInPortal()
 
   const getActive = () => (props.hasBlurEffect && canBeRenderedInPortal()) && ((props.breakpoint && window.innerWidth < theme.$.length.breakpoint[props.breakpoint]) || !props.breakpoint)
 
@@ -38,7 +46,7 @@ const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
     return activeOverlayEls[activeOverlayEls.length - 1] === ref.current
   }
 
-  const [isInBody, setInBody] = React.useState(() => getInBody())
+  const [_isInBody, setInBody] = React.useState(() => getInBody())
   const [isActive, setActive] = React.useState(() => getActive())
   const [isFront, setFront] = React.useState(() => getFront())
 
@@ -116,15 +124,15 @@ const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
   }, [])
 
   React.useEffect(() => {
-    if (props.hasBlurEffect && !props.isInBody) {
+    if (props.hasBlurEffect && !isInBody) {
       displayWarning('The component is always rendered directly in body when it has blur effect.')
     }
 
     setInBody(getInBody())
-  }, [props.hasBlurEffect, props.isInBody])
+  }, [props.hasBlurEffect, isInBody])
 
   React.useEffect(() => {
-    if (isInBody) {
+    if (_isInBody) {
       addEventListener(window, ['resize'], handleResize)
       handleResize()
 
@@ -134,7 +142,7 @@ const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
     } else {
       setActive(false)
     }
-  }, [isInBody, props.breakpoint, isActive])
+  }, [_isInBody, props.breakpoint, isActive])
 
   React.useEffect(() => setFront(getFront()), [isActive])
 
@@ -184,14 +192,14 @@ const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
     }
   }, [isFront])
 
-  const Element = React.cloneElement(props.template, {
+  const Element = React.cloneElement(template, {
     isDisplayedWhenBreakpointNull: true,
     ...props.elementProps,
     breakpoint: props.breakpoint,
-    hasBackground: props.hasBackground,
+    hasBackground,
     ref,
-    ...props.template.props,
-    ...(isInBody && { 'data-src-overlay': isActive ? 'visible' : 'hidden' }),
+    ...template.props,
+    ...(_isInBody && { 'data-src-overlay': isActive ? 'visible' : 'hidden' }),
     children: (
       <>
         <Div
@@ -207,13 +215,7 @@ const Overlay = React.forwardRef<HTMLDivElement, Props>((props, forwardRef) => {
     ),
   })
 
-  return isInBody ? createPortal(Element, document.body) : Element
+  return _isInBody ? createPortal(Element, document.body) : Element
 })
-
-Overlay.defaultProps = {
-  hasBackground: true,
-  isInBody: true,
-  template: <OverlayElement />,
-}
 
 export default Overlay

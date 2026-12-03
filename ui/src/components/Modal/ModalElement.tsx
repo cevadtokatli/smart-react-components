@@ -1,6 +1,7 @@
 import Div from '@smart-react-components/core/Element/Div'
 import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import ModalHeader from '../../Modal/ModalHeader'
@@ -17,7 +18,11 @@ interface Props extends
   shape: ShapeProp
 }
 
-export default styled(Div).attrs<Props>(({ isBlock, isFullScreen }: Props) => ({
+interface PrivateProps extends Props {
+  getModalSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ isBlock, isFullScreen }) => ({
   getModalSize: (v, t) => `
     ${(!isBlock && !isFullScreen)
       ? `
@@ -43,7 +48,7 @@ export default styled(Div).attrs<Props>(({ isBlock, isFullScreen }: Props) => ({
       }
     }
   `,
-}))<Props>(({ theme, hasBorder, isBlock, isCentered, isFullScreen, isStretched, shape }: Props) => `
+}))<Props>(({ theme, hasBorder, isBlock, isCentered, isFullScreen, isStretched, shape }) => `
   background: ${theme.$.color.dynamic.background};
   box-sizing: border-box;
   color: ${theme.$.color.dynamic.bodyFont};

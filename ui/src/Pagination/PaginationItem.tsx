@@ -24,7 +24,9 @@ export interface PrivateProps {
   waveEffectPalette: PaletteProp
 }
 
-const PaginationItem: React.FC<Props> = (props: Props & PrivateProps) => {
+const PaginationItem: React.FC<Props> = props => {
+  const privateProps = props as any as PrivateProps
+
   const AnchorEl = (
     <A
       {...extractElementProps(props, [clickEvents])}
@@ -33,17 +35,17 @@ const PaginationItem: React.FC<Props> = (props: Props & PrivateProps) => {
       {props.children}
     </A>
   )
-  const El = props.hasWaveEffect ? <WaveEffect palette={props.waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
+  const El = privateProps.hasWaveEffect ? <WaveEffect palette={privateProps.waveEffectPalette}>{AnchorEl}</WaveEffect> : AnchorEl
 
   return (
     <PaginationItemElement
       isActive={props.isActive}
       isDisabled={props.isDisabled}
-      isFixedSize={props.isFixedSize}
-      isOutline={props.isOutline}
-      isSoft={props.isSoft}
-      palette={props.palette}
-      shape={props.shape}
+      isFixedSize={privateProps.isFixedSize}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
+      shape={privateProps.shape}
     >
       {El}
     </PaginationItemElement>

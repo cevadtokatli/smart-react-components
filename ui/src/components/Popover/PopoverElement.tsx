@@ -1,6 +1,7 @@
 import { StyledProps } from '@smart-react-components/core/styled-props'
 import Div from '@smart-react-components/core/Element/Div'
 import styled from 'styled-components'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import PopoverArrow from './PopoverArrow'
 import { generateCSSTransitionClasses } from '../../util/popover'
@@ -23,7 +24,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Div).attrs({
+interface PrivateProps extends Props {
+  getPopoverSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getPopoverSize: (v, t) => `
     > ${PopoverHeader} {
       font-size: ${t.$.size.popover[v].headerFontSize};
@@ -35,7 +40,7 @@ export default styled(Div).attrs({
       padding: ${t.$.size.popover[v].padding.y} ${t.$.size.popover[v].padding.x};
     }
   `,
-})<Props>(({ theme, palette, duration, hasTransition, isSoft }: Props) => `
+})<Props>(({ theme, palette, duration, hasTransition, isSoft }) => `
   box-sizing: border-box;
   color: ${theme.$.palette[palette].popover?.font ?? theme.$.color.dynamic.font};
   fill: ${theme.$.color.dynamic.font};

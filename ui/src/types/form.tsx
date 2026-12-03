@@ -1,5 +1,6 @@
 import { IntrinsicStyledCoreProps } from '@smart-react-components/core/element-props/intrinsic-styled-core-props'
 import { ContentElement, JSXElementProps, PaletteProp, Partial, ResponsiveProp, SetState, ShapeProp, SizeProp } from '@smart-react-components/core/types'
+import { JSX } from 'react'
 import { FormValue } from '../types'
 
 export interface GenericProps extends

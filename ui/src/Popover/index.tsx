@@ -19,7 +19,7 @@ export interface Props extends Partial<ResponsiveProp<'size', SizeProp>> {
   afterShow?: TransitionAfterCallback
   beforeHide?: TransitionBeforeCallback
   beforeShow?: TransitionBeforeCallback
-  children: [JSX.Element, JSX.Element] | [JSX.Element, JSX.Element, JSX.Element]
+  children: [React.JSX.Element, React.JSX.Element] | [React.JSX.Element, React.JSX.Element, React.JSX.Element]
   hasHideAnimation?: boolean
   hasShowAnimation?: boolean
   isDismissible?: boolean
@@ -58,7 +58,7 @@ const Popover: React.FC<Props> = ({
   transitionDuration,
   triggerInteraction = TriggerInteraction.CLICK,
 }) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
   const triggerEl = React.useRef<HTMLElement>(null)
   const boxEl = React.useRef<HTMLDivElement>(null)
   const headerEl = React.useRef<HTMLHeadingElement>(null)

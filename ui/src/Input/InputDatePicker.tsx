@@ -47,7 +47,17 @@ export interface Props extends
   value: Date
 }
 
-const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((
+  {
+    hasBorder = true,
+    isOutline = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
   const ref = React.useRef<HTMLInputElement>(null)
 
   const [status, setStatus] = React.useState(() => false)
@@ -58,14 +68,14 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
     rightAddon: props.rightAddon,
     props: {
       cursorKey: 'selectBox',
-      hasBorder: props.hasBorder,
+      hasBorder,
       isDisabled: props.isDisabled,
       isFocused: status,
-      isOutline: props.isOutline,
+      isOutline,
       isSoft: props.isSoft,
-      palette: props.palette,
-      shape: props.shape,
-      size: props.size,
+      palette,
+      shape,
+      size,
       sizeSm: props.sizeSm,
       sizeMd: props.sizeMd,
       sizeLg: props.sizeLg,
@@ -91,14 +101,14 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
     <FormBlockLabel
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
       cursorKey="selectBox"
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
       isBlock={props.isBlock}
       isDisabled={props.isDisabled}
-      palette={props.palette}
+      palette={palette}
     >
       { props.label && <span>{props.label}</span> }
       <Div
@@ -107,15 +117,15 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
       >
         { leftAddon?.props?.isSeparated && leftAddon }
         <InputWrapper
-          hasBorder={props.hasBorder}
+          hasBorder={hasBorder}
           hasSeparatedLeftAddon={leftAddon?.props?.isSeparated}
           hasSeparatedRightAddon={rightAddon?.props?.isSeparated}
           isDisabled={props.isDisabled}
           isFocused={false}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
-          shape={props.shape}
+          palette={palette}
+          shape={shape}
         >
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
           <FixedBox
@@ -143,16 +153,16 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
               defaultValue={props.value?.toDateString() ?? ''}
               hasLeftAddon={!!leftAddon}
               hasRightAddon={!!rightAddon}
-              inputSize={props.size}
+              inputSize={size}
               inputSizeSm={props.sizeSm}
               inputSizeMd={props.sizeMd}
               inputSizeLg={props.sizeLg}
               inputSizeXl={props.sizeXl}
               isDisabled={props.isDisabled}
               isFocused={status}
-              isOutline={props.isOutline}
+              isOutline={isOutline}
               isSoft={props.isSoft}
-              palette={props.palette}
+              palette={palette}
               ref={forwardRef ?? ref}
             />
             <DatePicker
@@ -160,7 +170,7 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
               hasCloseIcon
               onClose={() => setStatus(false)}
               isSoft={props.isSoft}
-              palette={props.palette}
+              palette={palette}
               pickerType={props.pickerType}
               timeType={props.timeType}
               setValue={props.setValue}
@@ -174,13 +184,5 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((props, forwar
     </FormBlockLabel>
   )
 })
-
-InputDatePicker.defaultProps = {
-  hasBorder: true,
-  isOutline: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-}
 
 export default InputDatePicker

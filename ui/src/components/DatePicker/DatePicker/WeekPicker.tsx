@@ -20,7 +20,7 @@ export interface Props extends SizeProps {
 const WeekPicker: React.FC<Props> = props => {
   const theme = useTheme() as Theme
 
-  const [children, setChildren] = React.useState<JSX.Element[]>([])
+  const [children, setChildren] = React.useState<React.JSX.Element[]>([])
 
   React.useEffect(() => {
     if (props.selectedPicker === DatePickerSelectedDatePicker.WEEK) {

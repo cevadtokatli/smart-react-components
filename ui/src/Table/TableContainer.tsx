@@ -13,13 +13,24 @@ export interface Props extends
   IntrinsicStyledCoreProps,
   Partial<ResponsiveProp<'stickyX', number>>,
   Partial<ResponsiveProp<'stickyY', number>> {
-  children: JSX.Element
+  children: React.JSX.Element
   elementProps?: JSXElementProps
   hasInternalScroll?: boolean
 }
 
-const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+const TableContainer = React.forwardRef<HTMLElement, Props>((
+  {
+    elementProps = {},
+    flex = '1 1 auto',
+    hasInternalScroll = true,
+    minHeight = 1,
+    stickyX = 1,
+    stickyY = 1,
+    ...props
+  },
+  forwardRef
+) => {
+  const theme = React.useContext(ThemeContext) as Theme
   const ref = React.useRef<HTMLDivElement>(null)
   const [styled, setStyled] = React.useState(() => '')
 
@@ -27,8 +38,8 @@ const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) 
 
   const handleResize = () => {
     const { x, y } = getBreakpointValue(
-      [props.stickyX, props.stickyXSm, props.stickyXMd, props.stickyXLg, props.stickyXXl],
-      [props.stickyY, props.stickyYSm, props.stickyYMd, props.stickyYLg, props.stickyYXl],
+      [stickyX, props.stickyXSm, props.stickyXMd, props.stickyXLg, props.stickyXXl],
+      [stickyY, props.stickyYSm, props.stickyYMd, props.stickyYLg, props.stickyYXl],
       theme,
     )
 
@@ -46,7 +57,7 @@ const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) 
     const yEls = el.current.querySelectorAll('table:first-child > thead > tr')
 
     if (x > 0 && xEls.length > 0) {
-      if (props.hasInternalScroll) {
+      if (hasInternalScroll) {
         styled += 'overflow-x: auto;'
       }
 
@@ -62,7 +73,7 @@ const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) 
     }
 
     if (y > 0 && yEls.length > 0) {
-      if (props.hasInternalScroll) {
+      if (hasInternalScroll) {
         styled += 'overflow-y: auto;'
       }
 
@@ -127,8 +138,8 @@ const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) 
 
   return (
     <TableContainerElement
-      {...extractElementProps(props, [intrinsicStyledCoreProps])}
-      {...props.elementProps}
+      {...extractElementProps({ flex, ...props }, [intrinsicStyledCoreProps])}
+      {...elementProps}
       ref={getRef()}
       styled={styled}
     >
@@ -136,14 +147,5 @@ const TableContainer = React.forwardRef<HTMLElement, Props>((props, forwardRef) 
     </TableContainerElement>
   )
 })
-
-TableContainer.defaultProps = {
-  elementProps: {},
-  flex: '1 1 auto',
-  hasInternalScroll: true,
-  minHeight: 1,
-  stickyX: 1,
-  stickyY: 1,
-}
 
 export default TableContainer

@@ -24,7 +24,7 @@ export interface Props {
 }
 
 const ProgressBar: React.FC<Props> = ({ displayValue, elementProps = {}, hasStripedAnimation = true, isFilled, isNested, isStriped, palette = 'primary', prefix, separator, suffix, transitionDuration = 450, transitionTimingFunction = 'linear', totalValue, value }) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
 
   const getStripedAnimationDuration = () => displayValue ? 400 : 1500
   const getHeight = () => elementProps.height ? (typeof elementProps.height === 'string' ? elementProps.height : `${elementProps.height}px`) : (isNested ? '100%' : (displayValue ? '16px' : '4px'))

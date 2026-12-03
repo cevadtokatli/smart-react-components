@@ -21,20 +21,26 @@ export interface PrivateProps {
   waveEffectPalette: PaletteProp
 }
 
-const DropdownItem: React.FC<Props> = ({ children, elementProps = {}, hasHover, hasWaveEffect, isActive = false, isDisabled, isOutline, isSoft, onClick, palette, setStatus, waveEffectPalette }: (Props & PrivateProps)) => {
+const DropdownItem: React.FC<Props> = ({
+  elementProps = {},
+  isActive = false,
+  ...props
+}) => {
+  const privateProps = props as any as PrivateProps
+
   const isClicked = React.useRef(false)
 
   const handleOnClick = (e: React.MouseEvent<HTMLElement>) => {
-    if (isClicked.current || isDisabled) {
+    if (isClicked.current || props.isDisabled) {
       return
     }
 
     isClicked.current = true
 
-    onClick?.(e)
+    props.onClick?.(e)
 
     if (!e.defaultPrevented || e.target instanceof HTMLAnchorElement) {
-      setStatus(false)
+      privateProps.setStatus(false)
     } else {
       isClicked.current = false
     }
@@ -43,21 +49,21 @@ const DropdownItem: React.FC<Props> = ({ children, elementProps = {}, hasHover, 
   const content = (
     <DropdownItemElement
       cursor="$cursor.dropdown"
-      hasHover={hasHover}
+      hasHover={privateProps.hasHover}
       isActive={isActive}
-      isDisabled={isDisabled}
+      isDisabled={props.isDisabled}
       isHovered={false}
-      isOutline={isOutline}
-      isSoft={isSoft}
-      palette={palette}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
       onClick={handleOnClick}
       {...elementProps}
     >
-      {children}
+      {props.children}
     </DropdownItemElement>
   )
 
-  return hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{content}</WaveEffect> : content
+  return privateProps.hasWaveEffect ? <WaveEffect palette={privateProps.waveEffectPalette}>{content}</WaveEffect> : content
 }
 
 export default DropdownItem

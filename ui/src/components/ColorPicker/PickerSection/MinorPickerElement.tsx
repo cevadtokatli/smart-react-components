@@ -1,7 +1,13 @@
+import { Theme } from '@smart-react-components/core/theme'
+import { SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import PickerElement, { Props } from './PickerElement'
 
-export default styled(PickerElement).attrs<Props>({
+interface PrivateProps extends Props {
+  getColorPickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(PickerElement).attrs<PrivateProps>({
   getColorPickerSize: (v, t) => `
     height: ${t.$.size.colorPicker[v].majorPickerSize};
     width: ${t.$.size.colorPicker[v].minorPickerWidth};

@@ -26,45 +26,47 @@ export interface PrivateProps {
   waveEffectPalette: PaletteProp
 }
 
-const Option: React.FC<Props> = ({ active, children, cursorKey, hasHover, hasWaveEffect, hovered, isDisabled, isOutline, isSoft, palette, setActive, setHovered, value, waveEffectPalette }: (Props & PrivateProps)) => {
+const Option: React.FC<Props> = props => {
+  const privateProps = props as any as PrivateProps
+
   const handleOnClick = () => {
-    if (isDisabled) {
+    if (props.isDisabled ?? privateProps.isDisabled) {
       return
     }
 
-    if (!Array.isArray(active)) {
-      setActive(value)
+    if (!Array.isArray(privateProps.active)) {
+      privateProps.setActive(props.value)
     } else {
-      if (!active.includes(value)) {
-        setActive([...active, value])
+      if (!privateProps.active.includes(props.value)) {
+        privateProps.setActive([...privateProps.active, props.value])
       } else {
-        setActive(active.filter(i => i !== value))
+        privateProps.setActive(privateProps.active.filter(i => i !== props.value))
       }
     }
   }
 
-  const isActive = () => !Array.isArray(active) ? (value !== null && value === active) : active.includes(value)
+  const isActive = () => !Array.isArray(privateProps.active) ? (props.value !== null && props.value === privateProps.active) : privateProps.active.includes(props.value)
 
-  const isHovered = () => hovered !== undefined && hovered === value
+  const isHovered = () => privateProps.hovered !== undefined && privateProps.hovered === props.value
 
   const content = (
     <DropdownItemElement
-      cursor={`$cursor.${cursorKey}`}
-      hasHover={hasHover}
+      cursor={`$cursor.${privateProps.cursorKey}`}
+      hasHover={privateProps.hasHover}
       isActive={isActive()}
-      isDisabled={isDisabled}
+      isDisabled={props.isDisabled ?? privateProps.isDisabled}
       isHovered={isHovered()}
-      isOutline={isOutline}
-      isSoft={isSoft}
-      palette={palette}
+      isOutline={privateProps.isOutline}
+      isSoft={privateProps.isSoft}
+      palette={privateProps.palette}
       onClick={handleOnClick}
-      {...(setHovered && !isDisabled) && { onMouseEnter: () => setHovered(value) }}
+      {...(privateProps.setHovered && !(props.isDisabled ?? privateProps.isDisabled)) && { onMouseEnter: () => privateProps.setHovered(props.value) }}
     >
-      {children}
+      {props.children}
     </DropdownItemElement>
   )
 
-  return hasWaveEffect ? <WaveEffect palette={waveEffectPalette}>{content}</WaveEffect> : content
+  return privateProps.hasWaveEffect ? <WaveEffect palette={privateProps.waveEffectPalette}>{content}</WaveEffect> : content
 }
 
 Option.displayName = 'Option'

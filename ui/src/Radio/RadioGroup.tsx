@@ -11,7 +11,7 @@ export interface Props extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
   active: FormValue
-  children: JSX.Element[]
+  children: React.JSX.Element[]
   isBlock?: boolean
   isOutline?: boolean
   isRequired?: boolean
@@ -20,7 +20,7 @@ export interface Props extends
   palette?: PaletteProp
   position?: OrderPosition
   setActive: SetState<FormValue>
-  template?: JSX.Element
+  template?: React.JSX.Element
 }
 
 const RadioGroup: React.FC<Props> = props => (

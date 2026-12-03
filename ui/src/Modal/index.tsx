@@ -36,8 +36,19 @@ export interface Props extends
   transitionDuration?: number
 }
 
-const Modal: React.FC<Props> = (props) => {
-  const theme = React.useContext<Theme>(ThemeContext)
+const Modal: React.FC<Props> = ({
+  elementProps = {},
+  hasBorder = true,
+  hasHideAnimation = true,
+  hasShowAnimation = true,
+  hasOverlayBackground = true,
+  isDismissible = true,
+  size = 'medium',
+  shape = 'rectangle',
+  status = true,
+  ...props
+}) => {
+  const theme = React.useContext(ThemeContext) as Theme
 
   return (
     <CSSTransition
@@ -47,12 +58,12 @@ const Modal: React.FC<Props> = (props) => {
       beforeShow={props.beforeShow}
       className={props.transitionClassName ?? 'src-modal'}
       duration={props.transitionDuration ?? theme.$.transition.modalDuration}
-      hasHideAnimation={props.hasHideAnimation}
-      hasShowAnimation={props.hasShowAnimation}
-      status={props.status}
+      hasHideAnimation={hasHideAnimation}
+      hasShowAnimation={hasShowAnimation}
+      status={status}
     >
       <Overlay
-        hasBackground={props.hasOverlayBackground}
+        hasBackground={hasOverlayBackground}
         hasBlurEffect={props.hasOverlayBlurEffect}
         template={
           <OverlayElement
@@ -60,40 +71,28 @@ const Modal: React.FC<Props> = (props) => {
             isFullScreen={props.isFullScreen}
           />
         }
-        {...(props.isDismissible && { onClick: () => props.setStatus(false) })}
+        {...(isDismissible && { onClick: () => props.setStatus(false) })}
       >
         <ModalElement
           {...extractElementProps(props, [intrinsicStyledSizeProps])}
-          {...props.elementProps}
+          {...elementProps}
           isBlock={props.isBlock}
           isCentered={props.isCentered}
           isStretched={props.isStretched}
           isFullScreen={props.isFullScreen}
-          hasBorder={props.hasBorder}
-          modalSize={props.size}
+          hasBorder={hasBorder}
+          modalSize={size}
           modalSizeSm={props.sizeSm}
           modalSizeMd={props.sizeMd}
           modalSizeLg={props.sizeLg}
           modalSizeXl={props.sizeXl}
-          shape={props.shape}
+          shape={shape}
         >
           {props.children}
         </ModalElement>
       </Overlay>
     </CSSTransition>
   )
-}
-
-Modal.defaultProps = {
-  elementProps: {},
-  hasBorder: true,
-  hasHideAnimation: true,
-  hasShowAnimation: true,
-  hasOverlayBackground: true,
-  isDismissible: true,
-  size: 'medium',
-  shape: 'rectangle',
-  status: true,
 }
 
 export default Modal

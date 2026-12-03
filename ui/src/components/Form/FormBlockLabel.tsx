@@ -1,5 +1,6 @@
 import Label from '@smart-react-components/core/Element/Label'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { toCSSValue } from '../../util/css'
@@ -14,7 +15,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Label).attrs<Props>(({ display = 'block', isBlock }) => ({
+interface PrivateProps extends Props {
+  getFormSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Label).attrs<PrivateProps>(({ display = 'block', isBlock }) => ({
   display,
   getFormSize: (v, t) => `
     ${isBlock
@@ -36,7 +41,7 @@ export default styled(Label).attrs<Props>(({ display = 'block', isBlock }) => ({
       font-size: ${t.$.size.form.blockLabel[v].fontSize};
     }
   `,
-}))<Props>(({ theme, cursorKey, isBlock, isDisabled, palette }: Props) => `
+}))<Props>(({ theme, cursorKey, isBlock, isDisabled, palette }) => `
   > span {
     color: ${theme.$.palette[palette].form?.blockLabel?.font ?? theme.$.color.dynamic.bodyFont};
     display: block;

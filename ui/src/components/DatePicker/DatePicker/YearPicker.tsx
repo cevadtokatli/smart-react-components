@@ -17,7 +17,7 @@ export interface Props extends SizeProps {
 }
 
 const YearPicker: React.FC<Props> = props => {
-  const [children, setChildren] = React.useState<JSX.Element[]>([])
+  const [children, setChildren] = React.useState<React.JSX.Element[]>([])
 
   const handleChange = date => {
     props.setSelectedPicker(DatePickerSelectedDatePicker.MONTH)

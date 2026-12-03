@@ -1,6 +1,6 @@
 import useChangeEffect from '@smart-react-components/core/hooks/useChangeEffect'
 import { SetState } from '@smart-react-components/core/types'
-import { useState } from 'react'
+import { JSX, useState } from 'react'
 import { FormValue } from '../types'
 
 interface Props {

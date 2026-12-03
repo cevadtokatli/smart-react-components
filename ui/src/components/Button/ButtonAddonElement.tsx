@@ -1,6 +1,7 @@
 import Div from '@smart-react-components/core/Element/Div'
 import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 import { OrderPosition } from '../../types'
@@ -20,7 +21,11 @@ interface Props extends
   shape?: ShapeProp
 }
 
-export default styled(Div).attrs<Props>({
+interface PrivateProps extends Props {
+  getButtonSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   className: 'src-button-addon',
   getButtonSize: (v, t) => `
     font-size: ${t.$.size.button[v].fontSize};

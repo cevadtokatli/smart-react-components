@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -11,7 +12,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Div).attrs({
+interface PrivateProps extends Props {
+  getDropdownListSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getDropdownListSize: (v, t) => `
     padding: ${t.$.size.dropdown[v].padding.y} 0;
 
@@ -22,7 +27,7 @@ export default styled(Div).attrs({
       padding: ${t.$.size.dropdown[v].padding.y} ${t.$.size.dropdown[v].padding.x};
     }
   `,
-})<Props>(({ theme, isOutline, isSoft, palette }: Props) => `
+})<Props>(({ theme, isOutline, isSoft, palette }) => `
   border-radius: ${theme.$.radius.dropdown};
   box-shadow: 0 0 10px 1px ${theme.$.palette[palette].dropdown?.shadow ?? theme.$.color.dynamic.shadow};
   font-family: ${theme.$.fontFamily.dropdown};

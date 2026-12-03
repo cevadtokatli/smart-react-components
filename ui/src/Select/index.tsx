@@ -16,7 +16,20 @@ import { getWaveEffectPalette } from '../util/wave-effect'
 
 export type Props = GenericProps
 
-const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => {
+const Select = React.forwardRef<HTMLInputElement, Props>((
+  {
+    hasBorder = true,
+    hasHover = true,
+    hasWaveEffect = true,
+    isBlock = true,
+    isOutline = true,
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
   const theme = useTheme() as Theme
 
   const { leftAddon, rightAddon } = useAddons({
@@ -24,14 +37,14 @@ const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => 
     leftAddon: props.leftAddon,
     rightAddon: props.rightAddon,
     props: {
-      hasBorder: props.hasBorder,
+      hasBorder,
       isDisabled: props.isDisabled,
       isFocused: false,
-      isOutline: props.isOutline,
+      isOutline,
       isSoft: props.isSoft,
-      palette: props.palette,
-      shape: props.shape,
-      size: props.size,
+      palette,
+      shape,
+      size,
       sizeSm: props.sizeSm,
       sizeMd: props.sizeMd,
       sizeLg: props.sizeLg,
@@ -39,20 +52,20 @@ const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => 
     },
   })
 
-  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, props.palette, props.isOutline, props.isSoft, theme.$.vars.isDarkMode])
+  const waveEffectPalette = React.useMemo(() => getWaveEffectPalette(props, theme.$.vars.isDarkMode), [props.waveEffectPalette, palette, isOutline, props.isSoft, theme.$.vars.isDarkMode])
 
   return (
     <FormBlockLabel
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
       as="div"
-      formSize={props.size}
+      formSize={size}
       formSizeSm={props.sizeSm}
       formSizeMd={props.sizeMd}
       formSizeLg={props.sizeLg}
       formSizeXl={props.sizeXl}
-      isBlock={props.isBlock}
+      isBlock={isBlock}
       isDisabled={props.isDisabled}
-      palette={props.palette}
+      palette={palette}
     >
       { props.label && <span>{props.label}</span> }
       <Div
@@ -61,30 +74,30 @@ const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => 
       >
         { leftAddon?.props?.isSeparated && leftAddon }
         <InputWrapper
-          hasBorder={props.hasBorder}
+          hasBorder={hasBorder}
           hasSeparatedLeftAddon={leftAddon?.props?.isSeparated}
           hasSeparatedRightAddon={rightAddon?.props?.isSeparated}
           isDisabled={props.isDisabled}
           isFocused={false}
-          isOutline={props.isOutline}
+          isOutline={isOutline}
           isSoft={props.isSoft}
-          palette={props.palette}
-          shape={props.shape}
+          palette={palette}
+          shape={shape}
         >
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
           <SelectElement
             hasLeftAddon={!!leftAddon}
             hasRightAddon={!!rightAddon}
-            inputSize={props.size}
+            inputSize={size}
             inputSizeSm={props.sizeSm}
             inputSizeMd={props.sizeMd}
             inputSizeLg={props.sizeLg}
             inputSizeXl={props.sizeXl}
             isDisabled={props.isDisabled}
             isFocused={false}
-            isOutline={props.isOutline}
+            isOutline={isOutline}
             isSoft={props.isSoft}
-            palette={props.palette}
+            palette={palette}
           >
             <HiddenInput
               onChange={() => {}}
@@ -97,12 +110,12 @@ const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => 
               key: item.key ?? idx,
               active: props.active,
               cursorKey: 'select',
-              hasHover: props.hasHover,
-              hasWaveEffect: props.hasWaveEffect,
+              hasHover,
+              hasWaveEffect,
               isEmbedded: true,
-              isOutline: props.isOutline,
+              isOutline,
               isSoft: props.isSoft,
-              palette: props.palette,
+              palette,
               setActive: props.setActive,
               waveEffectPalette,
               ...(props.isDisabled && { isDisabled: true }),
@@ -115,16 +128,5 @@ const Select = React.forwardRef<HTMLInputElement, Props>((props, forwardRef) => 
     </FormBlockLabel>
   )
 })
-
-Select.defaultProps = {
-  hasBorder: true,
-  hasHover: true,
-  hasWaveEffect: true,
-  isBlock: true,
-  isOutline: true,
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
-}
 
 export default Select

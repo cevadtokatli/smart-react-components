@@ -32,7 +32,7 @@ const OpacityPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onS
       isDark = true
       top = pickerHeight - draggerHalfSize
     } else {
-      const a = color.current.valpha
+      const a = color.current.alpha()
 
       background = color.current
       isDark = isLight(color.current, true)
@@ -42,7 +42,7 @@ const OpacityPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onS
     draggerEl.current.setAttribute('data-src-is-dark', String(isDark))
     draggerEl.current.setAttribute('style', `left: ${left}px; top: ${top}px;`)
 
-    const [r, g, b] = background.rgb().color
+    const [r, g, b] = background.rgb().array()
     bgEl.current.style.background = `linear-gradient(to top, rgba(${r}, ${g}, ${b}, 1), rgba(${r}, ${g}, ${b}, 0))`
   }
 
@@ -61,7 +61,7 @@ const OpacityPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onS
   }
 
   const handleExternalDrag = () => {
-    const [r, g, b] = color.current.rgb().color
+    const [r, g, b] = color.current.rgb().array()
     bgEl.current.style.background = `linear-gradient(to top, rgba(${r}, ${g}, ${b}, 1), rgba(${r}, ${g}, ${b}, 0))`
     draggerEl.current.setAttribute('data-src-is-dark', String(isLight(color.current, true)))
   }

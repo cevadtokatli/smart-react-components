@@ -21,7 +21,7 @@ interface Props {
 
 const ButtonsSection: React.FC<Props> = ({ cancelLabel, saveLabel, isSoft, onCancel, onSave, palette }) => {
   const { colorPickerSize, colorPickerSizeSm, colorPickerSizeMd, colorPickerSizeLg, colorPickerSizeXl, isDisabled } = React.useContext(ColorPickerProps)
-  const theme = React.useContext<Theme>(ThemeContext)
+  const theme = React.useContext(ThemeContext) as Theme
 
   return (
     <Section>

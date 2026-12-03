@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -9,7 +10,11 @@ interface Props extends
   hasSpace: boolean
 }
 
-export default styled(Div).attrs<Props>(({ hasSpace }: Props) => ({
+interface PrivateProps extends Props {
+  getBadgeListSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>(({ hasSpace }) => ({
   getBadgeListSize: (v, t) => `
     ${hasSpace
       ? `

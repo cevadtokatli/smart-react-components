@@ -1,6 +1,7 @@
 import Li from '@smart-react-components/core/Element/Li'
 import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -11,7 +12,11 @@ interface Props extends
   palette: PaletteProp
 }
 
-export default styled(Li).attrs<Props>(({
+interface PrivateProps extends Props {
+  getColorPickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Li).attrs<PrivateProps>(({
   getColorPickerSize: (v, t) => `
     height: ${t.$.size.colorPicker[v].paletteItemSize};
     margin-left: ${t.$.size.colorPicker[v].space};

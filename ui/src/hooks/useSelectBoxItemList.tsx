@@ -1,5 +1,5 @@
 import { ContentElement } from '@smart-react-components/core/types'
-import { useMemo } from 'react'
+import { JSX, useMemo } from 'react'
 import { FormValue } from '../types'
 
 interface Props {

@@ -19,7 +19,13 @@ export interface Props extends
   shape?: ShapeProp
 }
 
-const Alert: React.FC<Props> = props => {
+const Alert: React.FC<Props> = ({
+  elementProps = {},
+  palette = 'primary',
+  shape = 'rectangle',
+  size = 'medium',
+  ...props
+}) => {
   const { children, hasIconLeft, hasIconRight, hasThickBorder } = React.useMemo(() => {
     const children = !Array.isArray(props.children) ? [props.children] : props.children
     const content = []
@@ -27,7 +33,7 @@ const Alert: React.FC<Props> = props => {
     let iconRight = null
 
     for (let i = 0; i < children.length; i++) {
-      const item = children[i] as JSX.Element
+      const item = children[i] as React.JSX.Element
 
       if (!item) {
         continue
@@ -35,11 +41,11 @@ const Alert: React.FC<Props> = props => {
 
       if (item.type?.displayName === 'SRCAlertIcon') {
         const iconEl = React.cloneElement(item, {
-          alertPalette: props.palette,
+          alertPalette: palette,
           isOutline: props.isOutline,
           isSoft: props.isSoft,
           position: i === 0 ? OrderPosition.LEFT : OrderPosition.RIGHT,
-          size: props.size,
+          size,
           sizeSm: props.sizeSm,
           sizeMd: props.sizeMd,
           sizeLg: props.sizeLg,
@@ -68,13 +74,13 @@ const Alert: React.FC<Props> = props => {
       ),
       hasIconLeft: !!iconLeft,
       hasIconRight: !!iconRight,
-      hasThickBorder: !(iconLeft && (iconLeft.props.hasBackground !== false || (iconLeft.props.palette && iconLeft.props.palette !== props.palette))),
+      hasThickBorder: !(iconLeft && (iconLeft.props.hasBackground !== false || (iconLeft.props.palette && iconLeft.props.palette !== palette))),
     }
   }, [props.children])
 
   return (
     <AlertElement
-      alertSize={props.size}
+      alertSize={size}
       alertSizeSm={props.sizeSm}
       alertSizeMd={props.sizeMd}
       alertSizeLg={props.sizeLg}
@@ -84,21 +90,14 @@ const Alert: React.FC<Props> = props => {
       hasThickBorder={hasThickBorder}
       isOutline={props.isOutline}
       isSoft={props.isSoft}
-      palette={props.palette}
-      shape={props.shape}
+      palette={palette}
+      shape={shape}
       {...extractElementProps(props, [clickEvents, intrinsicStyledCoreProps])}
-      {...props.elementProps}
+      {...elementProps}
     >
       {children}
     </AlertElement>
   )
-}
-
-Alert.defaultProps = {
-  elementProps: {},
-  palette: 'primary',
-  shape: 'rectangle',
-  size: 'medium',
 }
 
 export default Alert

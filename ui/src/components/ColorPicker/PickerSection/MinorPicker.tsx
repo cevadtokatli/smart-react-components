@@ -26,7 +26,7 @@ const MinorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
       top = draggerHalfSize * -1
     } else {
       const pickerHeight = pickerEl.current.offsetHeight
-      const [h] = color.current.hsl().color
+      const [h] = color.current.hsl().array()
 
       top = Math.round((pickerHeight / 360) * h) - draggerHalfSize
     }

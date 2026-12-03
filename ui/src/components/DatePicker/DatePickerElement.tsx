@@ -1,5 +1,6 @@
 import Div from '@smart-react-components/core/Element/Div'
 import { StyledProps } from '@smart-react-components/core/styled-props'
+import { Theme } from '@smart-react-components/core/theme'
 import { ResponsiveProp, SizeProp } from '@smart-react-components/core/types'
 import styled from 'styled-components'
 
@@ -7,12 +8,16 @@ interface Props extends
   StyledProps,
   ResponsiveProp<'datePickerSize', SizeProp> {}
 
-export default styled(Div).attrs<Props>({
+interface PrivateProps extends Props {
+  getDatePickerSize: (v: SizeProp, t: Theme) => string
+}
+
+export default styled(Div).attrs<PrivateProps>({
   getDatePickerSize: (v, t) => `
     font-size: ${t.$.size.datePicker[v].fontSize};
     width: ${t.$.size.datePicker[v].width};
   `,
-})`
+})<Props>`
   height: 100%;
 
   .src-in-out-show {

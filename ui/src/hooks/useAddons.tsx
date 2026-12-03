@@ -13,8 +13,8 @@ interface Props {
 }
 
 interface Return {
-  leftAddon: Nullable<JSX.Element>
-  rightAddon: Nullable<JSX.Element>
+  leftAddon: Nullable<React.JSX.Element>
+  rightAddon: Nullable<React.JSX.Element>
 }
 
 const useAddons = ({ Component, leftAddon, rightAddon, props }: Props): Return => {
@@ -26,7 +26,7 @@ const useAddons = ({ Component, leftAddon, rightAddon, props }: Props): Return =
     if (item?.type?.displayName === 'SRCAddon') {
       return React.cloneElement(item, {
         ...props,
-        ...(item as JSX.Element).props,
+        ...(item as React.JSX.Element).props,
         position,
       })
     }
