@@ -156,7 +156,7 @@ const InputColorPicker = React.forwardRef<HTMLInputElement, Props>((
           { (leftAddon && !leftAddon?.props?.isSeparated) && leftAddon }
           <FixedBox
             elementProps={{
-              ...applyResponsiveStyledProp(props, 'size', 'width', v => `$size.colorPicker.${v}.width`),
+              ...applyResponsiveStyledProp({ ...props, size }, 'size', 'width', v => `$size.colorPicker.${v}.width`),
               background: '$color.dynamic.background',
               borderRadius: '$radius.colorPicker',
               boxShadow: '0 0 10px 1px {color.dynamic.shadow}',

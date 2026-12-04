@@ -3,12 +3,7 @@
 exports[`<InputColorPicker /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -24,8 +19,8 @@ exports[`<InputColorPicker /> should render component 1`] = `
   width: 275px;
   background: #fff;
   border-radius: .25rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
-  height: auto !important;
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
+  height: auto!important;
 }
 
 .c12 {
@@ -33,7 +28,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   width: 275px;
 }
 
-.c12 > *:not(:first-child) {
+.c12 >*:not(:first-child) {
   margin-top: 10px;
 }
 
@@ -43,11 +38,11 @@ exports[`<InputColorPicker /> should render component 1`] = `
 }
 
 .c17 {
-  background: linear-gradient(to right,rgba(255,255,255,1),rgba(255,255,255,0));
+  background: linear-gradient(to right, rgba(255,255,255,1), rgba(255,255,255,0));
 }
 
 .c18 {
-  background: linear-gradient(to top,rgba(0,0,0,1),rgba(0,0,0,0));
+  background: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0));
   box-shadow: 0 0 3px rgba(0,0,0,.3) inset;
 }
 
@@ -69,12 +64,12 @@ exports[`<InputColorPicker /> should render component 1`] = `
   padding: 0.45rem;
 }
 
-.c32 .c34 {
+.c32 svg {
   height: 1rem;
   width: 1rem;
 }
 
-.c39 {
+.c38 {
   margin-right: 10px;
   isolation: isolate;
   overflow: hidden;
@@ -82,38 +77,38 @@ exports[`<InputColorPicker /> should render component 1`] = `
   -webkit-tap-highlight-color: transparent;
 }
 
-.c39 .src-button-content {
+.c38 .src-button-content {
   font-size: .875rem;
   padding: .45rem .9rem;
 }
 
-.c39 .src-button-content > .c34 {
+.c38 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c39 .src-button-content > :not(:last-child) {
+.c38 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
-.c42 {
+.c41 {
   isolation: isolate;
   overflow: hidden;
   position: relative;
   -webkit-tap-highlight-color: transparent;
 }
 
-.c42 .src-button-content {
+.c41 .src-button-content {
   font-size: .875rem;
   padding: .45rem .9rem;
 }
 
-.c42 .src-button-content > .c34 {
+.c41 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c42 .src-button-content > :not(:last-child) {
+.c41 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
@@ -128,7 +123,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   padding: .45rem .9rem;
 }
 
-.c36 {
+.c35 {
   font-size: .875rem;
   padding: .45rem .9rem;
   padding-left: 0.45rem;
@@ -140,11 +135,11 @@ exports[`<InputColorPicker /> should render component 1`] = `
   margin-bottom: .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   margin-right: 0.46874rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
 }
 
@@ -152,22 +147,16 @@ exports[`<InputColorPicker /> should render component 1`] = `
   display: block;
 }
 
-.c29 > span {
+.c29 >span {
   margin-bottom: .5rem;
 }
 
-.c29 > span {
+.c29 >span {
   font-size: 1rem;
 }
 
 .c14 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
 }
 
@@ -181,7 +170,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   width: 14px;
 }
 
-.c43 {
+.c42 {
   height: 1rem;
   width: 1rem;
   display: block;
@@ -189,10 +178,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   margin: auto;
 }
 
-.c40 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
+.c39 {
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -200,94 +186,64 @@ exports[`<InputColorPicker /> should render component 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   width: 100%;
 }
 
-.c40:active {
+.c39:active {
   outline: 0;
 }
 
-.c40 .src-button-content {
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
+.c39 .src-button-content {
   justify-content: center;
 }
 
-.c40 .src-button-content {
+.c39 .src-button-content {
   background: #0665d0;
   border-color: #0665d0;
   color: #fff;
 }
 
-.c40:hover .src-button-content {
+.c39:hover .src-button-content {
   background: #055BBB;
   border-color: #055BBB;
 }
 
-.c40:hover .src-button-addon {
+.c39:hover .src-button-addon {
   background: #0552A9;
   border-color: #0552A9;
 }
 
-.c40:focus {
-  box-shadow: 0 0 0 .15rem rgba(6,101,208,0.5);
+.c39:focus {
+  box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
-.c40 .src-button-content {
+.c39 .src-button-content {
   border-radius: .125rem;
 }
 
-.c41 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c40 {
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c38 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c37 {
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
 }
 
-.c38 > * {
-  -webkit-flex: 1 1 50%;
-  -ms-flex: 1 1 50%;
+.c37 >* {
   flex: 1 1 50%;
   width: 50%;
 }
@@ -298,13 +254,10 @@ exports[`<InputColorPicker /> should render component 1`] = `
 }
 
 .c1 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -313,19 +266,15 @@ exports[`<InputColorPicker /> should render component 1`] = `
   cursor: default;
 }
 
-.c1 > span {
-  -webkit-align-self: center;
-  -ms-flex-item-align: center;
+.c1 >span {
   align-self: center;
 }
 
-.c1 > div {
-  -webkit-align-self: flex-start;
-  -ms-flex-item-align: start;
+.c1 >div {
   align-self: flex-start;
 }
 
-.c30 > span {
+.c30 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -337,14 +286,10 @@ exports[`<InputColorPicker /> should render component 1`] = `
 .c6 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -372,21 +317,6 @@ exports[`<InputColorPicker /> should render component 1`] = `
   color: #dbdbdb;
 }
 
-.c6::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c6::-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c6:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
 .c6::placeholder {
   opacity: 1;
   color: #dbdbdb;
@@ -400,37 +330,23 @@ exports[`<InputColorPicker /> should render component 1`] = `
 .c3 {
   border: solid 1px;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
 }
 
-.c35 {
+.c34 {
   border: 0;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
   border-left: 0;
@@ -442,61 +358,33 @@ exports[`<InputColorPicker /> should render component 1`] = `
 }
 
 .c33 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   border-bottom-left-radius: .2rem;
   border-top-left-radius: .2rem;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }
 
-.c37 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c36 {
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   border-bottom-right-radius: .2rem;
   border-top-right-radius: .2rem;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }
@@ -510,7 +398,6 @@ exports[`<InputColorPicker /> should render component 1`] = `
 .c28 .c4,
 .c28 .c31 {
   color: #fff;
-  -webkit-transition: none;
   transition: none;
 }
 
@@ -545,8 +432,6 @@ exports[`<InputColorPicker /> should render component 1`] = `
 }
 
 .c16 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   overflow: hidden;
   position: relative;
@@ -568,7 +453,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
 }
 
 .c23 {
-  background: linear-gradient(to bottom,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);
+  background: linear-gradient(to bottom, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
   box-shadow: 0 0 3px rgba(0,0,0,.3) inset;
 }
 
@@ -583,16 +468,10 @@ exports[`<InputColorPicker /> should render component 1`] = `
   z-index: 1000;
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c7 {
     box-sizing: border-box;
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-    -ms-flex-pack: center;
     justify-content: center;
     height: 100%;
     left: 0;
@@ -604,19 +483,16 @@ exports[`<InputColorPicker /> should render component 1`] = `
   }
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c11 {
-    height: auto !important;
-    max-height: 100% !important;
+    height: auto!important;
+    max-height: 100%!important;
     position: static;
   }
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c8 {
-    -webkit-align-items: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
     align-items: center;
     will-change: opacity;
   }
@@ -639,50 +515,38 @@ exports[`<InputColorPicker /> should render component 1`] = `
 
   .c8.src-fixed-box-show-active,
   .c8.src-fixed-box-hide-active {
-    -webkit-transition: opacity 300ms 0s ease-in-out;
     transition: opacity 300ms 0s ease-in-out;
   }
 }
 
-@media (min-width:768px) {
-  .c8 > * {
+@media (min-width: 768px) {
+  .c8 >* {
     will-change: opacity,transform;
   }
 
-  .c8.src-fixed-box-show > * {
+  .c8.src-fixed-box-show>* {
     opacity: 0;
-    -webkit-transform: translateY(60px);
-    -ms-transform: translateY(60px);
     transform: translateY(60px);
   }
 
-  .c8.src-fixed-box-show-active > * {
+  .c8.src-fixed-box-show-active>* {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 
-  .c8.src-fixed-box-hide > * {
+  .c8.src-fixed-box-hide>* {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 
-  .c8.src-fixed-box-hide-active > * {
+  .c8.src-fixed-box-hide-active>* {
     opacity: 0;
-    -webkit-transform: translateY(60px);
-    -ms-transform: translateY(60px);
     transform: translateY(60px);
   }
 
-  .c8.src-fixed-box-show-active > *,
-  .c8.src-fixed-box-hide-active > * {
-    -webkit-transition: 300ms 0s ease-in-out;
+  .c8.src-fixed-box-show-active >*,
+  .c8.src-fixed-box-hide-active >* {
     transition: 300ms 0s ease-in-out;
-    -webkit-transition-property: opacity,-webkit-transform;
-    -webkit-transition-property: opacity,transform;
     transition-property: opacity,transform;
   }
 }
@@ -697,7 +561,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
       class="c2"
     >
       <div
-        class=" c3"
+        class="c3"
         shape="rectangle"
       >
         <input
@@ -705,7 +569,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
           value="#FF0000"
         />
         <div
-          class=" c7 c8"
+          class="c7 c8"
         >
           <div
             class="c9"
@@ -763,6 +627,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
                   >
                     <div
                       class="c26"
+                      style="background: linear-gradient(to top, rgba(255, 0, 0, 1), rgba(255, 0, 0, 0));"
                     >
                       <span
                         class="c24 c20"
@@ -778,7 +643,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
                 class="c27"
               />
               <section
-                class=" c28"
+                class="c28"
               >
                 <label
                   class="c29 c30"
@@ -793,7 +658,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
                       style="background: rgb(255, 0, 0);"
                     >
                       <svg
-                        class="c34 "
+                        class=""
                         viewBox="0 0 24 24"
                       >
                         <path
@@ -806,11 +671,11 @@ exports[`<InputColorPicker /> should render component 1`] = `
                       </svg>
                     </label>
                     <div
-                      class=" c35"
+                      class="c34"
                       shape="rectangle"
                     >
                       <input
-                        class="c4 c36 c6 src-input "
+                        class="c4 c35 c6 src-input "
                         data-src-is-dark="false"
                         shape="rectangle"
                         style="background: rgb(255, 0, 0);"
@@ -818,13 +683,13 @@ exports[`<InputColorPicker /> should render component 1`] = `
                       />
                     </div>
                     <label
-                      class="c31 c32 c37 src-input-addon "
+                      class="c31 c32 c36 src-input-addon "
                       data-src-is-dark="false"
                       shape="rectangle"
                       style="background: rgb(255, 0, 0);"
                     >
                       <svg
-                        class="c34 "
+                        class=""
                         viewBox="0 0 2048 1792"
                       >
                         <path
@@ -839,17 +704,17 @@ exports[`<InputColorPicker /> should render component 1`] = `
                 class=""
               >
                 <div
-                  class="c38"
+                  class="c37"
                 >
                   <button
-                    class="c39 c40"
+                    class="c38 c39"
                     shape="rectangle"
                   >
                     <span
-                      class="c41 src-button-content"
+                      class="c40 src-button-content"
                     >
                       <svg
-                        class="c34 "
+                        class=""
                         viewBox="0 0 24 24"
                       >
                         <path
@@ -866,14 +731,14 @@ exports[`<InputColorPicker /> should render component 1`] = `
                     </span>
                   </button>
                   <button
-                    class="c42 c40"
+                    class="c41 c39"
                     shape="rectangle"
                   >
                     <span
-                      class="c41 src-button-content"
+                      class="c40 src-button-content"
                     >
                       <svg
-                        class="c34 "
+                        class=""
                         viewBox="0 0 1792 1792"
                       >
                         <path
@@ -891,7 +756,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
                 class=""
               >
                 <svg
-                  class="c34 c43"
+                  class="c42"
                   viewBox="0 0 1792 1792"
                 >
                   <path

@@ -7,31 +7,23 @@ exports[`<Button /> should have addon 1`] = `
   padding: 0 0.45rem;
 }
 
+.c2 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c3 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -51,14 +43,16 @@ exports[`<Button /> should have addon 1`] = `
   padding-left: 0.45rem;
 }
 
-.c0 .src-button-content > :not(:last-child) {
+.c0 .src-button-content >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.c0 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
 .c1 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -66,18 +60,9 @@ exports[`<Button /> should have addon 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -102,7 +87,7 @@ exports[`<Button /> should have addon 1`] = `
 }
 
 .c1:focus {
-  box-shadow: 0 0 0 .15rem rgba(6,101,208,0.5);
+  box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
 .c1 .src-button-content {
@@ -113,23 +98,13 @@ exports[`<Button /> should have addon 1`] = `
 }
 
 .c4 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;
@@ -159,9 +134,6 @@ exports[`<Button /> should have addon 1`] = `
 exports[`<Button /> should have separated addon 1`] = `
 <DocumentFragment>
   .c0 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
 }
 
@@ -174,39 +146,28 @@ exports[`<Button /> should have separated addon 1`] = `
   padding: 0 0.45rem;
 }
 
+.c4 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c5 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-left: 0;
   border-bottom-right-radius: .125rem;
   border-top-right-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
   color: #fff;
   cursor: pointer;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -228,14 +189,16 @@ exports[`<Button /> should have separated addon 1`] = `
   padding-right: 0.45rem;
 }
 
-.c1 .src-button-content > :not(:last-child) {
+.c1 .src-button-content >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.c1 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
 .c2 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -243,18 +206,9 @@ exports[`<Button /> should have separated addon 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
   border-top-right-radius: 0;
   border-bottom-right-radius: 0;
@@ -290,23 +244,13 @@ exports[`<Button /> should have separated addon 1`] = `
 }
 
 .c3 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;
@@ -349,14 +293,16 @@ exports[`<Button /> should render component 1`] = `
   padding: .45rem .9rem;
 }
 
-.c0 .src-button-content > :not(:last-child) {
+.c0 .src-button-content >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.c0 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
 .c1 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -364,18 +310,9 @@ exports[`<Button /> should render component 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -400,7 +337,7 @@ exports[`<Button /> should render component 1`] = `
 }
 
 .c1:focus {
-  box-shadow: 0 0 0 .15rem rgba(6,101,208,0.5);
+  box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
 .c1 .src-button-content {
@@ -408,23 +345,13 @@ exports[`<Button /> should render component 1`] = `
 }
 
 .c2 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;

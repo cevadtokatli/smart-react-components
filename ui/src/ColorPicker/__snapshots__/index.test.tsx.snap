@@ -2,7 +2,7 @@
 
 exports[`<ColorPicker /> should match snapshot 1`] = `
 <DocumentFragment>
-  .c30 {
+  .c29 {
   margin-right: 10px;
   isolation: isolate;
   overflow: hidden;
@@ -10,38 +10,38 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   -webkit-tap-highlight-color: transparent;
 }
 
-.c30 .src-button-content {
+.c29 .src-button-content {
   font-size: .875rem;
   padding: .45rem .9rem;
 }
 
-.c30 .src-button-content >svg {
+.c29 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c30 .src-button-content >:not(:last-child) {
+.c29 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
-.c33 {
+.c32 {
   isolation: isolate;
   overflow: hidden;
   position: relative;
   -webkit-tap-highlight-color: transparent;
 }
 
-.c33 .src-button-content {
+.c32 .src-button-content {
   font-size: .875rem;
   padding: .45rem .9rem;
 }
 
-.c33 .src-button-content >svg {
+.c32 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c33 .src-button-content >:not(:last-child) {
+.c32 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
@@ -91,7 +91,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   padding: 0.45rem;
 }
 
-.c21 .c23 {
+.c21 svg {
   height: 1rem;
   width: 1rem;
 }
@@ -102,7 +102,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   width: 100%;
 }
 
-.c26 {
+.c25 {
   font-size: .875rem;
   padding: .45rem .9rem;
   padding-left: 0.45rem;
@@ -136,7 +136,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   width: 14px;
 }
 
-.c34 {
+.c33 {
   height: 1rem;
   width: 1rem;
   display: block;
@@ -144,7 +144,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   margin: auto;
 }
 
-.c31 {
+.c30 {
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -159,39 +159,39 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   width: 100%;
 }
 
-.c31:active {
+.c30:active {
   outline: 0;
 }
 
-.c31 .src-button-content {
+.c30 .src-button-content {
   justify-content: center;
 }
 
-.c31 .src-button-content {
+.c30 .src-button-content {
   background: #0665d0;
   border-color: #0665d0;
   color: #fff;
 }
 
-.c31:hover .src-button-content {
+.c30:hover .src-button-content {
   background: #055BBB;
   border-color: #055BBB;
 }
 
-.c31:hover .src-button-addon {
+.c30:hover .src-button-addon {
   background: #0552A9;
   border-color: #0552A9;
 }
 
-.c31:focus {
+.c30:focus {
   box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
-.c31 .src-button-content {
+.c30 .src-button-content {
   border-radius: .125rem;
 }
 
-.c32 {
+.c31 {
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
@@ -204,12 +204,12 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   word-wrap: break-word;
 }
 
-.c29 {
+.c28 {
   align-items: center;
   display: flex;
 }
 
-.c29 >* {
+.c28 >* {
   flex: 1 1 50%;
   width: 50%;
 }
@@ -229,7 +229,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   cursor: default;
 }
 
-.c27 {
+.c26 {
   border: 0;
   border-radius: 0;
   flex: 1 1 auto;
@@ -243,37 +243,37 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   color: #323a46;
 }
 
-.c27::-webkit-input-placeholder {
+.c26::-webkit-input-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
 
-.c27::-moz-placeholder {
+.c26::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
 
-.c27:-moz-placeholder {
+.c26:-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
 
-.c27:-ms-input-placeholder {
+.c26:-ms-input-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
 
-.c27::placeholder {
+.c26::placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
 
-.c27:active,
-.c27:focus {
+.c26:active,
+.c26:focus {
   outline: 0;
 }
 
-.c24 {
+.c23 {
   border: 0;
   border-radius: .2rem;
   display: flex;
@@ -307,7 +307,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   cursor: pointer;
 }
 
-.c28 {
+.c27 {
   align-items: center;
   box-sizing: border-box;
   display: inline-flex;
@@ -329,13 +329,13 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   border-radius: .2rem;
 }
 
-.c16 .c25,
+.c16 .c24,
 .c16 .c20 {
   color: #fff;
   transition: none;
 }
 
-.c16 .c25[data-src-is-dark="true"],
+.c16 .c24[data-src-is-dark="true"],
 .c16 .c20[data-src-is-dark="true"] {
   color: #2b2d31;
 }
@@ -471,7 +471,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
             style="background: rgb(255, 0, 0);"
           >
             <svg
-              class="c23 "
+              class=""
               viewBox="0 0 24 24"
             >
               <path
@@ -484,11 +484,11 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
             </svg>
           </label>
           <div
-            class="c24"
+            class="c23"
             shape="rectangle"
           >
             <input
-              class="c25 c26 c27 src-input "
+              class="c24 c25 c26 src-input "
               data-src-is-dark="false"
               shape="rectangle"
               style="background: rgb(255, 0, 0);"
@@ -496,13 +496,13 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
             />
           </div>
           <label
-            class="c20 c21 c28 src-input-addon "
+            class="c20 c21 c27 src-input-addon "
             data-src-is-dark="false"
             shape="rectangle"
             style="background: rgb(255, 0, 0);"
           >
             <svg
-              class="c23 "
+              class=""
               viewBox="0 0 2048 1792"
             >
               <path
@@ -517,17 +517,17 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
       class=""
     >
       <div
-        class="c29"
+        class="c28"
       >
         <button
-          class="c30 c31"
+          class="c29 c30"
           shape="rectangle"
         >
           <span
-            class="c32 src-button-content"
+            class="c31 src-button-content"
           >
             <svg
-              class="c23 "
+              class=""
               viewBox="0 0 24 24"
             >
               <path
@@ -544,14 +544,14 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
           </span>
         </button>
         <button
-          class="c33 c31"
+          class="c32 c30"
           shape="rectangle"
         >
           <span
-            class="c32 src-button-content"
+            class="c31 src-button-content"
           >
             <svg
-              class="c23 "
+              class=""
               viewBox="0 0 1792 1792"
             >
               <path
@@ -569,7 +569,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
       class=""
     >
       <svg
-        class="c23 c34"
+        class="c33"
         viewBox="0 0 1792 1792"
       >
         <path

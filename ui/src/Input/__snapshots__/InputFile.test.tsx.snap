@@ -3,12 +3,7 @@
 exports[`<InputFile /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -16,15 +11,15 @@ exports[`<InputFile /> should render component 1`] = `
   display: block;
 }
 
-.c0 > span {
+.c0 >span {
   margin-bottom: .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -41,30 +36,17 @@ exports[`<InputFile /> should render component 1`] = `
 .c5 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
   background: #fff;
   color: #323a46;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
   cursor: pointer;
@@ -88,18 +70,11 @@ exports[`<InputFile /> should render component 1`] = `
 .c3 {
   border: solid 1px;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
 }
@@ -114,7 +89,7 @@ exports[`<InputFile /> should render component 1`] = `
       class="c2"
     >
       <div
-        class=" c3"
+        class="c3"
         shape="rectangle"
       >
         <div

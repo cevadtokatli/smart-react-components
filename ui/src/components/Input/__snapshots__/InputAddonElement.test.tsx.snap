@@ -7,30 +7,21 @@ exports[`<InputAddonElement /> should be disabled 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   opacity: 0.7;
   pointer-events: none;
@@ -52,30 +43,21 @@ exports[`<InputAddonElement /> should be focused 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #0665d0;
   color: #323a46;
 }
 
@@ -93,34 +75,25 @@ exports[`<InputAddonElement /> should be separated 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   border-bottom-left-radius: .2rem;
   border-top-left-radius: .2rem;
   border: solid 1px;
   border-right: 0;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -138,30 +111,21 @@ exports[`<InputAddonElement /> should render component 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -179,30 +143,21 @@ exports[`<InputAddonElement /> should render component at right 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -220,30 +175,21 @@ exports[`<InputAddonElement /> should render component disabled 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   opacity: 0.7;
   pointer-events: none;
@@ -265,30 +211,21 @@ exports[`<InputAddonElement /> should render component focused 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #0665d0;
   color: #323a46;
 }
 
@@ -306,27 +243,19 @@ exports[`<InputAddonElement /> should render component not outline 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #0665d0;
   border-color: #055BBB;
@@ -347,27 +276,19 @@ exports[`<InputAddonElement /> should render component with soft colors 1`] = `
   padding: 0.45rem;
 }
 
+.c0 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #cde0f5;
   border-color: #b9d3f1;
@@ -388,30 +309,21 @@ exports[`<InputAddonElement /> should resize component responsively 1`] = `
   padding: 0.4rem;
 }
 
+.c0 svg {
+  height: .875rem;
+  width: .875rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -420,12 +332,22 @@ exports[`<InputAddonElement /> should resize component responsively 1`] = `
     font-size: 1rem;
     padding: 0.45rem;
   }
+
+  .c0 svg {
+    height: 1rem;
+    width: 1rem;
+  }
 }
 
 @media (min-width:992px) {
   .c0 {
     font-size: 1rem;
     padding: 0.5rem;
+  }
+
+  .c0 svg {
+    height: 1.25rem;
+    width: 1.25rem;
   }
 }
 

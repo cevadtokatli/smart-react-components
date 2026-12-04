@@ -7,31 +7,23 @@ exports[`<ButtonAddonElement /> should be disabled 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -54,39 +46,28 @@ exports[`<ButtonAddonElement /> should be separated 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
   color: #fff;
   cursor: pointer;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -109,31 +90,23 @@ exports[`<ButtonAddonElement /> should render component 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -154,31 +127,23 @@ exports[`<ButtonAddonElement /> should render component at right 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-left: 0;
   border-bottom-right-radius: .125rem;
   border-top-right-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -199,31 +164,23 @@ exports[`<ButtonAddonElement /> should render component disabled 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -246,31 +203,23 @@ exports[`<ButtonAddonElement /> should render component outline 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   border-color: #0556B2;
   color: #0556B2;
@@ -290,31 +239,23 @@ exports[`<ButtonAddonElement /> should render component outline with soft colors
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   border-color: #a7c9ee;
   color: #a7c9ee;
@@ -334,31 +275,23 @@ exports[`<ButtonAddonElement /> should render component with soft colors 1`] = `
   padding: 0 0.45rem;
 }
 
+.c0 >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #a7c9ee;
   border-color: #a7c9ee;
@@ -379,31 +312,23 @@ exports[`<ButtonAddonElement /> should resize component responsively 1`] = `
   padding: 0 0.4rem;
 }
 
+.c0 >svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   border-right: 0;
   border-bottom-left-radius: .125rem;
   border-top-left-radius: .125rem;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color;
   transition-property: background,border,color;
   background: #0556B2;
   border-color: #0556B2;
@@ -415,12 +340,22 @@ exports[`<ButtonAddonElement /> should resize component responsively 1`] = `
     font-size: .875rem;
     padding: 0 0.45rem;
   }
+
+  .c0 >svg {
+    height: 1.1rem;
+    width: 1.1rem;
+  }
 }
 
 @media (min-width:992px) {
   .c0 {
     font-size: 1rem;
     padding: 0 0.5rem;
+  }
+
+  .c0 >svg {
+    height: 1.25rem;
+    width: 1.25rem;
   }
 }
 
