@@ -65,7 +65,7 @@
   "devDependencies": {
     "@smart-react-components/core": "2.2.7",
     "@smart-react-components/router": "2.2.4",
-    "@smart-react-components/transition": "2.2.3",
+    "@smart-react-components/transition": "2.2.4",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "@testing-library/react": "16.3.3",
@@ -84,7 +84,7 @@
   "peerDependencies": {
     "@smart-react-components/core": "^2.2.7",
     "@smart-react-components/router": "^2.2.4",
-    "@smart-react-components/transition": "^2.2.3",
+    "@smart-react-components/transition": "^2.2.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "styled-components": "^6.7.0"
