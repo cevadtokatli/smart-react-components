@@ -18,7 +18,7 @@ export default styled(Div).attrs<PrivateProps>(({ hasSpace }) => ({
   getBadgeListSize: (v, t) => `
     ${hasSpace
       ? `
-        margin -${t.$.size.badge[v].margin.y} -${t.$.size.badge[v].margin.x};
+        margin: -${t.$.size.badge[v].margin.y} -${t.$.size.badge[v].margin.x};
       `
       : ''
     }

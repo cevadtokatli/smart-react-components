@@ -1,5 +1,4 @@
 import Header from '@smart-react-components/core/Element/Header'
-import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
 import styled from 'styled-components'
 
@@ -20,7 +19,7 @@ export default styled(Header)<Props>(({ theme, hasBorder = true }: Props) => `
     : ''
   }
 
-  > ${Svg} {
+  > svg {
     box-sizing: content-box;
     cursor: ${theme.$.cursor.modalHeaderIcon};
     flex: 0 0 auto;

@@ -6,42 +6,26 @@ exports[`<Checkbox /> should not render label 1`] = `
   margin: 1rem .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
   margin-left: 0.46874rem;
 }
 
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
 
-.c1 > div {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
+.c1 >div {
   flex: 0 0 auto;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   word-break: break-word;
@@ -67,14 +51,8 @@ exports[`<Checkbox /> should not render label 1`] = `
 .c5 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -84,25 +62,21 @@ exports[`<Checkbox /> should not render label 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c7 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c7 > path {
+.c7 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -112,7 +86,6 @@ exports[`<Checkbox /> should not render label 1`] = `
 
 .c3 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
   background: #dbdbdb;
 }
@@ -158,42 +131,26 @@ exports[`<Checkbox /> should render component 1`] = `
   margin: 1rem .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
   margin-left: 0.46874rem;
 }
 
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
 
-.c1 > div {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
+.c1 >div {
   flex: 0 0 auto;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   word-break: break-word;
@@ -219,14 +176,8 @@ exports[`<Checkbox /> should render component 1`] = `
 .c5 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -236,25 +187,21 @@ exports[`<Checkbox /> should render component 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c7 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c7 > path {
+.c7 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -264,7 +211,6 @@ exports[`<Checkbox /> should render component 1`] = `
 
 .c3 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
   background: #dbdbdb;
 }
@@ -281,7 +227,7 @@ exports[`<Checkbox /> should render component 1`] = `
   background: #0665d0;
 }
 
-.c3 .src-checkbox-container .src-checkbox-svg > path {
+.c3 .src-checkbox-container .src-checkbox-svg>path {
   stroke-dashoffset: 0;
 }
 
@@ -326,42 +272,26 @@ exports[`<Checkbox /> should render custom component 1`] = `
   margin: 1rem .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
   margin-left: 0.46874rem;
 }
 
 .c1 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
 
-.c1 > div {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
+.c1 >div {
   flex: 0 0 auto;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   word-break: break-word;

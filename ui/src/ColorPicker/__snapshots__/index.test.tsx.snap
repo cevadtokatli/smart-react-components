@@ -15,12 +15,12 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   padding: .45rem .9rem;
 }
 
-.c30 .src-button-content > .c23 {
+.c30 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c30 .src-button-content > :not(:last-child) {
+.c30 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
@@ -36,12 +36,12 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   padding: .45rem .9rem;
 }
 
-.c33 .src-button-content > .c23 {
+.c33 .src-button-content >svg {
   height: 1.1rem;
   width: 1.1rem;
 }
 
-.c33 .src-button-content > :not(:last-child) {
+.c33 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
@@ -50,7 +50,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   width: 275px;
 }
 
-.c0 > *:not(:first-child) {
+.c0 >*:not(:first-child) {
   margin-top: 10px;
 }
 
@@ -60,11 +60,11 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c5 {
-  background: linear-gradient(to right,rgba(255,255,255,1),rgba(255,255,255,0));
+  background: linear-gradient(to right, rgba(255,255,255,1), rgba(255,255,255,0));
 }
 
 .c6 {
-  background: linear-gradient(to top,rgba(0,0,0,1),rgba(0,0,0,0));
+  background: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0));
   box-shadow: 0 0 3px rgba(0,0,0,.3) inset;
 }
 
@@ -82,12 +82,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c19 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -118,22 +113,16 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   display: block;
 }
 
-.c17 > span {
+.c17 >span {
   margin-bottom: .5rem;
 }
 
-.c17 > span {
+.c17 >span {
   font-size: 1rem;
 }
 
 .c2 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
 }
 
@@ -156,9 +145,6 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c31 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -166,18 +152,9 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   width: 100%;
 }
@@ -187,9 +164,6 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c31 .src-button-content {
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
 }
 
@@ -210,7 +184,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c31:focus {
-  box-shadow: 0 0 0 .15rem rgba(6,101,208,0.5);
+  box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
 .c31 .src-button-content {
@@ -218,42 +192,24 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c32 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;
 }
 
 .c29 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
 }
 
-.c29 > * {
-  -webkit-flex: 1 1 50%;
-  -ms-flex: 1 1 50%;
+.c29 >* {
   flex: 1 1 50%;
   width: 50%;
 }
@@ -264,7 +220,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   background: #eee;
 }
 
-.c18 > span {
+.c18 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -276,14 +232,10 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 .c27 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -311,21 +263,6 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
   color: #dbdbdb;
 }
 
-.c27::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c27::-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c27:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
 .c27::placeholder {
   opacity: 1;
   color: #dbdbdb;
@@ -339,18 +276,11 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 .c24 {
   border: 0;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
   border-left: 0;
@@ -362,61 +292,33 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c22 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   border-bottom-left-radius: .2rem;
   border-top-left-radius: .2rem;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }
 
 .c28 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   border-bottom-right-radius: .2rem;
   border-top-right-radius: .2rem;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }
@@ -430,7 +332,6 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 .c16 .c25,
 .c16 .c20 {
   color: #fff;
-  -webkit-transition: none;
   transition: none;
 }
 
@@ -465,8 +366,6 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   overflow: hidden;
   position: relative;
@@ -488,7 +387,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
 }
 
 .c11 {
-  background: linear-gradient(to bottom,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00);
+  background: linear-gradient(to bottom, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
   box-shadow: 0 0 3px rgba(0,0,0,.3) inset;
 }
 
@@ -541,6 +440,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
         >
           <div
             class="c14"
+            style="background: linear-gradient(to top, rgba(255, 0, 0, 1), rgba(255, 0, 0, 0));"
           >
             <span
               class="c12 c8"
@@ -556,7 +456,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
       class="c15"
     />
     <section
-      class=" c16"
+      class="c16"
     >
       <label
         class="c17 c18"
@@ -584,7 +484,7 @@ exports[`<ColorPicker /> should match snapshot 1`] = `
             </svg>
           </label>
           <div
-            class=" c24"
+            class="c24"
             shape="rectangle"
           >
             <input
