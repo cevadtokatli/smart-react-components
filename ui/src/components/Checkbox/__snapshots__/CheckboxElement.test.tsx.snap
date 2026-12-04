@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<CheckboxElement /> should not be checked 1`] = `
 <DocumentFragment>
@@ -10,14 +10,8 @@ exports[`<CheckboxElement /> should not be checked 1`] = `
 .c2 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -27,25 +21,21 @@ exports[`<CheckboxElement /> should not be checked 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c4 > path {
+.c4 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -55,7 +45,6 @@ exports[`<CheckboxElement /> should not be checked 1`] = `
 
 .c1 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
   background: #dbdbdb;
 }
@@ -97,14 +86,8 @@ exports[`<CheckboxElement /> should render component 1`] = `
 .c2 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -114,25 +97,21 @@ exports[`<CheckboxElement /> should render component 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c4 > path {
+.c4 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -142,7 +121,6 @@ exports[`<CheckboxElement /> should render component 1`] = `
 
 .c1 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
   background: #dbdbdb;
 }
@@ -159,7 +137,7 @@ exports[`<CheckboxElement /> should render component 1`] = `
   background: #0665d0;
 }
 
-.c1 .src-checkbox-container .src-checkbox-svg > path {
+.c1 .src-checkbox-container .src-checkbox-svg>path {
   stroke-dashoffset: 0;
 }
 
@@ -196,14 +174,8 @@ exports[`<CheckboxElement /> should render component outline 1`] = `
 .c2 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -213,25 +185,21 @@ exports[`<CheckboxElement /> should render component outline 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c4 > path {
+.c4 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -241,7 +209,6 @@ exports[`<CheckboxElement /> should render component outline 1`] = `
 
 .c1 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
 }
 
@@ -257,7 +224,7 @@ exports[`<CheckboxElement /> should render component outline 1`] = `
   background: #0665d0;
 }
 
-.c1 .src-checkbox-container .src-checkbox-svg > path {
+.c1 .src-checkbox-container .src-checkbox-svg>path {
   stroke-dashoffset: 0;
 }
 
@@ -294,14 +261,8 @@ exports[`<CheckboxElement /> should render component with soft colors 1`] = `
 .c2 {
   border: solid 2px #dbdbdb;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   position: relative;
 }
@@ -311,25 +272,21 @@ exports[`<CheckboxElement /> should render component with soft colors 1`] = `
   left: -2px;
   height: calc(100% + 4px);
   top: -2px;
-  -webkit-transition: background 200ms 0s ease-in-out;
   transition: background 200ms 0s ease-in-out;
   width: calc(100% + 4px);
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   position: relative;
 }
 
-.c4 > path {
+.c4 >path {
   fill: transparent;
   stroke: #fff;
   stroke-width: 4px;
   stroke-dasharray: 36px;
   stroke-dashoffset: 36px;
-  -webkit-transition: stroke-dashoffset 200ms 0s ease-in-out;
   transition: stroke-dashoffset 200ms 0s ease-in-out;
 }
 
@@ -339,7 +296,6 @@ exports[`<CheckboxElement /> should render component with soft colors 1`] = `
 
 .c1 .src-checkbox-container {
   border-radius: .125rem;
-  -webkit-transition: border-color 200ms 0s ease-in-out;
   transition: border-color 200ms 0s ease-in-out;
   background: #dbdbdb;
 }
@@ -356,7 +312,7 @@ exports[`<CheckboxElement /> should render component with soft colors 1`] = `
   background: #cde0f5;
 }
 
-.c1 .src-checkbox-container .src-checkbox-svg > path {
+.c1 .src-checkbox-container .src-checkbox-svg>path {
   stroke-dashoffset: 0;
 }
 

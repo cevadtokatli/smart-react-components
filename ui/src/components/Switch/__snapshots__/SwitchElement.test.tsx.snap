@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<SwitchElement /> should not be checked 1`] = `
 <DocumentFragment>
@@ -19,9 +19,7 @@ exports[`<SwitchElement /> should not be checked 1`] = `
   left: 0;
   position: absolute;
   top: 0;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: left,right;
   transition-property: left,right;
 }
 
@@ -30,9 +28,7 @@ exports[`<SwitchElement /> should not be checked 1`] = `
   border-radius: 20px;
   box-sizing: border-box;
   position: relative;
-  -webkit-transition: 400ms 0s ease-in-out;
   transition: 400ms 0s ease-in-out;
-  -webkit-transition-property: border,box-shadow;
   transition-property: border,box-shadow;
   background: #dbdbdb;
   box-shadow: #dbdbdb 0 0 0 0 inset;
@@ -68,9 +64,7 @@ exports[`<SwitchElement /> should render component 1`] = `
   left: 0;
   position: absolute;
   top: 0;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: left,right;
   transition-property: left,right;
 }
 
@@ -79,13 +73,10 @@ exports[`<SwitchElement /> should render component 1`] = `
   border-radius: 20px;
   box-sizing: border-box;
   position: relative;
-  -webkit-transition: 400ms 0s ease-in-out;
   transition: 400ms 0s ease-in-out;
-  -webkit-transition-property: border,box-shadow;
   transition-property: border,box-shadow;
   background: #dbdbdb;
   box-shadow: #dbdbdb 0 0 0 0 inset;
-  -webkit-transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   background: #0665d0;
   border-color: #0665d0;
@@ -122,9 +113,7 @@ exports[`<SwitchElement /> should render component outline 1`] = `
   left: 0;
   position: absolute;
   top: 0;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: left,right;
   transition-property: left,right;
 }
 
@@ -133,11 +122,8 @@ exports[`<SwitchElement /> should render component outline 1`] = `
   border-radius: 20px;
   box-sizing: border-box;
   position: relative;
-  -webkit-transition: 400ms 0s ease-in-out;
   transition: 400ms 0s ease-in-out;
-  -webkit-transition-property: border,box-shadow;
   transition-property: border,box-shadow;
-  -webkit-transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   background: #0665d0;
   border-color: #0665d0;
@@ -174,9 +160,7 @@ exports[`<SwitchElement /> should render component with soft colors 1`] = `
   left: 0;
   position: absolute;
   top: 0;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: left,right;
   transition-property: left,right;
 }
 
@@ -185,13 +169,10 @@ exports[`<SwitchElement /> should render component with soft colors 1`] = `
   border-radius: 20px;
   box-sizing: border-box;
   position: relative;
-  -webkit-transition: 400ms 0s ease-in-out;
   transition: 400ms 0s ease-in-out;
-  -webkit-transition-property: border,box-shadow;
   transition-property: border,box-shadow;
   background: #dbdbdb;
   box-shadow: #dbdbdb 0 0 0 0 inset;
-  -webkit-transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   background: #cde0f5;
   border-color: #cde0f5;

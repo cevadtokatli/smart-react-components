@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Popover /> should not render component when status false 1`] = `
 <DocumentFragment>
@@ -42,17 +42,15 @@ exports[`<Popover /> should render component when status true 1`] = `
 
 .c7[data-src-position="1"],
 .c7[data-src-position="8"] {
-  -webkit-transform: rotate(180deg);
-  -ms-transform: rotate(180deg);
   transform: rotate(180deg);
 }
 
-.c0 > .c2 {
+.c0 >.c2 {
   font-size: 1rem;
   padding: .5rem .75rem;
 }
 
-.c0 > .c4 {
+.c0 >.c4 {
   font-size: .875rem;
   padding: .7rem .8rem;
 }
@@ -87,12 +85,12 @@ exports[`<Popover /> should render component when status true 1`] = `
   fill: #323a46;
 }
 
-.c1 .c2 ~ .c6[data-arrow-header="true"] {
+.c1 .c2 ~.c6[data-arrow-header="true"] {
   fill: #f9fbfc;
   stroke: #F2F4F7;
 }
 
-.c1 .c2 + .c4 {
+.c1 .c2 +.c4 {
   border-top: 0;
 }
 
@@ -103,10 +101,7 @@ exports[`<Popover /> should render component when status true 1`] = `
 
 .c1.src-popover-show-active,
 .c1.src-popover-hide-active {
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: -webkit-transform,opacity;
-  -webkit-transition-property: transform,opacity;
   transition-property: transform,opacity;
 }
 
@@ -115,26 +110,18 @@ exports[`<Popover /> should render component when status true 1`] = `
 }
 
 .c1.src-popover-show[data-src-position="1"] {
-  -webkit-transform: translateX(-30px);
-  -ms-transform: translateX(-30px);
   transform: translateX(-30px);
 }
 
 .c1.src-popover-show[data-src-position="2"] {
-  -webkit-transform: translateX(30px);
-  -ms-transform: translateX(30px);
   transform: translateX(30px);
 }
 
 .c1.src-popover-show[data-src-position="4"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
 .c1.src-popover-show[data-src-position="8"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
@@ -144,15 +131,11 @@ exports[`<Popover /> should render component when status true 1`] = `
 
 .c1.src-popover-show-active[data-src-position="1"],
 .c1.src-popover-show-active[data-src-position="2"] {
-  -webkit-transform: translateX(0);
-  -ms-transform: translateX(0);
   transform: translateX(0);
 }
 
 .c1.src-popover-show-active[data-src-position="4"],
 .c1.src-popover-show-active[data-src-position="8"] {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
   transform: translateY(0);
 }
 
@@ -162,15 +145,11 @@ exports[`<Popover /> should render component when status true 1`] = `
 
 .c1.src-popover-hide[data-src-position="1"],
 .c1.src-popover-hide[data-src-position="2"] {
-  -webkit-transform: translateX(0);
-  -ms-transform: translateX(0);
   transform: translateX(0);
 }
 
 .c1.src-popover-hide[data-src-position="4"],
 .c1.src-popover-hide[data-src-position="8"] {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
   transform: translateY(0);
 }
 
@@ -179,26 +158,18 @@ exports[`<Popover /> should render component when status true 1`] = `
 }
 
 .c1.src-popover-hide-active[data-src-position="1"] {
-  -webkit-transform: translateX(-30px);
-  -ms-transform: translateX(-30px);
   transform: translateX(-30px);
 }
 
 .c1.src-popover-hide-active[data-src-position="2"] {
-  -webkit-transform: translateX(30px);
-  -ms-transform: translateX(30px);
   transform: translateX(30px);
 }
 
 .c1.src-popover-hide-active[data-src-position="4"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
 .c1.src-popover-hide-active[data-src-position="8"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 

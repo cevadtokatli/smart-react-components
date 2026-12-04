@@ -16,17 +16,17 @@ export const requestAnimationFrame: ((callback:(() => void)) => void) = !isServe
 /**
  * Attaches events to the given element.
  */
-export const addEventListener = (el: EventElement, events: string[], callback: EventCallback, options: EventAddOptions = true) => {
+export const addEventListener = <E extends Event = Event>(el: EventElement, events: string[], callback: EventCallback<E>, options: EventAddOptions = true) => {
   for (const i in events) {
-    el.addEventListener(events[i], callback, options)
+    el.addEventListener(events[i], callback as EventListener, options)
   }
 }
 
 /**
  * Attaches events to the given element for once.
  */
-export const addEventListenerOnce = (el: EventElement, events: string[], callback: EventCallback, addOptions: EventAddOptions = true, removeOptions: EventRemoveOptions = true) => {
-  const cb: EventListener = (e: Event) => {
+export const addEventListenerOnce = <E extends Event = Event>(el: EventElement, events: string[], callback: EventCallback<E>, addOptions: EventAddOptions = true, removeOptions: EventRemoveOptions = true) => {
+  const cb: EventCallback<E> = (e: E) => {
     removeEventListener(el, events, cb, removeOptions)
     callback(e)
   }
@@ -63,8 +63,8 @@ export const displayWarning = (msg: string) => {
 /**
  * Removes events from the given element.
  */
-export const removeEventListener = (el: EventElement, events: string[], callback: EventCallback, options: EventRemoveOptions = true) => {
+export const removeEventListener = <E extends Event = Event>(el: EventElement, events: string[], callback: EventCallback<E>, options: EventRemoveOptions = true) => {
   for (const i in events) {
-    el.removeEventListener(events[i], callback, options)
+    el.removeEventListener(events[i], callback as EventListener, options)
   }
 }

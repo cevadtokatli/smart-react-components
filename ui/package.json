@@ -63,9 +63,11 @@
     "test": "jest"
   },
   "devDependencies": {
-    "@smart-react-components/core": "2.2.5",
-    "@smart-react-components/router": "2.2.2",
-    "@smart-react-components/transition": "2.2.2",
+    "@smart-react-components/core": "2.2.6",
+    "@smart-react-components/router": "2.2.3",
+    "@smart-react-components/transition": "2.2.3",
+    "@swc/core": "1.16.22",
+    "@swc/jest": "0.2.39",
     "@testing-library/react": "16.3.3",
     "@types/jest": "30.0.0",
     "@types/react": "19.3.3",
@@ -80,9 +82,9 @@
     "typescript": "7.0.2"
   },
   "peerDependencies": {
-    "@smart-react-components/core": "^2.2.5",
-    "@smart-react-components/router": "^2.2.2",
-    "@smart-react-components/transition": "^2.2.2",
+    "@smart-react-components/core": "^2.2.6",
+    "@smart-react-components/router": "^2.2.3",
+    "@smart-react-components/transition": "^2.2.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "styled-components": "^6.7.0"

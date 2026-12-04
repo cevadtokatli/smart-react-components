@@ -1,14 +1,9 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Select /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -28,15 +23,15 @@ exports[`<Select /> should render component 1`] = `
   display: block;
 }
 
-.c0 > span {
+.c0 >span {
   margin-bottom: .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -48,7 +43,7 @@ exports[`<Select /> should render component 1`] = `
   font-size: .875rem;
 }
 
-.c4 > div {
+.c4 >div {
   margin: 0.225rem 0.45rem;
   padding: 0.225rem 0.45rem;
 }
@@ -56,30 +51,17 @@ exports[`<Select /> should render component 1`] = `
 .c5 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
   background: #fff;
   color: #323a46;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
@@ -106,18 +88,11 @@ exports[`<Select /> should render component 1`] = `
 .c3 {
   border: solid 1px;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
 }
@@ -125,9 +100,7 @@ exports[`<Select /> should render component 1`] = `
 .c10 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   background: #0556B2;
   color: #fff;
@@ -136,9 +109,7 @@ exports[`<Select /> should render component 1`] = `
 .c10 .svg,
 .c10 .svg .fill,
 .c10 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -154,18 +125,14 @@ exports[`<Select /> should render component 1`] = `
 .c11 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c11 .svg,
 .c11 .svg .fill,
 .c11 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -190,7 +157,7 @@ exports[`<Select /> should render component 1`] = `
       class="c2"
     >
       <div
-        class=" c3"
+        class="c3"
         shape="rectangle"
       >
         <div

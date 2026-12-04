@@ -11,7 +11,7 @@ import OpacityPicker from './OpacityPicker'
 
 interface Props {
   hasOpacityPicker: boolean
-  onDrag: (value: Color) => void
+  onDrag: (e: Event, value: Nullable<Color>) => void
 }
 
 const PickerSection: React.FC<Props> = ({ hasOpacityPicker, onDrag }) => {
@@ -34,16 +34,16 @@ const PickerSection: React.FC<Props> = ({ hasOpacityPicker, onDrag }) => {
     updateValue(color.current)
   }
 
-  const handleMajorPickerDrag = () => {
+  const handleMajorPickerDrag = (e: Event) => {
     opacityPicker.current?.onExternalDrag()
-    handleDrag()
+    handleDrag(e)
   }
 
   const handleMinorPickerDrag = () => {
     majorPicker.current.onExternalDrag()
   }
 
-  const handleDrag = () => onDrag(color.current)
+  const handleDrag = (e: Event) => onDrag(e, color.current)
 
   const handleResize = () => {
     majorPicker.current.onChange()

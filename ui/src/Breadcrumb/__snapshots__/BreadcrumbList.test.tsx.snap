@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BreadcrumbList /> should render component 1`] = `
 <DocumentFragment>
@@ -10,32 +10,23 @@ exports[`<BreadcrumbList /> should render component 1`] = `
 }
 
 .c1 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   padding: 0;
 }
 
-.c1 > a {
+.c1 >a {
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   padding: .475rem .6rem;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   color: #fff;
   fill: #fff;
 }
 
-.c1 > a:hover {
-  -webkit-text-decoration: underline;
+.c1 >a:hover {
   text-decoration: underline;
 }
 
@@ -47,25 +38,17 @@ exports[`<BreadcrumbList /> should render component 1`] = `
 }
 
 .c3 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   padding: 0;
 }
 
-.c3 > a {
+.c3 >a {
   border-radius: .125rem;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   padding: .475rem .6rem;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   opacity: 0.7;
   pointer-events: none;
@@ -81,32 +64,23 @@ exports[`<BreadcrumbList /> should render component 1`] = `
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   padding: 0;
 }
 
-.c4 > a {
+.c4 >a {
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   padding: .475rem .6rem;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   color: #0552A9;
   fill: #0552A9;
 }
 
-.c4 > a:hover {
-  -webkit-text-decoration: underline;
+.c4 >a:hover {
   text-decoration: underline;
 }
 
@@ -118,14 +92,8 @@ exports[`<BreadcrumbList /> should render component 1`] = `
 }
 
 .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border-radius: .125rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   font-size: 1rem;
@@ -135,11 +103,11 @@ exports[`<BreadcrumbList /> should render component 1`] = `
 }
 
 <ul
-    class=" c0"
+    class="c0"
     shape="rectangle"
   >
     <li
-      class=" c1"
+      class="c1"
       shape="rectangle"
     >
       <a
@@ -149,7 +117,7 @@ exports[`<BreadcrumbList /> should render component 1`] = `
       </a>
     </li>
     <li
-      class=" c3"
+      class="c3"
       shape="rectangle"
     >
       <a
@@ -159,7 +127,7 @@ exports[`<BreadcrumbList /> should render component 1`] = `
       </a>
     </li>
     <li
-      class=" c4"
+      class="c4"
       shape="rectangle"
     >
       <a

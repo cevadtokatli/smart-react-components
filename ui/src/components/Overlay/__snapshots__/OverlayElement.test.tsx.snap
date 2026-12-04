@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<OverlayElement /> should not render component when isDisplayedWhenBreakpointNull false 1`] = `
 <DocumentFragment>
@@ -8,7 +8,7 @@ exports[`<OverlayElement /> should not render component when isDisplayedWhenBrea
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -19,13 +19,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   position: fixed;
   z-index: 2000;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   height: 100%;
   left: 0;
@@ -36,7 +30,7 @@ exports[`<OverlayElement /> should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -48,16 +42,10 @@ exports[`<OverlayElement /> should render component in media 1`] = `
   z-index: 2000;
 }
 
-@media (max-width:575px) {
+@media (max-width: 575px) {
   .c0 {
     box-sizing: border-box;
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-    -ms-flex-pack: center;
     justify-content: center;
     height: 100%;
     left: 0;
@@ -69,7 +57,7 @@ exports[`<OverlayElement /> should render component in media 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -80,13 +68,7 @@ exports[`<OverlayElement /> should render component with background 1`] = `
   position: fixed;
   z-index: 2000;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   height: 100%;
   left: 0;
@@ -98,7 +80,7 @@ exports[`<OverlayElement /> should render component with background 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;

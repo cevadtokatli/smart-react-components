@@ -44,7 +44,7 @@ describe('<Option />', () => {
     const node = container.querySelector('div')!
     fireEvent.click(node)
     expect(setActive).toHaveBeenCalled()
-    expect(setActive).lastCalledWith('value')
+    expect(setActive).toHaveBeenLastCalledWith('value')
   })
  
   it('should call setActive with added value', () => {
@@ -54,7 +54,7 @@ describe('<Option />', () => {
     const node = container.querySelector('div')!
     fireEvent.click(node)
     expect(setActive).toHaveBeenCalled()
-    expect(setActive).lastCalledWith(['value'])
+    expect(setActive).toHaveBeenLastCalledWith(['value'])
   })
 
   it('should call setActive with removed value', () => {
@@ -64,7 +64,7 @@ describe('<Option />', () => {
     const node = container.querySelector('div')!
     fireEvent.click(node)
     expect(setActive).toHaveBeenCalled()
-    expect(setActive).lastCalledWith([])
+    expect(setActive).toHaveBeenLastCalledWith([])
   })
 
   it('should not call setActive when disabled', () => {

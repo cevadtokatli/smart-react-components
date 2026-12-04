@@ -15,7 +15,7 @@ describe('<Prompt />', () => {
     const { container } = render(wrapTheme(<Prompt message="Message" action={action} setStatus={setStatus} />))
     fireEvent.change(container.querySelector('input')!, { target: { value: 'text' } })
     fireEvent.click(container.querySelectorAll('button')[1]!)
-    expect(action).toBeCalledWith('text', true)
+    expect(action).toHaveBeenCalledWith('text', true)
     expect(setStatus).toHaveBeenCalled()
   })
 
@@ -25,7 +25,7 @@ describe('<Prompt />', () => {
     const { container } = render(wrapTheme(<Prompt message="Message" action={action} setStatus={setStatus} />))
     fireEvent.change(container.querySelector('input')!, { target: { value: 'text' } })
     fireEvent.click(container.querySelectorAll('button')[0]!)
-    expect(action).toBeCalledWith('text', false)
+    expect(action).toHaveBeenCalledWith('text', false)
     expect(setStatus).toHaveBeenCalled()
   })
 })

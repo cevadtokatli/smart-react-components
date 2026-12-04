@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<DropdownList /> should render component 1`] = `
 <DocumentFragment>
@@ -6,8 +6,8 @@ exports[`<DropdownList /> should render component 1`] = `
   padding: .3125rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -27,13 +27,10 @@ exports[`<DropdownList /> should render component 1`] = `
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -42,34 +39,29 @@ exports[`<DropdownList /> should render component 1`] = `
   fill: #323a46;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
 .c4 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c4 .svg,
 .c4 .svg .fill,
 .c4 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Loading /> should render component 1`] = `
 <DocumentFragment>
@@ -13,12 +13,10 @@ exports[`<Loading /> should render component 1`] = `
 }
 
 .c1 {
-  -webkit-animation: src-loading-animation 2000ms linear infinite;
   animation: src-loading-animation 2000ms linear infinite;
 }
 
 .c1 circle {
-  -webkit-animation: src-loading-circle-animation 2000ms linear infinite;
   animation: src-loading-circle-animation 2000ms linear infinite;
   fill: none;
   stroke-dasharray: 1,150;

@@ -1,14 +1,9 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<PaginationListElement /> should render component 1`] = `
 <DocumentFragment>
   .c0 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-wrap: wrap;
-  -ms-flex-wrap: wrap;
   flex-wrap: wrap;
   font-family: inherit;
   font-size: 1rem;
@@ -17,7 +12,7 @@ exports[`<PaginationListElement /> should render component 1`] = `
 }
 
 <ul
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;

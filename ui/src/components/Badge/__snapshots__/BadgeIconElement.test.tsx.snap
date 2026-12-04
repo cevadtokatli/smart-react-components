@@ -1,14 +1,9 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BadgeIconElement /> should be clickable 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border: solid 1px;
   border-right: 0;
@@ -16,16 +11,8 @@ exports[`<BadgeIconElement /> should be clickable 1`] = `
   border-radius: .15rem;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   background: #0556B2;
   color: #fff;
@@ -39,7 +26,7 @@ exports[`<BadgeIconElement /> should be clickable 1`] = `
 }
 
 <div
-    class=" c0 src-badge-icon"
+    class="c0 src-badge-icon"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -48,12 +35,7 @@ exports[`<BadgeIconElement /> should be clickable 1`] = `
 exports[`<BadgeIconElement /> should render component 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border: solid 1px;
   border-right: 0;
@@ -61,16 +43,8 @@ exports[`<BadgeIconElement /> should render component 1`] = `
   border-radius: .15rem;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   background: #0556B2;
   color: #fff;
@@ -78,7 +52,7 @@ exports[`<BadgeIconElement /> should render component 1`] = `
 }
 
 <div
-    class=" c0 src-badge-icon"
+    class="c0 src-badge-icon"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -87,12 +61,7 @@ exports[`<BadgeIconElement /> should render component 1`] = `
 exports[`<BadgeIconElement /> should render component outline 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border: solid 1px;
   border-right: 0;
@@ -100,23 +69,15 @@ exports[`<BadgeIconElement /> should render component outline 1`] = `
   border-radius: .15rem;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #0665d0;
   fill: #0665d0;
 }
 
 <div
-    class=" c0 src-badge-icon"
+    class="c0 src-badge-icon"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -125,12 +86,7 @@ exports[`<BadgeIconElement /> should render component outline 1`] = `
 exports[`<BadgeIconElement /> should render component outline with soft colors 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border: solid 1px;
   border-right: 0;
@@ -138,23 +94,15 @@ exports[`<BadgeIconElement /> should render component outline with soft colors 1
   border-radius: .15rem;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #cde0f5;
   fill: #cde0f5;
 }
 
 <div
-    class=" c0 src-badge-icon"
+    class="c0 src-badge-icon"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -163,12 +111,7 @@ exports[`<BadgeIconElement /> should render component outline with soft colors 1
 exports[`<BadgeIconElement /> should render component with soft colors 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border: solid 1px;
   border-right: 0;
@@ -176,16 +119,8 @@ exports[`<BadgeIconElement /> should render component with soft colors 1`] = `
   border-radius: .15rem;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   background: #a7c9ee;
   color: #033c7c;
@@ -193,7 +128,7 @@ exports[`<BadgeIconElement /> should render component with soft colors 1`] = `
 }
 
 <div
-    class=" c0 src-badge-icon"
+    class="c0 src-badge-icon"
     shape="rectangle"
   />
 </DocumentFragment>

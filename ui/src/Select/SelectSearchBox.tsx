@@ -15,6 +15,7 @@ import DropdownItemElement from '../components/Dropdown/DropdownItemElement'
 import DropdownListElement from '../components/Dropdown/DropdownListElement'
 import useSelectBoxHover from '../hooks/useSelectBoxHover'
 import useSelectSearch from '../hooks/useSelectSearch'
+import { FormValue } from '../types'
 import { getWaveEffectPalette } from '../util/wave-effect'
 import Dropdown from '../Dropdown'
 import Input from '../Input'
@@ -78,7 +79,7 @@ const SelectSearchBox = React.forwardRef<HTMLInputElement, Props>((
     dropdownStatus,
     hasHover,
     isDisabled: props.isDisabled,
-    setActive: props.setValue,
+    setActive: (value: FormValue | FormValue[]) => props.setValue(value as string),
     setDropdownStatus,
   })
 

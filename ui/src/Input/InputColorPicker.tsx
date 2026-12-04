@@ -105,8 +105,8 @@ const InputColorPicker = React.forwardRef<HTMLInputElement, Props>((
     }
   }
 
-  const handleDrag = (value: Nullable<Color>) => {
-    props.onDrag?.(value)
+  const handleDrag = (e: Event, value: Nullable<Color>) => {
+    props.onDrag?.(e, value)
 
     updateInput(value)
   }
@@ -173,11 +173,11 @@ const InputColorPicker = React.forwardRef<HTMLInputElement, Props>((
                 onChange: handleChange,
                 onKeyDown: handleKeyDown,
               })}
-              {...(props.isDisabled && { disabled: true })}
-              {...(props.isReadOnly && { readOnly: true })}
-              {...(props.isRequired && { required: true })}
-              {...(typeof props.placeholder !== 'undefined' && { placeholder: props.placeholder })}
-              defaultValue={props.value ? convertColor(getColor(props.value), props.format) : ''}
+              {...(props.isDisabled && { disabled: true as any })}
+              {...(props.isReadOnly && { readOnly: true as any })}
+              {...(props.isRequired && { required: true as any })}
+              {...(typeof props.placeholder !== 'undefined' && { placeholder: props.placeholder as any })}
+              defaultValue={props.value ? convertColor(getColor(props.value), format) : ''}
               hasLeftAddon={!!leftAddon}
               hasRightAddon={!!rightAddon}
               inputSize={size}

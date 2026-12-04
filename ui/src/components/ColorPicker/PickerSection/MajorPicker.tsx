@@ -96,7 +96,7 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
 
     draggerEl.current.setAttribute('data-src-is-dark', String(isLight(color.current, false)))
 
-    onDrag()
+    onDrag(e, color.current)
   }
 
   const handleExternalDrag = () => {
