@@ -37,7 +37,7 @@
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "devDependencies": {
-    "@smart-react-components/core": "2.2.6",
+    "@smart-react-components/core": "2.2.7",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "@testing-library/react": "16.3.3",
@@ -56,7 +56,7 @@
     "react-router": "8.5.3"
   },
   "peerDependencies": {
-    "@smart-react-components/core": "^2.2.6",
+    "@smart-react-components/core": "^2.2.7",
     "react": "^19.3.1",
     "styled-components": "^6.7.0"
   }
