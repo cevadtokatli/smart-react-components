@@ -3,8 +3,6 @@
 exports[`<AlertElement /> should have icons 1`] = `
 <DocumentFragment>
   .c3 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -23,9 +21,6 @@ exports[`<AlertElement /> should have icons 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -35,28 +30,28 @@ exports[`<AlertElement /> should have icons 1`] = `
   color: #fff;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -66,7 +61,6 @@ exports[`<AlertElement /> should have icons 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 
@@ -78,24 +72,11 @@ exports[`<AlertElement /> should have icons 1`] = `
 }
 
 .c2 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #fff;
 }
@@ -105,7 +86,7 @@ exports[`<AlertElement /> should have icons 1`] = `
     shape="rectangle"
   >
     <div
-      class=" c2"
+      class="c2"
     >
       <svg />
     </div>
@@ -115,7 +96,7 @@ exports[`<AlertElement /> should have icons 1`] = `
       Content
     </div>
     <div
-      class=" c2"
+      class="c2"
     >
       <svg />
     </div>
@@ -126,8 +107,6 @@ exports[`<AlertElement /> should have icons 1`] = `
 exports[`<AlertElement /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -144,9 +123,6 @@ exports[`<AlertElement /> should render component 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -156,28 +132,28 @@ exports[`<AlertElement /> should render component 1`] = `
   color: #fff;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -187,7 +163,6 @@ exports[`<AlertElement /> should render component 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 
@@ -212,8 +187,6 @@ exports[`<AlertElement /> should render component 1`] = `
 exports[`<AlertElement /> should render component outline 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -230,9 +203,6 @@ exports[`<AlertElement /> should render component outline 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -241,28 +211,28 @@ exports[`<AlertElement /> should render component outline 1`] = `
   color: #0665d0;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -272,7 +242,6 @@ exports[`<AlertElement /> should render component outline 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 
@@ -297,8 +266,6 @@ exports[`<AlertElement /> should render component outline 1`] = `
 exports[`<AlertElement /> should render component outline with soft colors 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -315,9 +282,6 @@ exports[`<AlertElement /> should render component outline with soft colors 1`] =
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -327,28 +291,28 @@ exports[`<AlertElement /> should render component outline with soft colors 1`] =
   color: #cde0f5;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -358,7 +322,6 @@ exports[`<AlertElement /> should render component outline with soft colors 1`] =
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 
@@ -383,8 +346,6 @@ exports[`<AlertElement /> should render component outline with soft colors 1`] =
 exports[`<AlertElement /> should render component with soft colors 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -401,9 +362,6 @@ exports[`<AlertElement /> should render component with soft colors 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -414,28 +372,28 @@ exports[`<AlertElement /> should render component with soft colors 1`] = `
   color: #033c7c;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -445,7 +403,6 @@ exports[`<AlertElement /> should render component with soft colors 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 
@@ -470,8 +427,6 @@ exports[`<AlertElement /> should render component with soft colors 1`] = `
 exports[`<AlertElement /> should resize component responsively 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -488,9 +443,6 @@ exports[`<AlertElement /> should resize component responsively 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -500,28 +452,28 @@ exports[`<AlertElement /> should resize component responsively 1`] = `
   color: #fff;
 }
 
-.c1 undefined .src-alert-content > header,
-.c1 undefined .src-alert-content > h1,
-.c1 undefined .src-alert-content > h2,
-.c1 undefined .src-alert-content > h3,
-.c1 undefined .src-alert-content > h4,
-.c1 undefined .src-alert-content > h5,
-.c1 undefined .src-alert-content > h6,
-.c1 undefined .src-alert-content > p,
-.c1 undefined .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 undefined .src-alert-content > header:last-child,
-.c1 undefined .src-alert-content > h1:last-child,
-.c1 undefined .src-alert-content > h2:last-child,
-.c1 undefined .src-alert-content > h3:last-child,
-.c1 undefined .src-alert-content > h4:last-child,
-.c1 undefined .src-alert-content > h5:last-child,
-.c1 undefined .src-alert-content > h6:last-child,
-.c1 undefined .src-alert-content > p:last-child,
-.c1 undefined .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -531,7 +483,6 @@ exports[`<AlertElement /> should resize component responsively 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 

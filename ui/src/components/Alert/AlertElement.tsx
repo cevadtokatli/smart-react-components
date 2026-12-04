@@ -88,9 +88,12 @@ export default styled(Div).attrs<PrivateProps>(({ hasIconLeft, hasIconRight }) =
     `
   }
 
-  ${hasThickBorder && `
-    border-left-width: 10px;
-  `}
+  ${hasThickBorder
+    ? `
+      border-left-width: 10px;
+    `
+    : ''
+  }
 
   .src-alert-content > {
     header, h1, h2, h3, h4, h5, h6, p, hr {
