@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BreadcrumbLink /> should render component 1`] = `
 <DocumentFragment>
@@ -10,32 +10,23 @@ exports[`<BreadcrumbLink /> should render component 1`] = `
 }
 
 .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   padding: 0;
 }
 
-.c0 > a {
+.c0 >a {
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   padding: .475rem .6rem;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   color: #0552A9;
   fill: #0552A9;
 }
 
-.c0 > a:hover {
-  -webkit-text-decoration: underline;
+.c0 >a:hover {
   text-decoration: underline;
 }
 
@@ -47,7 +38,7 @@ exports[`<BreadcrumbLink /> should render component 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   >
     <a

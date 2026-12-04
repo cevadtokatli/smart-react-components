@@ -1,6 +1,6 @@
 {
   "name": "@smart-react-components/transition",
-  "version": "2.2.3",
+  "version": "2.2.4",
   "license": "MIT",
   "main": "index.js",
   "description": "SRC transition includes transition components.",
@@ -36,7 +36,7 @@
     "test": "jest"
   },
   "devDependencies": {
-    "@smart-react-components/core": "2.2.6",
+    "@smart-react-components/core": "2.2.7",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "@testing-library/react": "16.3.3",
@@ -52,7 +52,7 @@
     "typescript": "7.0.2"
   },
   "peerDependencies": {
-    "@smart-react-components/core": "^2.2.6",
+    "@smart-react-components/core": "^2.2.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }
