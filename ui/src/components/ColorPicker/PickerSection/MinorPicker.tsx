@@ -44,7 +44,7 @@ const MinorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
 
     color.current = getColor(`hsl(${h}, 100%, 50%)`)
 
-    onDrag()
+    onDrag(e, color.current)
   }
 
   const handleEnd = () => {

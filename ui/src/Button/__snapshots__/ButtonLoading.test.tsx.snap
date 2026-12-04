@@ -1,20 +1,11 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ButtonLoading /> should render component 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   left: 0;
   position: absolute;
@@ -33,12 +24,10 @@ exports[`<ButtonLoading /> should render component 1`] = `
 }
 
 .c2 {
-  -webkit-animation: src-loading-animation 2000ms linear infinite;
   animation: src-loading-animation 2000ms linear infinite;
 }
 
 .c2 circle {
-  -webkit-animation: src-loading-circle-animation 2000ms linear infinite;
   animation: src-loading-circle-animation 2000ms linear infinite;
   fill: none;
   stroke-dasharray: 1,150;
@@ -47,7 +36,7 @@ exports[`<ButtonLoading /> should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   >
     <svg
       class="c1 c2"
@@ -67,18 +56,9 @@ exports[`<ButtonLoading /> should render component 1`] = `
 exports[`<ButtonLoading /> should render component with custom content 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   height: 100%;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   left: 0;
   position: absolute;
@@ -87,7 +67,7 @@ exports[`<ButtonLoading /> should render component with custom content 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   >
     <div />
   </div>

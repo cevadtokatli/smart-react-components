@@ -1,33 +1,20 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<AlertIconElement /> should have background 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #fff;
   background: #0552A9;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -35,38 +22,25 @@ exports[`<AlertIconElement /> should have background 1`] = `
 exports[`<AlertIconElement /> should have hover effect 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #fff;
 }
 
-.c0 > * {
+.c0 >* {
   opacity: .5;
 }
 
-.c0:hover > * {
+.c0:hover>* {
   opacity: 1;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -74,30 +48,17 @@ exports[`<AlertIconElement /> should have hover effect 1`] = `
 exports[`<AlertIconElement /> should render component 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #fff;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -105,30 +66,17 @@ exports[`<AlertIconElement /> should render component 1`] = `
 exports[`<AlertIconElement /> should render component with soft colors 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #033c7c;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -136,30 +84,17 @@ exports[`<AlertIconElement /> should render component with soft colors 1`] = `
 exports[`<AlertIconElement /> should render different palette from alert 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #f9fbfc;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -167,30 +102,17 @@ exports[`<AlertIconElement /> should render different palette from alert 1`] = `
 exports[`<AlertIconElement /> should resize component responsively 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   color: #fff;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;

@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<SwitchGroup /> should render component 1`] = `
 <DocumentFragment>
@@ -14,20 +14,9 @@ exports[`<SwitchGroup /> should render component 1`] = `
 }
 
 .c0 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-wrap: wrap;
-  -ms-flex-wrap: wrap;
   flex-wrap: wrap;
-  -webkit-box-pack: start;
-  -webkit-justify-content: flex-start;
-  -ms-flex-pack: start;
   justify-content: flex-start;
 }
 
@@ -35,42 +24,26 @@ exports[`<SwitchGroup /> should render component 1`] = `
   margin: 1rem .5rem;
 }
 
-.c1 > span {
+.c1 >span {
   font-size: 1rem;
   margin-left: 0.46874rem;
 }
 
 .c2 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
 
-.c2 > div {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
+.c2 >div {
   flex: 0 0 auto;
 }
 
-.c2 > span {
+.c2 >span {
   color: #323a46;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   word-break: break-word;
@@ -95,9 +68,7 @@ exports[`<SwitchGroup /> should render component 1`] = `
   left: 0;
   position: absolute;
   top: 0;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: left,right;
   transition-property: left,right;
 }
 
@@ -106,13 +77,10 @@ exports[`<SwitchGroup /> should render component 1`] = `
   border-radius: 20px;
   box-sizing: border-box;
   position: relative;
-  -webkit-transition: 400ms 0s ease-in-out;
   transition: 400ms 0s ease-in-out;
-  -webkit-transition-property: border,box-shadow;
   transition-property: border,box-shadow;
   background: #dbdbdb;
   box-shadow: #dbdbdb 0 0 0 0 inset;
-  -webkit-transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   transition: border 400ms 0s ease-in-out,box-shadow 400ms 0s ease-in-out,background 0s 400ms ease-in-out;
   background: #0665d0;
   border-color: #0665d0;
@@ -120,7 +88,7 @@ exports[`<SwitchGroup /> should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   >
     <label
       class="c1 c2"

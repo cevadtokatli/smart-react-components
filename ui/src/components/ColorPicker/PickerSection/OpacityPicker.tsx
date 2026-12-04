@@ -57,7 +57,7 @@ const OpacityPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onS
 
     draggerEl.current.setAttribute('data-src-is-dark', String(isLight(color.current, true)))
 
-    onDrag()
+    onDrag(e, color.current)
   }
 
   const handleExternalDrag = () => {

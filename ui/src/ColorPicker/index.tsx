@@ -32,7 +32,7 @@ export interface Props extends
   palette?: PaletteProp
   paletteColors?: string[]
   onCancel?: (e: Event) => void
-  onDrag?: (e: Event) => void
+  onDrag?: (e: Event, value: Nullable<Color>) => void
   onSave?: (e: Event) => void
   saveLabel?: string
   setPaletteColors?: SetState<string[]>
@@ -52,7 +52,7 @@ const ColorPicker: React.FC<Props> = ({
   ...props
 }) => {
   const consoleSection = React.useRef<{
-    onDrag: (e: Event) => void
+    onDrag: (e: Event, value: Nullable<Color>) => void
   }>(null)
 
   const [value, setValue] = React.useState<Nullable<Color>>(() => props.value ? getColor(props.value) : null)
@@ -63,10 +63,10 @@ const ColorPicker: React.FC<Props> = ({
     : null,
   )
 
-  const handleDrag = (e: Event) => {
-    props.onDrag?.(e)
+  const handleDrag = (e: Event, value: Nullable<Color>) => {
+    props.onDrag?.(e, value)
 
-    consoleSection.current?.onDrag(e)
+    consoleSection.current?.onDrag(e, value)
   }
 
   const handleCancel = (e: Event) => {

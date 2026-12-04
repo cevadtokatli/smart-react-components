@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<InputElement /> should be rendered as div 1`] = `
 <DocumentFragment>
@@ -8,39 +8,23 @@ exports[`<InputElement /> should be rendered as div 1`] = `
 }
 
 .c2 {
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
   background: #fff;
   color: #323a46;
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
-  -ms-flex-pack: justify;
   justify-content: space-between;
   position: relative;
 }
@@ -74,14 +58,10 @@ exports[`<InputElement /> should have left addon 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -100,21 +80,6 @@ exports[`<InputElement /> should have left addon 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -152,14 +117,10 @@ exports[`<InputElement /> should have right addon 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -178,21 +139,6 @@ exports[`<InputElement /> should have right addon 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -230,14 +176,10 @@ exports[`<InputElement /> should have separated left addon 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -256,21 +198,6 @@ exports[`<InputElement /> should have separated left addon 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -308,14 +235,10 @@ exports[`<InputElement /> should have separated right addon 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -334,21 +257,6 @@ exports[`<InputElement /> should have separated right addon 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -385,14 +293,10 @@ exports[`<InputElement /> should render component 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -411,21 +315,6 @@ exports[`<InputElement /> should render component 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -462,14 +351,10 @@ exports[`<InputElement /> should render component disabled 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -488,18 +373,6 @@ exports[`<InputElement /> should render component disabled 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
 }
 
@@ -533,14 +406,10 @@ exports[`<InputElement /> should render component focused 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -559,21 +428,6 @@ exports[`<InputElement /> should render component focused 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }
@@ -610,14 +464,10 @@ exports[`<InputElement /> should render not outline 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -626,42 +476,27 @@ exports[`<InputElement /> should render not outline 1`] = `
 }
 
 .c1::-webkit-input-placeholder {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255, 255, 255, 0.3);
   opacity: 1;
 }
 
 .c1::-moz-placeholder {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255, 255, 255, 0.3);
   opacity: 1;
 }
 
 .c1:-moz-placeholder {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255, 255, 255, 0.3);
   opacity: 1;
 }
 
 .c1:-ms-input-placeholder {
-  color: rgba(255,255,255,0.3);
-  opacity: 1;
-}
-
-.c1::-webkit-input-placeholder {
-  color: rgba(255,255,255,0.3);
-  opacity: 1;
-}
-
-.c1::-moz-placeholder {
-  color: rgba(255,255,255,0.3);
-  opacity: 1;
-}
-
-.c1:-ms-input-placeholder {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255, 255, 255, 0.3);
   opacity: 1;
 }
 
 .c1::placeholder {
-  color: rgba(255,255,255,0.3);
+  color: rgba(255, 255, 255, 0.3);
   opacity: 1;
 }
 
@@ -687,14 +522,10 @@ exports[`<InputElement /> should render with soft colors 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -704,42 +535,27 @@ exports[`<InputElement /> should render with soft colors 1`] = `
 }
 
 .c1::-webkit-input-placeholder {
-  color: rgba(3,60,124,0.3);
+  color: rgba(3, 60, 124, 0.3);
   opacity: 1;
 }
 
 .c1::-moz-placeholder {
-  color: rgba(3,60,124,0.3);
+  color: rgba(3, 60, 124, 0.3);
   opacity: 1;
 }
 
 .c1:-moz-placeholder {
-  color: rgba(3,60,124,0.3);
+  color: rgba(3, 60, 124, 0.3);
   opacity: 1;
 }
 
 .c1:-ms-input-placeholder {
-  color: rgba(3,60,124,0.3);
-  opacity: 1;
-}
-
-.c1::-webkit-input-placeholder {
-  color: rgba(3,60,124,0.3);
-  opacity: 1;
-}
-
-.c1::-moz-placeholder {
-  color: rgba(3,60,124,0.3);
-  opacity: 1;
-}
-
-.c1:-ms-input-placeholder {
-  color: rgba(3,60,124,0.3);
+  color: rgba(3, 60, 124, 0.3);
   opacity: 1;
 }
 
 .c1::placeholder {
-  color: rgba(3,60,124,0.3);
+  color: rgba(3, 60, 124, 0.3);
   opacity: 1;
 }
 
@@ -765,14 +581,10 @@ exports[`<InputElement /> should resize component responsively 1`] = `
 .c1 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -791,21 +603,6 @@ exports[`<InputElement /> should resize component responsively 1`] = `
 }
 
 .c1:-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c1::-moz-placeholder {
   opacity: 1;
   color: #dbdbdb;
 }

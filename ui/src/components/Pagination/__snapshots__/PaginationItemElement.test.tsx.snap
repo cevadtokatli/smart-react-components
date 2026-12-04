@@ -1,35 +1,21 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<PaginationItemElement /> should be active 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   background: #0556B2;
@@ -39,7 +25,7 @@ exports[`<PaginationItemElement /> should be active 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -48,33 +34,19 @@ exports[`<PaginationItemElement /> should be active 1`] = `
 exports[`<PaginationItemElement /> should be circle 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: 100%;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   height: 32px;
   min-width: 32px;
@@ -85,7 +57,7 @@ exports[`<PaginationItemElement /> should be circle 1`] = `
   fill: #fff;
 }
 
-.c0 > a:hover {
+.c0 >a:hover {
   background: #0556B2;
   border-color: #0552A9;
   color: #fff;
@@ -93,7 +65,7 @@ exports[`<PaginationItemElement /> should be circle 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rounded"
   />
 </DocumentFragment>
@@ -102,33 +74,19 @@ exports[`<PaginationItemElement /> should be circle 1`] = `
 exports[`<PaginationItemElement /> should be disabled 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   opacity: 0.7;
@@ -140,7 +98,7 @@ exports[`<PaginationItemElement /> should be disabled 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -149,33 +107,19 @@ exports[`<PaginationItemElement /> should be disabled 1`] = `
 exports[`<PaginationItemElement /> should render component 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   background: #0665d0;
@@ -184,7 +128,7 @@ exports[`<PaginationItemElement /> should render component 1`] = `
   fill: #fff;
 }
 
-.c0 > a:hover {
+.c0 >a:hover {
   background: #0556B2;
   border-color: #0552A9;
   color: #fff;
@@ -192,7 +136,7 @@ exports[`<PaginationItemElement /> should render component 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -201,33 +145,19 @@ exports[`<PaginationItemElement /> should render component 1`] = `
 exports[`<PaginationItemElement /> should render component outline 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   border-color: #dbdbdb;
@@ -235,7 +165,7 @@ exports[`<PaginationItemElement /> should render component outline 1`] = `
   fill: #323a46;
 }
 
-.c0 > a:hover {
+.c0 >a:hover {
   background: #0665d0;
   border-color: #0665d0;
   color: #fff;
@@ -243,7 +173,7 @@ exports[`<PaginationItemElement /> should render component outline 1`] = `
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -252,33 +182,19 @@ exports[`<PaginationItemElement /> should render component outline 1`] = `
 exports[`<PaginationItemElement /> should render component outline with soft colors 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   font-weight: 600;
   padding: .4rem .65rem;
@@ -287,7 +203,7 @@ exports[`<PaginationItemElement /> should render component outline with soft col
   fill: #323a46;
 }
 
-.c0 > a:hover {
+.c0 >a:hover {
   background: #cde0f5;
   border-color: #cde0f5;
   color: #033c7c;
@@ -295,7 +211,7 @@ exports[`<PaginationItemElement /> should render component outline with soft col
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>
@@ -304,33 +220,19 @@ exports[`<PaginationItemElement /> should render component outline with soft col
 exports[`<PaginationItemElement /> should render component with soft colors 1`] = `
 <DocumentFragment>
   .c0 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c0 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c0 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   font-weight: 600;
   padding: .4rem .65rem;
@@ -340,7 +242,7 @@ exports[`<PaginationItemElement /> should render component with soft colors 1`] 
   fill: #033c7c;
 }
 
-.c0 > a:hover {
+.c0 >a:hover {
   background: #a7c9ee;
   border-color: #8eb9e9;
   color: #033c7c;
@@ -348,7 +250,7 @@ exports[`<PaginationItemElement /> should render component with soft colors 1`] 
 }
 
 <li
-    class=" c0"
+    class="c0"
     shape="rectangle"
   />
 </DocumentFragment>

@@ -1,13 +1,11 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<DropdownItemElement /> isActive should render component 1`] = `
 <DocumentFragment>
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   background: #0556B2;
   color: #fff;
@@ -16,9 +14,7 @@ exports[`<DropdownItemElement /> isActive should render component 1`] = `
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -32,7 +28,7 @@ exports[`<DropdownItemElement /> isActive should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -42,9 +38,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline 1`
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   background: #0552A9;
   color: #fff;
@@ -53,9 +47,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline 1`
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -69,7 +61,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline 1`
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -79,9 +71,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline wi
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   font-weight: 600;
   background: #8eb9e9;
@@ -91,9 +81,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline wi
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -107,7 +95,7 @@ exports[`<DropdownItemElement /> isActive should render component not outline wi
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -117,9 +105,7 @@ exports[`<DropdownItemElement /> isActive should render component with soft colo
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   font-weight: 600;
   background: #a7c9ee;
@@ -129,9 +115,7 @@ exports[`<DropdownItemElement /> isActive should render component with soft colo
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -145,7 +129,7 @@ exports[`<DropdownItemElement /> isActive should render component with soft colo
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -155,9 +139,7 @@ exports[`<DropdownItemElement /> should be disabled 1`] = `
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   opacity: 0.7;
   pointer-events: none;
@@ -166,9 +148,7 @@ exports[`<DropdownItemElement /> should be disabled 1`] = `
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -187,7 +167,7 @@ exports[`<DropdownItemElement /> should be disabled 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -197,23 +177,19 @@ exports[`<DropdownItemElement /> should not have hover 1`] = `
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -223,18 +199,14 @@ exports[`<DropdownItemElement /> should render component 1`] = `
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -253,7 +225,7 @@ exports[`<DropdownItemElement /> should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -263,18 +235,14 @@ exports[`<DropdownItemElement /> should render component not outline 1`] = `
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -293,7 +261,7 @@ exports[`<DropdownItemElement /> should render component not outline 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -303,9 +271,7 @@ exports[`<DropdownItemElement /> should render component not outline with soft c
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   font-weight: 600;
 }
@@ -313,9 +279,7 @@ exports[`<DropdownItemElement /> should render component not outline with soft c
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -334,7 +298,7 @@ exports[`<DropdownItemElement /> should render component not outline with soft c
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -344,9 +308,7 @@ exports[`<DropdownItemElement /> should render component with soft colors 1`] = 
   .c0 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   font-weight: 600;
 }
@@ -354,9 +316,7 @@ exports[`<DropdownItemElement /> should render component with soft colors 1`] = 
 .c0 .svg,
 .c0 .svg .fill,
 .c0 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -375,7 +335,7 @@ exports[`<DropdownItemElement /> should render component with soft colors 1`] = 
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;

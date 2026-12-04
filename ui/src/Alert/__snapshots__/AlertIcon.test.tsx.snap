@@ -1,10 +1,8 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<AlertIcon /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
 }
@@ -21,9 +19,6 @@ exports[`<AlertIcon /> should render component 1`] = `
   border: solid 1px;
   border-radius: .25rem;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   font-family: inherit;
   word-break: break-word;
@@ -34,28 +29,28 @@ exports[`<AlertIcon /> should render component 1`] = `
   border-left-width: 10px;
 }
 
-.c1 .src-alert-content > header,
-.c1 .src-alert-content > h1,
-.c1 .src-alert-content > h2,
-.c1 .src-alert-content > h3,
-.c1 .src-alert-content > h4,
-.c1 .src-alert-content > h5,
-.c1 .src-alert-content > h6,
-.c1 .src-alert-content > p,
-.c1 .src-alert-content > hr {
+.c1 .src-alert-content> header,
+.c1 .src-alert-content> h1,
+.c1 .src-alert-content> h2,
+.c1 .src-alert-content> h3,
+.c1 .src-alert-content> h4,
+.c1 .src-alert-content> h5,
+.c1 .src-alert-content> h6,
+.c1 .src-alert-content> p,
+.c1 .src-alert-content> hr {
   margin-bottom: 1rem;
   margin-top: 0;
 }
 
-.c1 .src-alert-content > header:last-child,
-.c1 .src-alert-content > h1:last-child,
-.c1 .src-alert-content > h2:last-child,
-.c1 .src-alert-content > h3:last-child,
-.c1 .src-alert-content > h4:last-child,
-.c1 .src-alert-content > h5:last-child,
-.c1 .src-alert-content > h6:last-child,
-.c1 .src-alert-content > p:last-child,
-.c1 .src-alert-content > hr:last-child {
+.c1 .src-alert-content> header:last-child,
+.c1 .src-alert-content> h1:last-child,
+.c1 .src-alert-content> h2:last-child,
+.c1 .src-alert-content> h3:last-child,
+.c1 .src-alert-content> h4:last-child,
+.c1 .src-alert-content> h5:last-child,
+.c1 .src-alert-content> h6:last-child,
+.c1 .src-alert-content> p:last-child,
+.c1 .src-alert-content> hr:last-child {
   margin-bottom: 0;
 }
 
@@ -65,7 +60,6 @@ exports[`<AlertIcon /> should render component 1`] = `
 }
 
 .c1 a:hover {
-  -webkit-text-decoration: underline;
   text-decoration: underline;
 }
 

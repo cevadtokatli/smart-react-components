@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<FixedBoxElement /> should add breakpoint 1`] = `
 <DocumentFragment>
@@ -12,10 +12,10 @@ exports[`<FixedBoxElement /> should add breakpoint 1`] = `
   z-index: 1000;
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c1 {
-    height: auto !important;
-    max-height: 100% !important;
+    height: auto!important;
+    max-height: 100%!important;
     position: static;
   }
 }
@@ -35,7 +35,7 @@ exports[`<FixedBoxElement /> should render component 1`] = `
 }
 
 <div
-    class=" c0"
+    class="c0"
   />
 </DocumentFragment>
 `;
@@ -52,10 +52,10 @@ exports[`<FixedBoxElement /> should replace width 1`] = `
   z-index: 1000;
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c1 {
-    height: auto !important;
-    max-height: 100% !important;
+    height: auto!important;
+    max-height: 100%!important;
     position: static;
   }
 }

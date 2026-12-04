@@ -8,12 +8,12 @@ export enum ColorPickerFormat {
 }
 
 export interface ConsoleRef {
-  onDrag: (value: Nullable<Color>) => void
+  onDrag: (e: Event, value: Nullable<Color>) => void
 }
 
 export interface PickerProps {
   color: MutableRefObject<Color>
-  onDrag: () => void
+  onDrag: (e: Event, value: Nullable<Color>) => void
   onEnd: (onMove: (e: MouseEvent) => void, onEnd: () => void) => void
   onRef?: (v: PickerRef) => void
   onStart: (onMove: (e: MouseEvent) => void, onEnd: () => void) => void

@@ -1,11 +1,9 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<BadgeElement /> should be absolute 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -28,18 +26,12 @@ exports[`<BadgeElement /> should be absolute 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -79,8 +71,6 @@ exports[`<BadgeElement /> should be fixed size 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -104,18 +94,12 @@ exports[`<BadgeElement /> should be fixed size 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -141,17 +125,8 @@ exports[`<BadgeElement /> should be fixed size 1`] = `
 }
 
 .c1 .src-badge-content {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
 }
 
@@ -170,8 +145,6 @@ exports[`<BadgeElement /> should have space 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -198,18 +171,12 @@ exports[`<BadgeElement /> should have space 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -249,8 +216,6 @@ exports[`<BadgeElement /> should not be clickable 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -273,9 +238,6 @@ exports[`<BadgeElement /> should not be clickable 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
@@ -308,8 +270,6 @@ exports[`<BadgeElement /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -332,18 +292,12 @@ exports[`<BadgeElement /> should render component 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -383,8 +337,6 @@ exports[`<BadgeElement /> should render component outline 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -407,17 +359,11 @@ exports[`<BadgeElement /> should render component outline 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -458,8 +404,6 @@ exports[`<BadgeElement /> should render component outline with soft colors 1`] =
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -482,18 +426,12 @@ exports[`<BadgeElement /> should render component outline with soft colors 1`] =
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   font-weight: 600;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -534,8 +472,6 @@ exports[`<BadgeElement /> should render component with soft colors 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -558,9 +494,6 @@ exports[`<BadgeElement /> should render component with soft colors 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
@@ -568,9 +501,6 @@ exports[`<BadgeElement /> should render component with soft colors 1`] = `
   font-weight: 600;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
@@ -610,8 +540,6 @@ exports[`<BadgeElement /> should resize component responsively 1`] = `
 <DocumentFragment>
   .c2 {
   border: solid 1px;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -634,18 +562,12 @@ exports[`<BadgeElement /> should resize component responsively 1`] = `
 }
 
 .c1 {
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   font-family: inherit;
   word-break: break-word;
   word-wrap: break-word;
   cursor: pointer;
   cursor: default;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 

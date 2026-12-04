@@ -146,10 +146,10 @@ const InputDatePicker = React.forwardRef<HTMLInputElement, Props>((
               {...(!props.isDisabled && {
                 onBlur: handleBlur,
               })}
-              {...(props.isDisabled && { disabled: true })}
-              {...(props.isReadOnly && { readOnly: true })}
-              {...(props.isRequired && { required: true })}
-              {...(typeof props.placeholder !== 'undefined' && { placeholder: props.placeholder })}
+              {...(props.isDisabled && { disabled: true as any })}
+              {...(props.isReadOnly && { readOnly: true as any })}
+              {...(props.isRequired && { required: true as any })}
+              {...(typeof props.placeholder !== 'undefined' && { placeholder: props.placeholder as any })}
               defaultValue={props.value?.toDateString() ?? ''}
               hasLeftAddon={!!leftAddon}
               hasRightAddon={!!rightAddon}

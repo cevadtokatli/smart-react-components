@@ -30,7 +30,7 @@ describe('<InputNumberTemplate />', () => {
     const node = container.querySelector('input + * > :first-child')!
     fireEvent.click(node)
     expect(props.onChange).toHaveBeenCalled()
-    expect(props.onChange).lastCalledWith({ target: { value: '2' } })
+    expect(props.onChange).toHaveBeenLastCalledWith({ target: { value: '2' } })
   })
 
   it('should decrease value by one', () => {
@@ -38,6 +38,6 @@ describe('<InputNumberTemplate />', () => {
     const node = container.querySelector('input + * > :last-child')!
     fireEvent.click(node)
     expect(props.onChange).toHaveBeenCalled()
-    expect(props.onChange).lastCalledWith({ target: { value: '0' } })
+    expect(props.onChange).toHaveBeenLastCalledWith({ target: { value: '0' } })
   })
 })

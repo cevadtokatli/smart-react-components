@@ -1,14 +1,14 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<Tr /> should render component 1`] = `
 <DocumentFragment>
-  .c0 > *:nth-child(n+0) {
+  .c0 >*:nth-child(n+0) {
   background: #fff;
   border-color: #E9ECEF;
   color: #323a46;
 }
 
-.c0:hover > *:nth-child(n+0) {
+.c0:hover>*:nth-child(n+0) {
   background: #F2F4F7;
   border: #E9ECEF;
   color: #323a46;
@@ -17,7 +17,7 @@ exports[`<Tr /> should render component 1`] = `
 <table>
     <tbody>
       <tr
-        class=" c0"
+        class="c0"
       />
     </tbody>
   </table>
@@ -26,13 +26,13 @@ exports[`<Tr /> should render component 1`] = `
 
 exports[`<Tr /> should render component with soft colors 1`] = `
 <DocumentFragment>
-  .c0 > *:nth-child(n+0) {
+  .c0 >*:nth-child(n+0) {
   background: undefined;
   border-color: #fcfdfd;
   color: #959697;
 }
 
-.c0:hover > *:nth-child(n+0) {
+.c0:hover>*:nth-child(n+0) {
   background: #fcfdfd;
   border: #fcfdfd;
   color: #959697;
@@ -41,7 +41,7 @@ exports[`<Tr /> should render component with soft colors 1`] = `
 <table>
     <tbody>
       <tr
-        class=" c0"
+        class="c0"
       />
     </tbody>
   </table>

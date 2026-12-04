@@ -1,5 +1,4 @@
 import Div from '@smart-react-components/core/Element/Div'
-import Svg from '@smart-react-components/core/Element/Svg'
 import { StyledProps } from '@smart-react-components/core/styled-props'
 import { Theme } from '@smart-react-components/core/theme'
 import { PaletteProp, ResponsiveProp, ShapeProp, SizeProp } from '@smart-react-components/core/types'
@@ -36,7 +35,7 @@ export default styled(Div).attrs<PrivateProps>(({ className = '', isSeparated })
     font-size: ${t.$.size.form.blockLabel[v].fontSize};
     padding: ${toCSSValue(t.$.size.input[v].padding.x)(v => v / 2)};
 
-    ${Svg} {
+    svg {
       height: ${t.$.size.icon[v]};
       width: ${t.$.size.icon[v]};
     }

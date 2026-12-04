@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<TooltipElement /> should render component 1`] = `
 <DocumentFragment>
@@ -31,8 +31,6 @@ exports[`<TooltipElement /> should render component 1`] = `
 
 .c3[data-src-position="1"],
 .c3[data-src-position="8"] {
-  -webkit-transform: rotate(180deg);
-  -ms-transform: rotate(180deg);
   transform: rotate(180deg);
 }
 
@@ -43,7 +41,7 @@ exports[`<TooltipElement /> should render component 1`] = `
 
 .c1 {
   border-radius: .25rem;
-  box-shadow: 0 0 10px 1px rgba(6,101,208,0.5);
+  box-shadow: 0 0 10px 1px rgba(6, 101, 208, 0.5);
   box-sizing: border-box;
   font-family: inherit;
   position: fixed;
@@ -109,8 +107,6 @@ exports[`<TooltipElement /> should render component with responsive size props 1
 
 .c3[data-src-position="1"],
 .c3[data-src-position="8"] {
-  -webkit-transform: rotate(180deg);
-  -ms-transform: rotate(180deg);
   transform: rotate(180deg);
 }
 
@@ -121,7 +117,7 @@ exports[`<TooltipElement /> should render component with responsive size props 1
 
 .c1 {
   border-radius: .25rem;
-  box-shadow: 0 0 10px 1px rgba(6,101,208,0.5);
+  box-shadow: 0 0 10px 1px rgba(6, 101, 208, 0.5);
   box-sizing: border-box;
   font-family: inherit;
   position: fixed;
@@ -201,8 +197,6 @@ exports[`<TooltipElement /> should render component with soft colors 1`] = `
 
 .c3[data-src-position="1"],
 .c3[data-src-position="8"] {
-  -webkit-transform: rotate(180deg);
-  -ms-transform: rotate(180deg);
   transform: rotate(180deg);
 }
 
@@ -213,7 +207,7 @@ exports[`<TooltipElement /> should render component with soft colors 1`] = `
 
 .c1 {
   border-radius: .25rem;
-  box-shadow: 0 0 10px 1px rgba(6,101,208,0.5);
+  box-shadow: 0 0 10px 1px rgba(6, 101, 208, 0.5);
   box-sizing: border-box;
   font-family: inherit;
   position: fixed;
@@ -280,8 +274,6 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 
 .c3[data-src-position="1"],
 .c3[data-src-position="8"] {
-  -webkit-transform: rotate(180deg);
-  -ms-transform: rotate(180deg);
   transform: rotate(180deg);
 }
 
@@ -292,7 +284,7 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 
 .c1 {
   border-radius: .25rem;
-  box-shadow: 0 0 10px 1px rgba(6,101,208,0.5);
+  box-shadow: 0 0 10px 1px rgba(6, 101, 208, 0.5);
   box-sizing: border-box;
   font-family: inherit;
   position: fixed;
@@ -309,10 +301,7 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 
 .c1.src-tooltip-show-active,
 .c1.src-tooltip-hide-active {
-  -webkit-transition: undefinedms 0s ease-in-out;
   transition: undefinedms 0s ease-in-out;
-  -webkit-transition-property: -webkit-transform,opacity;
-  -webkit-transition-property: transform,opacity;
   transition-property: transform,opacity;
 }
 
@@ -321,26 +310,18 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 }
 
 .c1.src-tooltip-show[data-src-position="1"] {
-  -webkit-transform: translateX(-30px);
-  -ms-transform: translateX(-30px);
   transform: translateX(-30px);
 }
 
 .c1.src-tooltip-show[data-src-position="2"] {
-  -webkit-transform: translateX(30px);
-  -ms-transform: translateX(30px);
   transform: translateX(30px);
 }
 
 .c1.src-tooltip-show[data-src-position="4"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
 .c1.src-tooltip-show[data-src-position="8"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
@@ -350,15 +331,11 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 
 .c1.src-tooltip-show-active[data-src-position="1"],
 .c1.src-tooltip-show-active[data-src-position="2"] {
-  -webkit-transform: translateX(0);
-  -ms-transform: translateX(0);
   transform: translateX(0);
 }
 
 .c1.src-tooltip-show-active[data-src-position="4"],
 .c1.src-tooltip-show-active[data-src-position="8"] {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
   transform: translateY(0);
 }
 
@@ -368,15 +345,11 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 
 .c1.src-tooltip-hide[data-src-position="1"],
 .c1.src-tooltip-hide[data-src-position="2"] {
-  -webkit-transform: translateX(0);
-  -ms-transform: translateX(0);
   transform: translateX(0);
 }
 
 .c1.src-tooltip-hide[data-src-position="4"],
 .c1.src-tooltip-hide[data-src-position="8"] {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
   transform: translateY(0);
 }
 
@@ -385,26 +358,18 @@ exports[`<TooltipElement /> should render component with transition 1`] = `
 }
 
 .c1.src-tooltip-hide-active[data-src-position="1"] {
-  -webkit-transform: translateX(-30px);
-  -ms-transform: translateX(-30px);
   transform: translateX(-30px);
 }
 
 .c1.src-tooltip-hide-active[data-src-position="2"] {
-  -webkit-transform: translateX(30px);
-  -ms-transform: translateX(30px);
   transform: translateX(30px);
 }
 
 .c1.src-tooltip-hide-active[data-src-position="4"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 
 .c1.src-tooltip-hide-active[data-src-position="8"] {
-  -webkit-transform: translateY(-30px);
-  -ms-transform: translateY(-30px);
   transform: translateY(-30px);
 }
 

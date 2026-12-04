@@ -14,7 +14,7 @@ describe('<Confirm />', () => {
     const setStatus = jest.fn()
     const { container } = render(wrapTheme(<Confirm message="Message" action={action} setStatus={setStatus} />))
     fireEvent.click(container.querySelectorAll('button')[1]!)
-    expect(action).toBeCalledWith(true)
+    expect(action).toHaveBeenCalledWith(true)
     expect(setStatus).toHaveBeenCalled()
   })
 
@@ -23,7 +23,7 @@ describe('<Confirm />', () => {
     const setStatus = jest.fn()
     const { container } = render(wrapTheme(<Confirm message="Message" action={action} setStatus={setStatus} />))
     fireEvent.click(container.querySelectorAll('button')[0]!)
-    expect(action).toBeCalledWith(false)
+    expect(action).toHaveBeenCalledWith(false)
     expect(setStatus).toHaveBeenCalled()
   })
 })

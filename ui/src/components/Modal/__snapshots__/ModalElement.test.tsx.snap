@@ -1,8 +1,8 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ModalElement /> should be block 1`] = `
 <DocumentFragment>
-  .c0 > * {
+  .c0 >* {
   padding: 1rem 1rem;
 }
 
@@ -10,29 +10,22 @@ exports[`<ModalElement /> should be block 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
   width: 100%;
-  -webkit-align-self: flex-start;
-  -ms-flex-item-align: start;
   align-self: flex-start;
   border-radius: .3rem;
 }
 
-.c1 > *:first-child {
+.c1 >*:first-child {
   border-top-left-radius: .3rem;
   border-top-right-radius: .3rem;
 }
 
-.c1 > *:last-child {
+.c1 >*:last-child {
   border-bottom-left-radius: .3rem;
   border-bottom-right-radius: .3rem;
 }
@@ -50,7 +43,7 @@ exports[`<ModalElement /> should be centered 1`] = `
   width: 500px;
 }
 
-.c0 > * {
+.c0 >* {
   padding: 1rem 1rem;
 }
 
@@ -58,28 +51,21 @@ exports[`<ModalElement /> should be centered 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
-  -webkit-align-self: center;
-  -ms-flex-item-align: center;
   align-self: center;
   border-radius: .3rem;
 }
 
-.c1 > *:first-child {
+.c1 >*:first-child {
   border-top-left-radius: .3rem;
   border-top-right-radius: .3rem;
 }
 
-.c1 > *:last-child {
+.c1 >*:last-child {
   border-bottom-left-radius: .3rem;
   border-bottom-right-radius: .3rem;
 }
@@ -93,7 +79,7 @@ exports[`<ModalElement /> should be centered 1`] = `
 
 exports[`<ModalElement /> should be full screen 1`] = `
 <DocumentFragment>
-  .c0 > * {
+  .c0 >* {
   padding: 1rem 1rem;
 }
 
@@ -101,19 +87,12 @@ exports[`<ModalElement /> should be full screen 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
   width: 100%;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
 }
 
@@ -130,7 +109,7 @@ exports[`<ModalElement /> should be stretched 1`] = `
   width: 500px;
 }
 
-.c0 > * {
+.c0 >* {
   padding: 1rem 1rem;
 }
 
@@ -138,28 +117,21 @@ exports[`<ModalElement /> should be stretched 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
   border-radius: .3rem;
 }
 
-.c1 > *:first-child {
+.c1 >*:first-child {
   border-top-left-radius: .3rem;
   border-top-right-radius: .3rem;
 }
 
-.c1 > *:last-child {
+.c1 >*:last-child {
   border-bottom-left-radius: .3rem;
   border-bottom-right-radius: .3rem;
 }
@@ -177,7 +149,7 @@ exports[`<ModalElement /> should render component 1`] = `
   width: 500px;
 }
 
-.c0 > * {
+.c0 >* {
   padding: 1rem 1rem;
 }
 
@@ -185,28 +157,21 @@ exports[`<ModalElement /> should render component 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
-  -webkit-align-self: flex-start;
-  -ms-flex-item-align: start;
   align-self: flex-start;
   border-radius: .3rem;
 }
 
-.c1 > *:first-child {
+.c1 >*:first-child {
   border-top-left-radius: .3rem;
   border-top-right-radius: .3rem;
 }
 
-.c1 > *:last-child {
+.c1 >*:last-child {
   border-bottom-left-radius: .3rem;
   border-bottom-right-radius: .3rem;
 }

@@ -1,8 +1,8 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<OverlayElement /> should be full screen 1`] = `
 <DocumentFragment>
-  .c3 > * {
+  .c3 >* {
   padding: 1rem 1rem;
 }
 
@@ -10,19 +10,12 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
   width: 100%;
-  -webkit-align-self: stretch;
-  -ms-flex-item-align: stretch;
   align-self: stretch;
 }
 
@@ -30,13 +23,7 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   position: fixed;
   z-index: 2000;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   height: 100%;
   left: 0;
@@ -52,7 +39,7 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   will-change: opacity;
 }
 
-.c1 > .c2 {
+.c1 >.c2 {
   will-change: transform;
 }
 
@@ -60,9 +47,7 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   opacity: 0;
 }
 
-.c1.src-modal-show > .c2 {
-  -webkit-transform: translateY(-1.75rem);
-  -ms-transform: translateY(-1.75rem);
+.c1.src-modal-show >.c2 {
   transform: translateY(-1.75rem);
 }
 
@@ -70,9 +55,7 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   opacity: 1;
 }
 
-.c1.src-modal-show-active > .c2 {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
+.c1.src-modal-show-active >.c2 {
   transform: translateY(0);
 }
 
@@ -80,9 +63,7 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   opacity: 1;
 }
 
-.c1.src-modal-hide > .c2 {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
+.c1.src-modal-hide >.c2 {
   transform: translateY(0);
 }
 
@@ -90,27 +71,22 @@ exports[`<OverlayElement /> should be full screen 1`] = `
   opacity: 0;
 }
 
-.c1.src-modal-hide-active > .c2 {
-  -webkit-transform: translateY(-1.75rem);
-  -ms-transform: translateY(-1.75rem);
+.c1.src-modal-hide-active >.c2 {
   transform: translateY(-1.75rem);
 }
 
 .c1.src-modal-show-active,
 .c1.src-modal-hide-active {
-  -webkit-transition: opacity 300ms 0s ease-in-out;
   transition: opacity 300ms 0s ease-in-out;
 }
 
-.c1.src-modal-show-active > .c2,
-.c1.src-modal-hide-active > .c2 {
-  -webkit-transition: -webkit-transform 300ms 0s ease-in-out;
-  -webkit-transition: transform 300ms 0s ease-in-out;
+.c1.src-modal-show-active >.c2,
+.c1.src-modal-hide-active >.c2 {
   transition: transform 300ms 0s ease-in-out;
 }
 
 <div
-    class=" c0 c1"
+    class="c0 c1"
   >
     <div
       class="c2 c3 c4"
@@ -126,7 +102,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   width: 500px;
 }
 
-.c3 > * {
+.c3 >* {
   padding: 1rem 1rem;
 }
 
@@ -134,28 +110,21 @@ exports[`<OverlayElement /> should render component 1`] = `
   background: #fff;
   box-sizing: border-box;
   color: #323a46;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
   max-height: 100%;
   min-width: 1px;
-  -webkit-align-self: flex-start;
-  -ms-flex-item-align: start;
   align-self: flex-start;
   border-radius: .3rem;
 }
 
-.c4 > *:first-child {
+.c4 >*:first-child {
   border-top-left-radius: .3rem;
   border-top-right-radius: .3rem;
 }
 
-.c4 > *:last-child {
+.c4 >*:last-child {
   border-bottom-left-radius: .3rem;
   border-bottom-right-radius: .3rem;
 }
@@ -164,13 +133,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   position: fixed;
   z-index: 2000;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
   height: 100%;
   left: 0;
@@ -185,7 +148,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   will-change: opacity;
 }
 
-.c1 > .c2 {
+.c1 >.c2 {
   will-change: transform;
 }
 
@@ -193,9 +156,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   opacity: 0;
 }
 
-.c1.src-modal-show > .c2 {
-  -webkit-transform: translateY(-1.75rem);
-  -ms-transform: translateY(-1.75rem);
+.c1.src-modal-show >.c2 {
   transform: translateY(-1.75rem);
 }
 
@@ -203,9 +164,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   opacity: 1;
 }
 
-.c1.src-modal-show-active > .c2 {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
+.c1.src-modal-show-active >.c2 {
   transform: translateY(0);
 }
 
@@ -213,9 +172,7 @@ exports[`<OverlayElement /> should render component 1`] = `
   opacity: 1;
 }
 
-.c1.src-modal-hide > .c2 {
-  -webkit-transform: translateY(0);
-  -ms-transform: translateY(0);
+.c1.src-modal-hide >.c2 {
   transform: translateY(0);
 }
 
@@ -223,27 +180,22 @@ exports[`<OverlayElement /> should render component 1`] = `
   opacity: 0;
 }
 
-.c1.src-modal-hide-active > .c2 {
-  -webkit-transform: translateY(-1.75rem);
-  -ms-transform: translateY(-1.75rem);
+.c1.src-modal-hide-active >.c2 {
   transform: translateY(-1.75rem);
 }
 
 .c1.src-modal-show-active,
 .c1.src-modal-hide-active {
-  -webkit-transition: opacity 300ms 0s ease-in-out;
   transition: opacity 300ms 0s ease-in-out;
 }
 
-.c1.src-modal-show-active > .c2,
-.c1.src-modal-hide-active > .c2 {
-  -webkit-transition: -webkit-transform 300ms 0s ease-in-out;
-  -webkit-transition: transform 300ms 0s ease-in-out;
+.c1.src-modal-show-active >.c2,
+.c1.src-modal-hide-active >.c2 {
   transition: transform 300ms 0s ease-in-out;
 }
 
 <div
-    class=" c0 c1"
+    class="c0 c1"
   >
     <div
       class="c2 c3 c4"

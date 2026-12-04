@@ -33,7 +33,7 @@ const ConsoleSection: React.FC<Props> = ({ format, initialValue, onRef, palette 
     inputEl.current.value = colorToString(value, format)
   }
 
-  const handleDrag = (value: Nullable<Color>) => {
+  const handleDrag = (e: Event, value: Nullable<Color>) => {
     handleChange(value)
   }
 

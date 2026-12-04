@@ -36,7 +36,7 @@ export default styled(Button).attrs<PrivateProps>(({ hasLeftAddon, hasRightAddon
     .src-button-content {
       font-size: ${t.$.size.button[v].fontSize};
 
-      > ${Svg} {
+      > svg {
         height: ${t.$.size.button[v].iconSize};
         width: ${t.$.size.button[v].iconSize};
       }

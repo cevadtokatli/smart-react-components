@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<DropdownListElement /> should render component 1`] = `
 <DocumentFragment>
@@ -6,8 +6,8 @@ exports[`<DropdownListElement /> should render component 1`] = `
   padding: .3125rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -15,13 +15,10 @@ exports[`<DropdownListElement /> should render component 1`] = `
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -30,16 +27,15 @@ exports[`<DropdownListElement /> should render component 1`] = `
   fill: #323a46;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
@@ -55,8 +51,8 @@ exports[`<DropdownListElement /> should render component not outline 1`] = `
   padding: .3125rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -64,13 +60,10 @@ exports[`<DropdownListElement /> should render component not outline 1`] = `
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -79,16 +72,15 @@ exports[`<DropdownListElement /> should render component not outline 1`] = `
   fill: #fff;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
@@ -104,8 +96,8 @@ exports[`<DropdownListElement /> should render component not outline with soft c
   padding: .3125rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -113,13 +105,10 @@ exports[`<DropdownListElement /> should render component not outline with soft c
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -128,16 +117,15 @@ exports[`<DropdownListElement /> should render component not outline with soft c
   fill: #033c7c;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
@@ -153,8 +141,8 @@ exports[`<DropdownListElement /> should render component with soft colors 1`] = 
   padding: .3125rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -162,13 +150,10 @@ exports[`<DropdownListElement /> should render component with soft colors 1`] = 
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -177,16 +162,15 @@ exports[`<DropdownListElement /> should render component with soft colors 1`] = 
   fill: #323a46;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
@@ -202,8 +186,8 @@ exports[`<DropdownListElement /> should resize component responsively 1`] = `
   padding: .3rem 0;
 }
 
-.c0 > div,
-.c0 > a {
+.c0 >div,
+.c0 >a {
   font-size: .875rem;
   margin: .15rem .28rem;
   padding: .3rem .45rem;
@@ -211,13 +195,10 @@ exports[`<DropdownListElement /> should resize component responsively 1`] = `
 
 .c1 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -226,16 +207,15 @@ exports[`<DropdownListElement /> should resize component responsively 1`] = `
   fill: #323a46;
 }
 
-.c1 > div,
-.c1 > a {
+.c1 >div,
+.c1 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c1 > a {
+.c1 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
@@ -244,8 +224,8 @@ exports[`<DropdownListElement /> should resize component responsively 1`] = `
     padding: .3125rem 0;
   }
 
-  .c0 > div,
-  .c0 > a {
+  .c0 >div,
+  .c0 >a {
     font-size: .875rem;
     margin: .125rem .45rem;
     padding: .3125rem .3125rem;
@@ -257,8 +237,8 @@ exports[`<DropdownListElement /> should resize component responsively 1`] = `
     padding: .625rem 0;
   }
 
-  .c0 > div,
-  .c0 > a {
+  .c0 >div,
+  .c0 >a {
     font-size: 1rem;
     margin: .175rem .5rem;
     padding: .625rem .625rem;

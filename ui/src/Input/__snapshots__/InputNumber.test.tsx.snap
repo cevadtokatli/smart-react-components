@@ -1,14 +1,9 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<InputNumber /> should render component 1`] = `
 <DocumentFragment>
   .c2 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -16,7 +11,7 @@ exports[`<InputNumber /> should render component 1`] = `
   padding: 0;
 }
 
-.c4 .src-input-addon > div {
+.c4 .src-input-addon >div {
   padding: 0 0.45rem;
 }
 
@@ -25,17 +20,16 @@ exports[`<InputNumber /> should render component 1`] = `
   padding: 0.45rem;
 }
 
+.c8 svg {
+  height: 1rem;
+  width: 1rem;
+}
+
 .c10 {
-  -webkit-align-items: flex-end;
-  -webkit-box-align: flex-end;
-  -ms-flex-align: flex-end;
   align-items: flex-end;
 }
 
 .c11 {
-  -webkit-align-items: flex-start;
-  -webkit-box-align: flex-start;
-  -ms-flex-align: flex-start;
   align-items: flex-start;
 }
 
@@ -43,15 +37,15 @@ exports[`<InputNumber /> should render component 1`] = `
   display: block;
 }
 
-.c0 > span {
+.c0 >span {
   margin-bottom: .5rem;
 }
 
-.c0 > span {
+.c0 >span {
   font-size: 1rem;
 }
 
-.c1 > span {
+.c1 >span {
   color: #323a46;
   display: block;
   word-break: break-word;
@@ -61,29 +55,15 @@ exports[`<InputNumber /> should render component 1`] = `
 }
 
 .c9 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   box-sizing: border-box;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
   fill: currentcolor;
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   background: #fff;
-  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -96,14 +76,10 @@ exports[`<InputNumber /> should render component 1`] = `
 .c7 {
   border: 0;
   border-radius: 0;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   font-family: inherit;
   min-width: 1px;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   -webkit-appearance: none;
   -webkit-tap-highlight-color: transparent;
@@ -131,21 +107,6 @@ exports[`<InputNumber /> should render component 1`] = `
   color: #dbdbdb;
 }
 
-.c7::-webkit-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c7::-moz-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
-.c7:-ms-input-placeholder {
-  opacity: 1;
-  color: #dbdbdb;
-}
-
 .c7::placeholder {
   opacity: 1;
   color: #dbdbdb;
@@ -157,12 +118,7 @@ exports[`<InputNumber /> should render component 1`] = `
 }
 
 .c5 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
 }
 
@@ -177,52 +133,37 @@ exports[`<InputNumber /> should render component 1`] = `
 }
 
 .c5 .src-input-addon {
-  -webkit-flex-direction: column;
-  -ms-flex-direction: column;
   flex-direction: column;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 
-.c5 .src-input-addon > div {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
+.c5 .src-input-addon >div {
   display: flex;
   height: 50%;
   visibility: hidden;
 }
 
-.c5 .src-input-addon > div > svg {
+.c5 .src-input-addon >div >svg {
   height: .65rem;
   width: .65rem;
 }
 
-.c5 .src-input-addon > div:active {
+.c5 .src-input-addon >div:active {
   opacity: .3;
 }
 
-.c5:hover .src-input-addon > div {
+.c5:hover .src-input-addon>div {
   visibility: visible;
 }
 
 .c3 {
   border: solid 1px;
   border-radius: .2rem;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
   min-width: 1px;
   overflow: hidden;
-  -webkit-transition: 200ms 0s ease-in-out;
   transition: 200ms 0s ease-in-out;
-  -webkit-transition-property: border;
   transition-property: border;
   border-color: #dbdbdb;
 }
@@ -237,7 +178,7 @@ exports[`<InputNumber /> should render component 1`] = `
       class="c2"
     >
       <div
-        class=" c3"
+        class="c3"
         shape="rectangle"
       >
         <div

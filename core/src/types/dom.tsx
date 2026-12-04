@@ -1,6 +1,6 @@
 export type EventAddOptions = boolean | AddEventListenerOptions
 
-export type EventCallback = (e: Event) => void
+export type EventCallback<E extends Event = Event> = (e: E) => void
 
 export type EventElement = HTMLElement | Document | Window
 

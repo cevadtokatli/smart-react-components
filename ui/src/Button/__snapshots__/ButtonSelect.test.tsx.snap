@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<ButtonSelect /> should render component 1`] = `
 <DocumentFragment>
@@ -14,14 +14,16 @@ exports[`<ButtonSelect /> should render component 1`] = `
   padding: .45rem .9rem;
 }
 
-.c0 .src-button-content > :not(:last-child) {
+.c0 .src-button-content >svg {
+  height: 1.1rem;
+  width: 1.1rem;
+}
+
+.c0 .src-button-content >:not(:last-child) {
   margin-right: 0.225rem;
 }
 
 .c1 {
-  -webkit-align-items: stretch;
-  -webkit-box-align: stretch;
-  -ms-flex-align: stretch;
   align-items: stretch;
   background: transparent;
   border: 0;
@@ -29,18 +31,9 @@ exports[`<ButtonSelect /> should render component 1`] = `
   cursor: pointer;
   font-family: inherit;
   position: relative;
-  -webkit-transition: box-shadow 300ms 0s ease-in-out;
   transition: box-shadow 300ms 0s ease-in-out;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-flex: 0 1 auto;
-  -ms-flex: 0 1 auto;
   flex: 0 1 auto;
 }
 
@@ -65,7 +58,7 @@ exports[`<ButtonSelect /> should render component 1`] = `
 }
 
 .c1:focus {
-  box-shadow: 0 0 0 .15rem rgba(6,101,208,0.5);
+  box-shadow: 0 0 0 .15rem rgba(6, 101, 208, 0.5);
 }
 
 .c1 .src-button-content {
@@ -73,42 +66,16 @@ exports[`<ButtonSelect /> should render component 1`] = `
 }
 
 .c2 {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
   align-items: center;
   border: solid 1px;
   box-sizing: border-box;
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
   fill: currentcolor;
-  -webkit-flex: 1 1 auto;
-  -ms-flex: 1 1 auto;
   flex: 1 1 auto;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   word-break: break-word;
   word-wrap: break-word;
-}
-
-@media (max-width:767px) {
-
-}
-
-@media (max-width:767px) {
-
-}
-
-@media (max-width:767px) {
-
-}
-
-@media (min-width:768px) {
-
 }
 
 <div
@@ -143,8 +110,8 @@ exports[`<ButtonSelect /> should render component 1`] = `
   padding: .3125rem 0;
 }
 
-.c4 > div,
-.c4 > a {
+.c4 >div,
+.c4 >a {
   font-size: .875rem;
   margin: .125rem .45rem;
   padding: .3125rem .3125rem;
@@ -175,13 +142,10 @@ exports[`<ButtonSelect /> should render component 1`] = `
 
 .c5 {
   border-radius: .2rem;
-  box-shadow: 0 0 10px 1px rgba(154,161,171,.15);
+  box-shadow: 0 0 10px 1px rgba(154, 161, 171, .15);
   font-family: inherit;
   height: inherit;
   overflow: auto;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
   user-select: none;
   width: inherit;
   -webkit-overflow-scrolling: touch;
@@ -190,25 +154,22 @@ exports[`<ButtonSelect /> should render component 1`] = `
   fill: #fff;
 }
 
-.c5 > div,
-.c5 > a {
+.c5 >div,
+.c5 >a {
   word-break: break-word;
   word-wrap: break-word;
 }
 
-.c5 > a {
+.c5 >a {
   color: inherit;
   display: block;
-  -webkit-text-decoration: none;
   text-decoration: none;
 }
 
 .c8 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
   background: #0552A9;
   color: #fff;
@@ -217,9 +178,7 @@ exports[`<ButtonSelect /> should render component 1`] = `
 .c8 .svg,
 .c8 .svg .fill,
 .c8 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
@@ -235,31 +194,21 @@ exports[`<ButtonSelect /> should render component 1`] = `
 .c9 {
   border-radius: .2rem;
   fill: currrentcolor;
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: background,color,fill;
   transition-property: background,color,fill;
 }
 
 .c9 .svg,
 .c9 .svg .fill,
 .c9 .svg .stroke {
-  -webkit-transition: 100ms 0s ease-in-out;
   transition: 100ms 0s ease-in-out;
-  -webkit-transition-property: fill,stroke;
   transition-property: fill,stroke;
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c0 {
     box-sizing: border-box;
-    display: -webkit-box;
-    display: -webkit-flex;
-    display: -ms-flexbox;
     display: flex;
-    -webkit-box-pack: center;
-    -webkit-justify-content: center;
-    -ms-flex-pack: center;
     justify-content: center;
     height: 100%;
     left: 0;
@@ -271,20 +220,17 @@ exports[`<ButtonSelect /> should render component 1`] = `
   }
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c3 {
-    height: auto !important;
-    max-height: 100% !important;
+    height: auto!important;
+    max-height: 100%!important;
     position: static;
-    width: 100% !important;
+    width: 100%!important;
   }
 }
 
-@media (max-width:767px) {
+@media (max-width: 767px) {
   .c1 {
-    -webkit-align-items: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
     align-items: center;
     will-change: opacity;
   }
@@ -307,62 +253,50 @@ exports[`<ButtonSelect /> should render component 1`] = `
 
   .c1.src-fixed-box-show-active,
   .c1.src-fixed-box-hide-active {
-    -webkit-transition: opacity 300ms 0s ease-in-out;
     transition: opacity 300ms 0s ease-in-out;
   }
 }
 
-@media (min-width:768px) {
-  .c1 > * {
+@media (min-width: 768px) {
+  .c1 >* {
     will-change: opacity,transform;
   }
 
-  .c1.src-fixed-box-show > * {
+  .c1.src-fixed-box-show>* {
     opacity: 0;
-    -webkit-transform: translateY(60px);
-    -ms-transform: translateY(60px);
     transform: translateY(60px);
   }
 
-  .c1.src-fixed-box-show-active > * {
+  .c1.src-fixed-box-show-active>* {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 
-  .c1.src-fixed-box-hide > * {
+  .c1.src-fixed-box-hide>* {
     opacity: 1;
-    -webkit-transform: translateY(0);
-    -ms-transform: translateY(0);
     transform: translateY(0);
   }
 
-  .c1.src-fixed-box-hide-active > * {
+  .c1.src-fixed-box-hide-active>* {
     opacity: 0;
-    -webkit-transform: translateY(60px);
-    -ms-transform: translateY(60px);
     transform: translateY(60px);
   }
 
-  .c1.src-fixed-box-show-active > *,
-  .c1.src-fixed-box-hide-active > * {
-    -webkit-transition: 300ms 0s ease-in-out;
+  .c1.src-fixed-box-show-active >*,
+  .c1.src-fixed-box-hide-active >* {
     transition: 300ms 0s ease-in-out;
-    -webkit-transition-property: opacity,-webkit-transform;
-    -webkit-transition-property: opacity,transform;
     transition-property: opacity,transform;
   }
 }
 
 <div
-    class=" c0 c1"
+    class="c0 c1"
   >
     <div
       class="c2"
     />
     <div
-      class=" c3"
+      class="c3"
       style="pointer-events: none; visibility: hidden;"
     >
       <div

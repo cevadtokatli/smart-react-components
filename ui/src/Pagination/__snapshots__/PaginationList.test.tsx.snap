@@ -1,4 +1,4 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`<PaginationList /> should render component 1`] = `
 <DocumentFragment>
@@ -10,33 +10,19 @@ exports[`<PaginationList /> should render component 1`] = `
 }
 
 .c1 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c1 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c1 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   background: #0665d0;
@@ -45,7 +31,7 @@ exports[`<PaginationList /> should render component 1`] = `
   fill: #fff;
 }
 
-.c1 > a:hover {
+.c1 >a:hover {
   background: #0556B2;
   border-color: #0552A9;
   color: #fff;
@@ -53,33 +39,19 @@ exports[`<PaginationList /> should render component 1`] = `
 }
 
 .c3 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c3 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c3 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: default;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   opacity: 0.7;
@@ -91,33 +63,19 @@ exports[`<PaginationList /> should render component 1`] = `
 }
 
 .c4 {
-  -webkit-flex: 0 0 auto;
-  -ms-flex: 0 0 auto;
   flex: 0 0 auto;
   margin: .2525rem .2525rem;
 }
 
-.c4 > a {
-  -webkit-align-items: center;
-  -webkit-box-align: center;
-  -ms-flex-align: center;
+.c4 >a {
   align-items: center;
   border: solid 1px;
   border-radius: .125rem;
   cursor: pointer;
-  display: -webkit-inline-box;
-  display: -webkit-inline-flex;
-  display: -ms-inline-flexbox;
   display: inline-flex;
-  -webkit-box-pack: center;
-  -webkit-justify-content: center;
-  -ms-flex-pack: center;
   justify-content: center;
-  -webkit-text-decoration: none;
   text-decoration: none;
-  -webkit-transition: 300ms 0s ease-in-out;
   transition: 300ms 0s ease-in-out;
-  -webkit-transition-property: background,border,color,fill;
   transition-property: background,border,color,fill;
   padding: .4rem .65rem;
   background: #0556B2;
@@ -127,12 +85,7 @@ exports[`<PaginationList /> should render component 1`] = `
 }
 
 .c0 {
-  display: -webkit-box;
-  display: -webkit-flex;
-  display: -ms-flexbox;
   display: flex;
-  -webkit-flex-wrap: wrap;
-  -ms-flex-wrap: wrap;
   flex-wrap: wrap;
   font-family: inherit;
   font-size: 1rem;
@@ -141,10 +94,10 @@ exports[`<PaginationList /> should render component 1`] = `
 }
 
 <ul
-    class=" c0"
+    class="c0"
   >
     <li
-      class=" c1"
+      class="c1"
       shape="rectangle"
     >
       <a
@@ -154,7 +107,7 @@ exports[`<PaginationList /> should render component 1`] = `
       </a>
     </li>
     <li
-      class=" c3"
+      class="c3"
       shape="rectangle"
     >
       <a
@@ -164,7 +117,7 @@ exports[`<PaginationList /> should render component 1`] = `
       </a>
     </li>
     <li
-      class=" c4"
+      class="c4"
       shape="rectangle"
     >
       <a
