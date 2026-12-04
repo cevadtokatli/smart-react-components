@@ -60,7 +60,7 @@
     "copy": "cp package.json lib/package.json && cp README.md lib/README.md && cp ../LICENSE lib/LICENSE",
     "dev": "tsc -w --outDir lib",
     "release": "../scripts/release.sh ui",
-    "test": "jest"
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "devDependencies": {
     "@smart-react-components/core": "2.2.6",

@@ -67,7 +67,7 @@ const InputFileTemplate: React.FC<Props> = ({ children, hasBorder, hasLeftAddon,
                 { value.map((item, idx) => (
                   <Badge key={idx}>
                     <BadgeIcon
-                      {...(!isDisabled && { onClick: e => handleIconClick(e, idx) })}
+                      onClick={isDisabled ? undefined : e => handleIconClick(e, idx)}
                     >
                       <CloseIcon />
                     </BadgeIcon>
