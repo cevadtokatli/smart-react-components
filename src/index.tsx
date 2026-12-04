@@ -23,7 +23,7 @@ loadModulesOnClient(routes)
   delete window.__INITIAL_STATE__
 
   hydrateRoot(
-    document.getElementById('app'),
+    document.getElementById('app')!,
     <Provider store={store}>
       <ThemeProvider theme={theme}>
         <ClientRouter routes={routes} params={{ store }} progressBar={<TopBar />}>

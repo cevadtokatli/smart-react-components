@@ -16,7 +16,11 @@ module.exports = (options, { mode }) => ([
       rules: [
         {
           test: /\.tsx?$/,
-          loader: 'ts-loader',
+          loader: 'esbuild-loader',
+          options: {
+            loader: 'tsx',
+            target: 'es2018',
+          },
         },
       ],
     },
@@ -63,7 +67,11 @@ module.exports = (options, { mode }) => ([
       rules: [
         {
           test: /\.tsx?$/,
-          loader: 'ts-loader',
+          loader: 'esbuild-loader',
+          options: {
+            loader: 'tsx',
+            target: 'es2018',
+          },
         },
       ],
     },
