@@ -57,7 +57,7 @@ app.get('/movies/:id', (req, res) => {
 
     connect()
     .then(db => db.get('SELECT * FROM movies WHERE id = ?', [id], (err, resp) => {
-      if(err) {
+      if(err || !resp) {
         return res.send(JSON.stringify({err: 'Movie not found' }))
       }
 
@@ -67,11 +67,11 @@ app.get('/movies/:id', (req, res) => {
   }, 300) // custom delay to see the progress bar
 })
 
-app.get('*', async (req:express.Request, res:express.Response) => {
+app.get('/{*splat}', async (req:express.Request, res:express.Response) => {
   const sheet = new ServerStyleSheet()
   const store = createStore()
   const theme = createTheme()
-  theme.$.vars.isMobile = !!(/mobile/i.test(req.headers['user-agent']))
+  theme.$.vars.isMobile = !!(/mobile/i.test(req.headers['user-agent'] ?? ''))
 
   const list = await getMovieList()
   store.dispatch(setList(list))

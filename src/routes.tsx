@@ -1,6 +1,6 @@
 export default [
   {
-    path: '/:id([0-9]+)',
+    path: '/:id',
     module: () => import('./containers/Detail'),
   },
 ]
