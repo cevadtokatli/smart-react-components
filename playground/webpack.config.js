@@ -11,8 +11,12 @@ module.exports = {
   module: {
     rules: [
       {
-        test: /.tsx$/,
-        loader: 'ts-loader',
+        test: /\.tsx?$/,
+        loader: 'esbuild-loader',
+        options: {
+          loader: 'tsx',
+          target: 'es2018',
+        },
       },
     ],
   },
