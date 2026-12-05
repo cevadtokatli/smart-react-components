@@ -5,13 +5,13 @@ import { ThemeProvider } from 'styled-components'
 import App from './components/App'
 import GlobalStyle from './components/GlobalStyle'
 
-const root = createRoot(document.getElementById('app'))
+const root = createRoot(document.getElementById('app')!)
 
 const theme = createTheme()
 
 root.render(
   <ThemeProvider theme={theme}>
-    <GlobalStyle />
+    <GlobalStyle theme={theme} />
     <App />
   </ThemeProvider>,
 )

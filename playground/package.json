@@ -2,12 +2,15 @@
   "name": "@smart-react-components/playground",
   "private": true,
   "scripts": {
-    "start": "webpack serve"
+    "start": "concurrently -n tsc,webpack -c magenta,blue \"npm run typecheck\" \"npm run webpack\"",
+    "typecheck": "tsc --noEmit --watch --preserveWatchOutput",
+    "webpack": "webpack serve"
   },
   "devDependencies": {
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@types/styled-components": "5.1.36",
+    "concurrently": "10.1.0",
     "esbuild-loader": "4.5.0",
     "html-webpack-plugin": "5.6.8",
     "typescript": "7.0.2",

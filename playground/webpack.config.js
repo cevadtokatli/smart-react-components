@@ -44,6 +44,7 @@ module.exports = {
     },
   },
   mode: 'development',
+  stats: 'errors-warnings',
   devServer: {
     port: 3000,
     historyApiFallback: true,
