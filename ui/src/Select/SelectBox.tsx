@@ -31,7 +31,7 @@ import DropdownItem from '../Dropdown/DropdownItem'
 import Input from '../Input'
 import InputAddon from './SelectAddon'
 
-export interface Props extends GenericProps, Partial<ResponsiveProp<'searchInputSize', SizeProp>> {
+export interface Props<T extends FormValue | FormValue[] = FormValue | FormValue[]> extends GenericProps<T>, Partial<ResponsiveProp<'searchInputSize', SizeProp>> {
   dropdownArrowIconElementProps?: JSXElementProps
   dropdownPalette?: PaletteProp
   hasSearch?: boolean
@@ -302,4 +302,6 @@ const SelectBox = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default SelectBox
+export default SelectBox as <T extends FormValue | FormValue[] = FormValue | FormValue[]>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null

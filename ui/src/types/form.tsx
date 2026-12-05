@@ -3,10 +3,10 @@ import { ContentElement, JSXElementProps, PaletteProp, Partial, ResponsiveProp, 
 import { JSX } from 'react'
 import { FormValue } from '../types'
 
-export interface GenericProps extends
+export interface GenericProps<T extends FormValue | FormValue[] = FormValue | FormValue[]> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  active: FormValue | FormValue[]
+  active: T
   children: JSX.Element | JSX.Element[]
   elementProps?: JSXElementProps
   hasBorder?: boolean
@@ -24,6 +24,6 @@ export interface GenericProps extends
   rightAddon?: ContentElement
   rightIcon?: ContentElement
   shape?: ShapeProp
-  setActive: SetState<FormValue | FormValue[]>
+  setActive: SetState<T>
   waveEffectPalette?: PaletteProp
 }

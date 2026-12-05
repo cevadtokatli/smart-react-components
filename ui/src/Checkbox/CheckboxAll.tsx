@@ -7,11 +7,11 @@ import FormInlineLabel from '../components/Form/FormInlineLabel'
 import HiddenInput from '../components/Form/HiddenInput'
 import { FormValue, OrderPosition } from '../types'
 
-export interface Props extends
+export interface Props<T extends FormValue = FormValue> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  active?: FormValue[]
-  items: FormValue[]
+  active?: T[]
+  items: T[]
   isBlock?: boolean
   isDisabled?: boolean
   isOutline?: boolean
@@ -20,12 +20,12 @@ export interface Props extends
   name?: string
   palette?: PaletteProp
   position?: OrderPosition
-  setActive?: SetState<FormValue[]>
+  setActive?: SetState<T[]>
   shape?: ShapeProp
   template?: React.JSX.Element
 }
 
-const CheckboxAll = React.forwardRef<HTMLInputElement, Props>((
+const CheckboxAll = React.forwardRef<HTMLInputElement, Props<FormValue>>((
   {
     palette = 'primary',
     position = OrderPosition.RIGHT,
@@ -99,4 +99,6 @@ const CheckboxAll = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default CheckboxAll
+export default CheckboxAll as <T extends FormValue = FormValue>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null

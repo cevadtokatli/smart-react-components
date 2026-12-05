@@ -7,10 +7,10 @@ import { FormValue, OrderPosition } from '../types'
 
 export { OrderPosition as Position } from '../types'
 
-export interface Props extends
+export interface Props<T extends FormValue = FormValue> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  active: FormValue
+  active: T
   children: React.JSX.Element[]
   isBlock?: boolean
   isOutline?: boolean
@@ -19,11 +19,11 @@ export interface Props extends
   name?: string
   palette?: PaletteProp
   position?: OrderPosition
-  setActive: SetState<FormValue>
+  setActive: SetState<T>
   template?: React.JSX.Element
 }
 
-const RadioGroup: React.FC<Props> = props => (
+const RadioGroup = <T extends FormValue = FormValue>(props: Props<T>) => (
   <FormGroup
     isBlock={props.isBlock}
     {...extractElementProps(props, [intrinsicStyledCoreProps])}

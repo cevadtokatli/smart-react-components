@@ -9,12 +9,13 @@ import useAddons from '../hooks/useAddons'
 import SelectElement from '../components/Select/SelectElement'
 import HiddenInput from '../components/Form/HiddenInput'
 import InputWrapper from '../components/Input/InputWrapper'
+import { FormValue } from '../types'
 import { GenericProps } from '../types/form'
 import { getInputValue } from '../util/form'
 import InputAddon from './SelectAddon'
 import { getWaveEffectPalette } from '../util/wave-effect'
 
-export type Props = GenericProps
+export type Props<T extends FormValue | FormValue[] = FormValue | FormValue[]> = GenericProps<T>
 
 const Select = React.forwardRef<HTMLInputElement, Props>((
   {
@@ -129,4 +130,6 @@ const Select = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default Select
+export default Select as <T extends FormValue | FormValue[] = FormValue | FormValue[]>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null

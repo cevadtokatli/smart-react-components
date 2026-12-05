@@ -22,7 +22,7 @@
     "@smart-react-components/core": "2.2.7",
     "@smart-react-components/router": "2.2.4",
     "@smart-react-components/transition": "2.2.4",
-    "@smart-react-components/ui": "2.2.0",
+    "@smart-react-components/ui": "2.2.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "styled-components": "6.7.0"

@@ -9,10 +9,10 @@ import CheckboxElement from '../components/Checkbox/CheckboxElement'
 
 export { OrderPosition as Position } from '../types'
 
-export interface Props extends
+export interface Props<T extends FormValue = FormValue> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  active?: FormValue[]
+  active?: T[]
   isBlock?: boolean
   isChecked?: boolean
   isIndeterminate?: boolean
@@ -24,14 +24,14 @@ export interface Props extends
   name?: string
   palette?: PaletteProp
   position?: OrderPosition
-  setActive?: SetState<FormValue[]>
+  setActive?: SetState<T[]>
   setChecked?: SetState<boolean>
   shape?: ShapeProp
   template?: React.JSX.Element
-  value?: FormValue
+  value?: T
 }
 
-const Checkbox = React.forwardRef<HTMLInputElement, Props>((
+const Checkbox = React.forwardRef<HTMLInputElement, Props<FormValue>>((
   {
     palette = 'primary',
     position = OrderPosition.RIGHT,
@@ -116,4 +116,6 @@ const Checkbox = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default Checkbox
+export default Checkbox as <T extends FormValue = FormValue>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null

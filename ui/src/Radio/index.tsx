@@ -9,10 +9,10 @@ import { FormValue, OrderPosition } from '../types'
 
 export { OrderPosition as Position } from '../types'
 
-export interface Props extends
+export interface Props<T extends FormValue = FormValue> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
-  active?: FormValue
+  active?: T
   isBlock?: boolean
   isDisabled?: boolean
   isOutline?: boolean
@@ -22,12 +22,12 @@ export interface Props extends
   name?: string
   palette?: PaletteProp
   position?: OrderPosition
-  setActive?: SetState<FormValue>
+  setActive?: SetState<T>
   template?: React.JSX.Element
-  value: FormValue
+  value: T
 }
 
-const Radio = React.forwardRef<HTMLInputElement, Props>((
+const Radio = React.forwardRef<HTMLInputElement, Props<FormValue>>((
   {
     palette = 'primary',
     position = OrderPosition.RIGHT,
@@ -90,4 +90,6 @@ const Radio = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default Radio
+export default Radio as <T extends FormValue = FormValue>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null
