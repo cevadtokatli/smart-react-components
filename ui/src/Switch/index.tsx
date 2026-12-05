@@ -1,11 +1,11 @@
 import React from 'react'
 import Checkbox, { Props as CheckboxProps } from '../Checkbox'
 import SwitchElement from '../components/Switch/SwitchElement'
-import { OrderPosition } from '../types'
+import { FormValue, OrderPosition } from '../types'
 
 export { OrderPosition as Position } from '../types'
 
-export type Props = Omit<CheckboxProps, 'shape'>
+export type Props<T extends FormValue = FormValue> = Omit<CheckboxProps<T>, 'shape'>
 
 const Switch = React.forwardRef<HTMLInputElement, Props>((
   {
@@ -27,4 +27,6 @@ const Switch = React.forwardRef<HTMLInputElement, Props>((
   />
 ))
 
-export default Switch
+export default Switch as <T extends FormValue = FormValue>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null
