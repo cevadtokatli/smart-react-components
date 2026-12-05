@@ -10,11 +10,11 @@ import useSelectBoxItemList from '../hooks/useSelectBoxItemList'
 import { FormValue } from '../types'
 import { ButtonGenericProps } from '../types/button'
 
-interface Props extends ButtonGenericProps<React.JSX.Element> {
-  active: FormValue | FormValue[]
+interface Props<T extends FormValue | FormValue[] = FormValue | FormValue[]> extends ButtonGenericProps<React.JSX.Element> {
+  active: T
   hasHover?: boolean
   placeholder?: string
-  setActive: SetState<FormValue | FormValue[]>
+  setActive: SetState<T>
 }
 
 const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((
@@ -135,4 +135,6 @@ const ButtonSelect = React.forwardRef<HTMLDivElement, Props>((
   )
 })
 
-export default ButtonSelect
+export default ButtonSelect as <T extends FormValue | FormValue[] = FormValue | FormValue[]>(
+  props: Props<T> & React.RefAttributes<HTMLDivElement>
+) => React.ReactElement | null

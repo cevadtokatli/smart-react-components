@@ -11,7 +11,7 @@ import InputWrapper from '../components/Input/InputWrapper'
 import useInputMethods from '../hooks/useInputMethods'
 import InputAddon from './InputAddon'
 
-export interface Props extends
+export interface Props<T extends File | File[] | null = File | File[] | null> extends
   Partial<ResponsiveProp<'size', SizeProp>>,
   IntrinsicStyledCoreProps {
   accept?: string
@@ -26,10 +26,10 @@ export interface Props extends
   palette?: PaletteProp
   placeholder?: string
   rightAddon?: ContentElement
-  setValue: SetState<File | File[]>
+  setValue: SetState<T>
   shape?: ShapeProp
   template?: React.JSX.Element
-  value: File | File[] | null
+  value: T
 }
 
 const InputFile = React.forwardRef<HTMLInputElement, Props>((
@@ -168,4 +168,6 @@ const InputFile = React.forwardRef<HTMLInputElement, Props>((
   )
 })
 
-export default InputFile
+export default InputFile as <T extends File | File[] | null = File | File[] | null>(
+  props: Props<T> & React.RefAttributes<HTMLInputElement>
+) => React.ReactElement | null
