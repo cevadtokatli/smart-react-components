@@ -19,13 +19,16 @@ export interface Props extends
   shape?: ShapeProp
 }
 
-const Alert: React.FC<Props> = ({
-  elementProps = {},
-  palette = 'primary',
-  shape = 'rectangle',
-  size = 'medium',
-  ...props
-}) => {
+const Alert = React.forwardRef<HTMLDivElement, Props>((
+  {
+    elementProps = {},
+    palette = 'primary',
+    shape = 'rectangle',
+    size = 'medium',
+    ...props
+  },
+  forwardRef
+) => {
   const { children, hasIconLeft, hasIconRight, hasThickBorder } = React.useMemo(() => {
     const children = !Array.isArray(props.children) ? [props.children] : props.children
     const content = []
@@ -91,6 +94,7 @@ const Alert: React.FC<Props> = ({
       isOutline={props.isOutline}
       isSoft={props.isSoft}
       palette={palette}
+      ref={forwardRef}
       shape={shape}
       {...extractElementProps(props, [clickEvents, intrinsicStyledCoreProps])}
       {...elementProps}
@@ -98,6 +102,6 @@ const Alert: React.FC<Props> = ({
       {children}
     </AlertElement>
   )
-}
+})
 
 export default Alert
