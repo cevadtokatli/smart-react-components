@@ -5,8 +5,10 @@
     "jsx": "react",
     "module": "esnext",
     "moduleResolution": "bundler",
+    "noImplicitAny": false,
     "resolveJsonModule": true,
     "skipLibCheck": true,
+    "strictNullChecks": false,
     "target": "es2018"
   },
   "include": ["src/**/*.tsx"],
