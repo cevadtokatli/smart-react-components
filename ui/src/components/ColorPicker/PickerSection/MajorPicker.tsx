@@ -92,7 +92,7 @@ const MajorPicker: React.FC<PickerProps> = ({ color, onDrag, onEnd, onRef, onSta
       rgb[i] = netValue
     }
 
-    color.current = getColor(`rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${currentColor.alpha})`)
+    color.current = getColor(`rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, ${currentColor.alpha()})`)
 
     draggerEl.current.setAttribute('data-src-is-dark', String(isLight(color.current, false)))
 
