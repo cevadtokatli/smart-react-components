@@ -45,10 +45,10 @@ const DatePicker: React.FC<Props> = ({
     <DatePickerElement
       {...props.elementProps}
       {...extractElementProps(props, [intrinsicStyledCoreProps])}
-      {...applyResponsiveStyledProp(props, 'size', 'datePickerSize', v => v)}
+      {...applyResponsiveStyledProp({ size, ...props }, 'size', 'datePickerSize', v => v)}
     >
       <DatePickerHeader
-        {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
+        {...applyResponsiveStyledProp({ size, ...props }, 'size', 'size', v => v) as SizeProps}
         hasCloseIcon={props.hasCloseIcon}
         isSoft={props.isSoft}
         palette={palette}
@@ -59,7 +59,7 @@ const DatePicker: React.FC<Props> = ({
         value={props.value}
       />
       <Section
-        {...applyResponsiveStyledProps(props, 'size', {
+        {...applyResponsiveStyledProps({ size, ...props }, 'size', {
           paddingHorizontal: v => `$size.datePicker.${v}.space.x`,
           paddingVertical: v => `$size.datePicker.${v}.space.y`,
         })}
@@ -67,7 +67,7 @@ const DatePicker: React.FC<Props> = ({
         borderBottomRadius="$radius.datePicker"
       >
         <Div
-          {...applyResponsiveStyledProp(props, 'size', 'height', v => `$size.datePicker.${v}.bodyHeight`)}
+          {...applyResponsiveStyledProp({ size, ...props }, 'size', 'height', v => `$size.datePicker.${v}.bodyHeight`)}
         >
           <CSSTransitionSwitch
             active={selectedPicker}
@@ -76,7 +76,7 @@ const DatePicker: React.FC<Props> = ({
           >
             <DatePickerDatePicker
               key={DatePickerSelectedPicker.DATE}
-              {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
+              {...applyResponsiveStyledProp({ size, ...props }, 'size', 'size', v => v) as SizeProps}
               isSoft={props.isSoft}
               palette={palette}
               selectedDate={selectedDate}
@@ -88,7 +88,7 @@ const DatePicker: React.FC<Props> = ({
             />
             <TimePicker
               key={DatePickerSelectedPicker.TIME}
-              {...applyResponsiveStyledProp(props, 'size', 'size', v => v) as SizeProps}
+              {...applyResponsiveStyledProp({ size, ...props }, 'size', 'size', v => v) as SizeProps}
               isSoft={props.isSoft}
               palette={palette}
               setValue={props.setValue}
