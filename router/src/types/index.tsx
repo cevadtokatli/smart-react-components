@@ -14,6 +14,7 @@ export interface Match {
 
 export interface RouteModule {
   children?: RouteModule[]
+  isExact?: boolean
   module: LazyModule
   path: string
   searchKeys?: string[]

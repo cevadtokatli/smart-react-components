@@ -25,7 +25,7 @@ const Routes: React.FC<Props> = ({ children }) => {
             <RoutesContext.Provider key={String(i.path)} value={i.children}>
               { children({
                 children: React.createElement(RouteItem, { route: i }),
-                match: generateMatch(router.state.activeURL.pathname, i.path, false),
+                match: generateMatch(router.state.activeURL.pathname, i.path, i.isExact ?? false),
                 url: router.state.activeURL,
               })}
             </RoutesContext.Provider>
@@ -36,7 +36,7 @@ const Routes: React.FC<Props> = ({ children }) => {
       let item: React.JSX.Element | null = router.fallback ?? null
 
       for (const i in routes) {
-        const match = generateMatch(router.state.activeURL.pathname, routes[i].path, false)
+        const match = generateMatch(router.state.activeURL.pathname, routes[i].path, routes[i].isExact ?? false)
         if (match) {
           item = (
             <RoutesContext.Provider key={String(routes[i].path)} value={routes[i].children}>

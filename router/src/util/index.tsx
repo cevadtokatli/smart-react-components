@@ -17,7 +17,7 @@ export const callGetMethods = (url: string, routes: RouteModule[], modules: obje
     let route: RouteModule
 
     for (const i in curRoutes) {
-      const match = generateMatch(activeURL.pathname, curRoutes[i].path, false)
+      const match = generateMatch(activeURL.pathname, curRoutes[i].path, curRoutes[i].isExact ?? false)
       if (match) {
         const { get } = modules[curRoutes[i].module as any]
         if (get) {
@@ -129,8 +129,8 @@ export const loadModules = (
 
     for (const i in curRoutes) {
       const item = curRoutes[i]
-      const activeMatch = generateMatch(activeURL.pathname, item.path, false)
-      const activatingMatch = generateMatch(activatingURL.pathname, item.path, false)
+      const activeMatch = generateMatch(activeURL.pathname, item.path, item.isExact ?? false)
+      const activatingMatch = generateMatch(activatingURL.pathname, item.path, item.isExact ?? false)
 
       if (activatingMatch) {
         if (!modules[item.module as any]) {
@@ -182,7 +182,7 @@ export const loadModulesOnClient = (routes: RouteModule[]) => new Promise<void>(
     let route: RouteModule
 
     for (const i in curRoutes) {
-      if (generateMatch(getPathname(), curRoutes[i].path, false)) {
+      if (generateMatch(getPathname(), curRoutes[i].path, curRoutes[i].isExact ?? false)) {
         lazyModules.push(curRoutes[i].module)
         route = curRoutes[i]
         break
