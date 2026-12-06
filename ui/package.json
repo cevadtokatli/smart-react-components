@@ -1,6 +1,6 @@
 {
   "name": "@smart-react-components/ui",
-  "version": "2.2.4",
+  "version": "2.2.5",
   "license": "MIT",
   "main": "index.js",
   "description": "SRC UI includes React and Styled components.",
@@ -83,7 +83,7 @@
   },
   "peerDependencies": {
     "@smart-react-components/core": "^2.2.7",
-    "@smart-react-components/router": "^2.2.4",
+    "@smart-react-components/router": "^2.2.5",
     "@smart-react-components/transition": "^2.2.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
