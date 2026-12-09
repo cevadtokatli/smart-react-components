@@ -63,7 +63,7 @@ const FixedBox: React.FC<Props> = ({
   const triggerEl = React.useRef<HTMLElement>(null)
   const boxEl = React.useRef<HTMLDivElement>(null)
 
-  const getTriggerEl = () => ((children[0] as any).ref ?? triggerEl).current as HTMLElement
+  const getTriggerEl = () => (children[0].props.ref ?? triggerEl).current as HTMLElement
 
   const handlePosition = e => calculatePosition(getTriggerEl(), boxEl.current, e, position, maxWidth, minWidth, space, isOverflowPrevented)
 
@@ -74,7 +74,7 @@ const FixedBox: React.FC<Props> = ({
 
   return (
     <>
-      { React.cloneElement(children[0], { ref: (children[0] as any).ref ?? triggerEl }) }
+      { React.cloneElement(children[0], { ref: children[0].props.ref ?? triggerEl }) }
       <CSSTransition
         afterHide={afterHide}
         afterShow={afterShow}

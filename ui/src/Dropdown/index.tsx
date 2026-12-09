@@ -9,7 +9,7 @@ const Dropdown: React.FC<Props> = ({ afterHide, afterShow, beforeHide, beforeSho
 
   const [localStatus, setLocalStatus] = React.useState(() => false)
 
-  const getTriggerEl = () => ((children[0] as any).ref ?? triggerEl).current as HTMLElement
+  const getTriggerEl = () => (children[0].props.ref ?? triggerEl).current as HTMLElement
 
   React.useEffect(() => {
     getTriggerEl().dispatchEvent(new Event('src.fixedBox.setPosition'))
@@ -36,7 +36,7 @@ const Dropdown: React.FC<Props> = ({ afterHide, afterShow, beforeHide, beforeSho
       transitionDuration={transitionDuration}
       triggerInteraction={triggerInteraction}
     >
-      { React.cloneElement(children[0], { ref: (children[0] as any).ref ?? triggerEl, ...(triggerInteraction & TriggerInteraction.CLICK ? { cursor: '$cursor.dropdown' } : {}) }) }
+      { React.cloneElement(children[0], { ref: children[0].props.ref ?? triggerEl, ...(triggerInteraction & TriggerInteraction.CLICK ? { cursor: '$cursor.dropdown' } : {}) }) }
       { React.cloneElement(children[1], { setStatus: setStatus ?? setLocalStatus }) }
     </FixedBox>
   )

@@ -41,7 +41,7 @@ const Tooltip = React.forwardRef<HTMLElement, Props>(({ afterHide, afterShow, be
   const boxEl = React.useRef<HTMLDivElement>(null)
   const arrowEl = React.useRef<SVGSVGElement>(null)
 
-  const getTriggerEl = () => (forwardRef ?? (children[0] as any).ref ?? triggerEl).current as HTMLElement
+  const getTriggerEl = () => (forwardRef ?? children[0].props.ref ?? triggerEl).current as HTMLElement
   const getTransitionDuration = () => transitionDuration ?? theme.$.transition.tooltipDuration
 
   const handlePosition = () => calculatePosition(getTriggerEl(), boxEl.current, null, arrowEl.current, position, space)
@@ -83,7 +83,7 @@ const Tooltip = React.forwardRef<HTMLElement, Props>(({ afterHide, afterShow, be
 
   return (
     <>
-      { React.cloneElement(children[0], { ref: forwardRef ?? (children[0] as any).ref ?? triggerEl }) }
+      { React.cloneElement(children[0], { ref: forwardRef ?? children[0].props.ref ?? triggerEl }) }
       { canBeRenderedInPortal() ? createPortal(content, document.body) : content }
     </>
   )

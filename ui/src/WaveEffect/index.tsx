@@ -17,7 +17,7 @@ const WaveEffect = React.forwardRef<HTMLDivElement, Props>(({ children, duration
   const theme = React.useContext(ThemeContext) as Theme
   const [effectItems, setEffectItems] = React.useState<EffectItem[]>(() => [])
   const isProcessing = React.useRef(false)
-  const ref = (forwardRef ?? (children as any).ref) as React.MutableRefObject<HTMLElement> ?? React.useRef<HTMLElement>(null)
+  const ref = (forwardRef ?? (children as any).props.ref) as React.MutableRefObject<HTMLElement> ?? React.useRef<HTMLElement>(null)
 
   const getDuration = (): number => duration ?? theme.$.transition.waveEffectDuration
 

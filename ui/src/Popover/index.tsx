@@ -64,7 +64,7 @@ const Popover: React.FC<Props> = ({
   const headerEl = React.useRef<HTMLHeadingElement>(null)
   const arrowEl = React.useRef<SVGSVGElement>(null)
 
-  const getTriggerEl = () => ((children[0] as any).ref ?? triggerEl).current as HTMLElement
+  const getTriggerEl = () => (children[0].props.ref ?? triggerEl).current as HTMLElement
   const getTransitionDuration = () => transitionDuration ?? theme.$.transition.popoverDuration
 
   const handlePosition = () => calculatePosition(triggerEl.current, boxEl.current, headerEl.current, arrowEl.current, position, space)
@@ -107,7 +107,7 @@ const Popover: React.FC<Props> = ({
 
   return (
     <>
-      { React.cloneElement(children[0], { ref: (children[0] as any).ref ?? triggerEl }) }
+      { React.cloneElement(children[0], { ref: children[0].props.ref ?? triggerEl }) }
       { canBeRenderedInPortal() ? createPortal(content, document.body) : content }
     </>
   )
