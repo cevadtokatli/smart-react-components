@@ -22,6 +22,7 @@ exports[`<InputAddonElement /> should be disabled 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
   opacity: 0.7;
   pointer-events: none;
@@ -58,6 +59,7 @@ exports[`<InputAddonElement /> should be focused 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #0665d0;
   color: #323a46;
 }
 
@@ -94,6 +96,7 @@ exports[`<InputAddonElement /> should be separated 1`] = `
   border: solid 1px;
   border-right: 0;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -126,6 +129,7 @@ exports[`<InputAddonElement /> should render component 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -158,6 +162,7 @@ exports[`<InputAddonElement /> should render component at right 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
 }
 
@@ -190,6 +195,7 @@ exports[`<InputAddonElement /> should render component disabled 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
   opacity: 0.7;
   pointer-events: none;
@@ -226,6 +232,7 @@ exports[`<InputAddonElement /> should render component focused 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #0665d0;
   color: #323a46;
 }
 
@@ -324,6 +331,7 @@ exports[`<InputAddonElement /> should resize component responsively 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
 }
 

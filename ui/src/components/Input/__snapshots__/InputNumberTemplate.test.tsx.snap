@@ -20,6 +20,7 @@ exports[`<InputNumberTemplate /> should render component 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #0665d0;
   color: #323a46;
 }
 

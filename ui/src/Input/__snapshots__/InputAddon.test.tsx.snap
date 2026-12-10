@@ -12,6 +12,7 @@ exports[`<InputAddon /> should render component 1`] = `
   transition: 200ms 0s ease-in-out;
   transition-property: background,border,color,fill;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
 }
 

@@ -369,6 +369,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   border-bottom-left-radius: .2rem;
   border-top-left-radius: .2rem;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }
@@ -385,6 +386,7 @@ exports[`<InputColorPicker /> should render component 1`] = `
   border-bottom-right-radius: .2rem;
   border-top-right-radius: .2rem;
   background: #fff;
+  border-color: #dbdbdb;
   color: #323a46;
   cursor: pointer;
 }

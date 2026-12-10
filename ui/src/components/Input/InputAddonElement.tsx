@@ -106,12 +106,12 @@ export default styled(Div).attrs<PrivateProps>(({ className = '', isSeparated })
           ${!isFocused
             ? `
               background: ${theme.$.palette[palette].input?.outline?.addon?.background ?? theme.$.color.dynamic.background};
-              border-color ${theme.$.palette[palette].input?.outline?.addon?.border ?? theme.$.color.dynamic.accent};
+              border-color: ${theme.$.palette[palette].input?.outline?.addon?.border ?? theme.$.color.dynamic.accent};
               color: ${theme.$.palette[palette].input?.outline?.addon?.font ?? theme.$.color.dynamic.font};
             `
             : `
               background: ${theme.$.palette[palette].input?.outline?.focused?.addon?.background ?? theme.$.color.dynamic.background};
-              border-color ${theme.$.palette[palette].input?.outline?.focused?.addon?.border ?? theme.$.palette[palette].main};
+              border-color: ${theme.$.palette[palette].input?.outline?.focused?.addon?.border ?? theme.$.palette[palette].main};
               color: ${theme.$.palette[palette].input?.outline?.focused?.addon?.font ?? theme.$.color.dynamic.font};
             `
           }
@@ -120,12 +120,12 @@ export default styled(Div).attrs<PrivateProps>(({ className = '', isSeparated })
           ${!isFocused
             ? `
               background: ${theme.$.palette[palette].input?.soft?.outline?.addon?.background ?? theme.$.color.dynamic.background};
-              border-color ${theme.$.palette[palette].input?.soft?.outline?.addon?.border ?? theme.$.color.dynamic.accent};
+              border-color: ${theme.$.palette[palette].input?.soft?.outline?.addon?.border ?? theme.$.color.dynamic.accent};
               color: ${theme.$.palette[palette].input?.soft?.outline?.addon?.font ?? theme.$.color.dynamic.font};
             `
             : `
               background: ${theme.$.palette[palette].input?.soft?.outline?.focused?.addon?.background ?? theme.$.color.dynamic.background};
-              border-color ${theme.$.palette[palette].input?.soft?.outline?.focused?.addon?.border ?? theme.$.palette[palette].main};
+              border-color: ${theme.$.palette[palette].input?.soft?.outline?.focused?.addon?.border ?? theme.$.palette[palette].main};
               color: ${theme.$.palette[palette].input?.soft?.outline?.focused?.addon?.font ?? theme.$.color.dynamic.font};
             `
           }
